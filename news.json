@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T19:12:44.383896+00:00",
+  "updated": "2026-12-19T22:24:52.754192+00:00",
   "articles": [
     {
       "id": "aa9a544881bf",
@@ -15,6 +15,96 @@
           "sourceName": "TRT Haber Sport",
           "link": "https://www.trthaber.com/haber/spor/shakhtar-donetsk-fenerbahce-maci-trt-1de-964450.html",
           "summary": "Temsilcimiz Fenerbahçe, UEFA Şampiyonlar Ligi'nin beşinci haftasında bugün Ukrayna'nın Shakhtar Donetsk ekibiyle İngiltere'de karşı karşıya gelecek. TRT 1, tabii, ve TRT Radyo 1'den canlı yayınlanacak karşılaşma saat 23.00'te başlayacak."
+        }
+      ],
+      "sourcesCount": 1
+    },
+    {
+      "id": "d2ee5a493f15",
+      "title": "Erwerbstätige Frauen in der Lebensmitte laut TK-Gesundheitsreport stärker belastet als Männer",
+      "summary": "Erwerbstätige Frauen in der Lebensmitte laut TK-Gesundheitsreport stärker belastet als Männer",
+      "link": "https://www.tagesschau.de/video/video-1689712.html",
+      "sourceName": "Tagesschau Wissen",
+      "region": "germany",
+      "topic": "gesellschaft",
+      "time": "Wed, 25 Nov 2026 15:05:33 +0100",
+      "coverage": [
+        {
+          "sourceName": "Tagesschau Wissen",
+          "link": "https://www.tagesschau.de/video/video-1689712.html",
+          "summary": "Erwerbstätige Frauen in der Lebensmitte laut TK-Gesundheitsreport stärker belastet als Männer"
+        }
+      ],
+      "sourcesCount": 1
+    },
+    {
+      "id": "82616ec6af5c",
+      "title": "Nina Warken, CDU, Bundesgesundheitsministerin, zur \"Allianz Postinfektiöse Erkrankungen\"",
+      "summary": "Nina Warken, CDU, Bundesgesundheitsministerin, zur \"Allianz Postinfektiöse Erkrankungen\"",
+      "link": "https://www.tagesschau.de/video/video-1526922.html",
+      "sourceName": "Tagesschau Wissen",
+      "region": "germany",
+      "topic": "politik",
+      "time": "Wed, 19 Nov 2025 08:40:19 +0100",
+      "coverage": [
+        {
+          "sourceName": "Tagesschau Wissen",
+          "link": "https://www.tagesschau.de/video/video-1526922.html",
+          "summary": "Nina Warken, CDU, Bundesgesundheitsministerin, zur \"Allianz Postinfektiöse Erkrankungen\""
+        }
+      ],
+      "sourcesCount": 1
+    },
+    {
+      "id": "c17db9e47886",
+      "title": "Team aus Karlsruhe erhält Zukunftspreis für Mikrochip-Forschung",
+      "summary": "Mit dem Deutschen Zukunftspreis des Bundespräsidenten soll besonders innovative Forschung ausgezeichnet werden. Dieses Jahr geht er an ein Forscher-Team, dessen Technik den Einsatz von lichtleitenden Mikrochips, die Daten schneller und energieeffizienter übertragen können, wesentlich einfacher macht.",
+      "link": "https://www.tagesschau.de/wissen/forschung/zukunftspreis-110.html",
+      "sourceName": "Tagesschau Wissen",
+      "region": "international",
+      "topic": "technologie",
+      "time": "Wed, 18 Nov 2026 20:44:46 +0100",
+      "coverage": [
+        {
+          "sourceName": "Tagesschau Wissen",
+          "link": "https://www.tagesschau.de/wissen/forschung/zukunftspreis-110.html",
+          "summary": "Mit dem Deutschen Zukunftspreis des Bundespräsidenten soll besonders innovative Forschung ausgezeichnet werden. Dieses Jahr geht er an ein Forscher-Team, dessen Technik den Einsatz von lichtleitenden Mikrochips, die Daten schneller und energieeffizienter übertragen können, wesentlich einfacher macht."
+        }
+      ],
+      "sourcesCount": 1
+    },
+    {
+      "id": "6001964c77ad",
+      "title": "Wie eine Zuckersteuer der Gesundheit helfen kann",
+      "summary": "Weniger Zucker in Getränken, weniger Erkrankungen - das ist die Hoffnung hinter einer Zuckersteuer. Doch dabei kommt es darauf an, was tatsächlich in die Flasche kommt.",
+      "link": "https://www.tagesschau.de/wissen/gesundheit/wie-eine-zuckersteuer-der-gesundheit-helfen-koennte-100.html",
+      "sourceName": "Tagesschau Wissen",
+      "region": "germany",
+      "topic": "gesellschaft",
+      "time": "Wed, 18 Nov 2026 12:43:38 +0100",
+      "coverage": [
+        {
+          "sourceName": "Tagesschau Wissen",
+          "link": "https://www.tagesschau.de/wissen/gesundheit/wie-eine-zuckersteuer-der-gesundheit-helfen-koennte-100.html",
+          "summary": "Weniger Zucker in Getränken, weniger Erkrankungen - das ist die Hoffnung hinter einer Zuckersteuer. Doch dabei kommt es darauf an, was tatsächlich in die Flasche kommt."
+        }
+      ],
+      "sourcesCount": 1
+    },
+    {
+      "id": "baa06a5e4c0f",
+      "title": "K.o.-Tropfen: Neue Spur im Urin hilft beim Nachweis",
+      "summary": "Der Einsatz von K.o.-Tropfen bei Sexualdelikten oder Raub ist für die Opfer hochgefährlich - und meist schwer nachzuweisen. Mithilfe eines neu identifizierten Moleküls könnte sich das nun ändern.",
+      "link": "https://www.tagesschau.de/wissen/gesundheit/neuer-biomarker-im-urin-hilft-ko-tropfen-nachzuweisen-100.html",
+      "sourceName": "Tagesschau Wissen",
+      "region": "germany",
+      "topic": "wissenschaft",
+      "time": "Wed, 18 Nov 2026 06:06:29 +0100",
+      "coverage": [
+        {
+          "sourceName": "Tagesschau Wissen",
+          "link": "https://www.tagesschau.de/wissen/gesundheit/neuer-biomarker-im-urin-hilft-ko-tropfen-nachzuweisen-100.html",
+          "summary": "Der Einsatz von K.o.-Tropfen bei Sexualdelikten oder Raub ist für die Opfer hochgefährlich - und meist schwer nachzuweisen. Mithilfe eines neu identifizierten Moleküls könnte sich das nun ändern."
         }
       ],
       "sourcesCount": 1
@@ -380,24 +470,6 @@
       "sourcesCount": 1
     },
     {
-      "id": "42948e5efd98",
-      "title": "Dodgers poach Yankees target to round out international signing class - Yahoo Sports",
-      "summary": "Dodgers poach Yankees target to round out international signing class Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVmpMa1Z0RVFnTmxXZnVpMEFaVjNhTHpPZ3NCc0FBY09pQVZiRXlrRzJuNkRtYXY1V2Q0QmtNWGRCMF9WckNHNkhralZ1a0pjbVlIUVdtZlFteGtvcW1HNjRaaHlSeVhabWJZTC1ucVFOcThHcHJRclZxNjM4LTlMZDlMaDd2WWJGdHdxN3gtV20?oc=5",
-      "sourceName": "Google News – International Sport",
-      "region": "international",
-      "topic": "sport",
-      "time": "Wed, 16 Dec 2026 01:34:00 GMT",
-      "coverage": [
-        {
-          "sourceName": "Google News – International Sport",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVmpMa1Z0RVFnTmxXZnVpMEFaVjNhTHpPZ3NCc0FBY09pQVZiRXlrRzJuNkRtYXY1V2Q0QmtNWGRCMF9WckNHNkhralZ1a0pjbVlIUVdtZlFteGtvcW1HNjRaaHlSeVhabWJZTC1ucVFOcThHcHJRclZxNjM4LTlMZDlMaDd2WWJGdHdxN3gtV20?oc=5",
-          "summary": "Dodgers poach Yankees target to round out international signing class Yahoo Sports"
-        }
-      ],
-      "sourcesCount": 1
-    },
-    {
       "id": "6f5b0a49d736",
       "title": "Ayyıldızlılar Sergen Yalçın yönetiminde ilk maçında Belçika karşısında",
       "summary": "A Milli Futbol Takımı, UEFA Uluslar A Ligi 1. Grup'taki beşinci maçında yarın İzmir'de Belçika ile karşı karşıya gelecek.",
@@ -578,6 +650,60 @@
       "sourcesCount": 1
     },
     {
+      "id": "593340331d85",
+      "title": "Grundlegendes Konzept entdeckt - Chemie-Nobelpreis für Japaner und Franzosen",
+      "summary": "Die Forscher Henri Kagan und Kenso Soai haben ein grundlegendes Konzept der organischen Chemie entdeckt. Ihre Ergebnisse sind auch für die Entwicklung von Medikamenten wichtig.",
+      "link": "https://www.tagesschau.de/wissen/forschung/chemie-nobelpreis-kagan-soai-100.html",
+      "sourceName": "Tagesschau Wissen",
+      "region": "international",
+      "topic": "technologie",
+      "time": "Wed, 07 Oct 2026 16:49:24 +0200",
+      "coverage": [
+        {
+          "sourceName": "Tagesschau Wissen",
+          "link": "https://www.tagesschau.de/wissen/forschung/chemie-nobelpreis-kagan-soai-100.html",
+          "summary": "Die Forscher Henri Kagan und Kenso Soai haben ein grundlegendes Konzept der organischen Chemie entdeckt. Ihre Ergebnisse sind auch für die Entwicklung von Medikamenten wichtig."
+        }
+      ],
+      "sourcesCount": 1
+    },
+    {
+      "id": "74385806cd71",
+      "title": "Chemie-Nobelpreis geht an Franzosen Kagan und Japaner Soai",
+      "summary": "Der Nobelpreis für Chemie geht an den 1930 geborenen Franzosen Henri B. Kagan und den Japaner Kenso Soai.",
+      "link": "https://www.tagesschau.de/wissen/forschung/chemie-nobelpreis-fuer-kagan-und-soai-100.html",
+      "sourceName": "Tagesschau Wissen",
+      "region": "international",
+      "topic": "technologie",
+      "time": "Wed, 07 Oct 2026 13:52:14 +0200",
+      "coverage": [
+        {
+          "sourceName": "Tagesschau Wissen",
+          "link": "https://www.tagesschau.de/wissen/forschung/chemie-nobelpreis-fuer-kagan-und-soai-100.html",
+          "summary": "Der Nobelpreis für Chemie geht an den 1930 geborenen Franzosen Henri B. Kagan und den Japaner Kenso Soai."
+        }
+      ],
+      "sourcesCount": 1
+    },
+    {
+      "id": "a6dde221f648",
+      "title": "Jeder vierte Jugendliche bewegt sich laut WHO kaum",
+      "summary": "Sport und Bewegung gehören für viele Kinder und Jugendliche nicht mehr zum Alltag. Nur 14 Prozent bewegen sich laut WHO täglich für eine Stunde mäßig bis intensiv.",
+      "link": "https://www.tagesschau.de/wissen/gesundheit/kinder-jugendliche-bewegung-100.html",
+      "sourceName": "Tagesschau Wissen",
+      "region": "germany",
+      "topic": "sport",
+      "time": "Wed, 04 Nov 2026 17:37:10 +0100",
+      "coverage": [
+        {
+          "sourceName": "Tagesschau Wissen",
+          "link": "https://www.tagesschau.de/wissen/gesundheit/kinder-jugendliche-bewegung-100.html",
+          "summary": "Sport und Bewegung gehören für viele Kinder und Jugendliche nicht mehr zum Alltag. Nur 14 Prozent bewegen sich laut WHO täglich für eine Stunde mäßig bis intensiv."
+        }
+      ],
+      "sourcesCount": 1
+    },
+    {
       "id": "b8b2368e0b15",
       "title": "Çin'in yapay zeka endüstrisinin büyüklüğü 180 milyar doları aştı",
       "summary": "Çin'de imalat, robotik ve elektronik sektörlerinde kullanımının yaygınlaşması ve bu alanda faaliyet gösteren girişimlerin sayısının artmasıyla yapay zeka endüstrisi 180 milyar doları aşan büyüklüğe ulaştı.",
@@ -668,6 +794,24 @@
       "sourcesCount": 1
     },
     {
+      "id": "59c8d49531a9",
+      "title": "Gertraud Stadler, Leitung Geschlechterforschung in der Medizin an der Charité Berlin, zur Allianz für Frauengesundheit",
+      "summary": "Gertraud Stadler, Leitung Geschlechterforschung in der Medizin an der Charité Berlin, zur Allianz für Frauengesundheit",
+      "link": "https://www.tagesschau.de/video/video-1653552.html",
+      "sourceName": "Tagesschau Wissen",
+      "region": "germany",
+      "topic": "wissenschaft",
+      "time": "Tue, 22 Sep 2026 14:51:30 +0200",
+      "coverage": [
+        {
+          "sourceName": "Tagesschau Wissen",
+          "link": "https://www.tagesschau.de/video/video-1653552.html",
+          "summary": "Gertraud Stadler, Leitung Geschlechterforschung in der Medizin an der Charité Berlin, zur Allianz für Frauengesundheit"
+        }
+      ],
+      "sourcesCount": 1
+    },
+    {
       "id": "9d1feb6e13f5",
       "title": "Tech Life",
       "summary": "A music streaming platform is banning fully AI-generated content.",
@@ -750,6 +894,24 @@
           "sourceName": "Tagesschau Ausland",
           "link": "https://www.tagesschau.de/ausland/europa/esa-raumfahrt-europa-100.html",
           "summary": "Europas Raumfahrtbehörde ESA will schon bald Astronauten ins All schicken - eigenständig und ohne Hilfe der NASA. Ein Treffen in Rom soll jetzt den Grundstein dafür legen."
+        }
+      ],
+      "sourcesCount": 1
+    },
+    {
+      "id": "c96fdf44e2c1",
+      "title": "Expertenkommission sieht Milliardendefizit trotz Reform des Gesundheitssystems",
+      "summary": "Expertenkommission sieht Milliardendefizit trotz Reform des Gesundheitssystems",
+      "link": "https://www.tagesschau.de/video/video-1701584.html",
+      "sourceName": "Tagesschau Wissen",
+      "region": "germany",
+      "topic": "gesellschaft",
+      "time": "Tue, 15 Dec 2026 15:19:33 +0100",
+      "coverage": [
+        {
+          "sourceName": "Tagesschau Wissen",
+          "link": "https://www.tagesschau.de/video/video-1701584.html",
+          "summary": "Expertenkommission sieht Milliardendefizit trotz Reform des Gesundheitssystems"
         }
       ],
       "sourcesCount": 1
@@ -953,6 +1115,24 @@
       "sourcesCount": 1
     },
     {
+      "id": "f880d06632f8",
+      "title": "In Deutschland haben sich 2025 mehr Menschen mit HIV neu infiziert",
+      "summary": "Die Zahl der Menschen in Deutschland, die sich mit HIV angesteckt haben, ist 2025 leicht gestiegen. Auffällig ist der Anstieg bei Menschen mit heterosexuellen Kontakten, vor allem außerhalb großer Städte.",
+      "link": "https://www.tagesschau.de/wissen/gesundheit/welt-aids-tag-128.html",
+      "sourceName": "Tagesschau Wissen",
+      "region": "germany",
+      "topic": "gesellschaft",
+      "time": "Tue, 01 Dec 2026 13:39:43 +0100",
+      "coverage": [
+        {
+          "sourceName": "Tagesschau Wissen",
+          "link": "https://www.tagesschau.de/wissen/gesundheit/welt-aids-tag-128.html",
+          "summary": "Die Zahl der Menschen in Deutschland, die sich mit HIV angesteckt haben, ist 2025 leicht gestiegen. Auffällig ist der Anstieg bei Menschen mit heterosexuellen Kontakten, vor allem außerhalb großer Städte."
+        }
+      ],
+      "sourcesCount": 1
+    },
+    {
       "id": "bbc86bc6ce60",
       "title": "Gıdanın tedarik zincirindeki izini yapay zekayla sürecek projelere uluslararası destek",
       "summary": "Geleceğin Sürdürülebilir Gıda Sistemleri İçin Avrupa Ortaklığı (FutureFoodS) kapsamında desteklenecek projelerle, gıda ürünlerindeki çevresel beyanların doğruluğu denetlenecek ve sağlıklı gıdaya erişim artırılacak.",
@@ -1020,24 +1200,6 @@
           "sourceName": "TRT Haber Sport",
           "link": "https://www.trthaber.com/haber/spor/arda-guler-ve-kenan-yildiza-buyuk-onur-963815.html",
           "summary": "Milli futbolcular Arda Güler ve Kenan Yıldız, 2026 Küresel Futbol Ödülleri'nde (Globe Soccer Awards) \"Yükselen Oyuncu\" kategorisinde aday gösterildi."
-        }
-      ],
-      "sourcesCount": 1
-    },
-    {
-      "id": "89d1d76f03a4",
-      "title": "What’s Going On in Cyberspace? What Recent Technology Failures Reveal About America’s Cyber and Digital Vulnerabilities - CSIS | Center for Strategic and International Studies",
-      "summary": "What’s Going On in Cyberspace? What Recent Technology Failures Reveal About America’s Cyber and Digital Vulnerabilities CSIS | Center for Strategic and International Studies",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQX0RPclluV2FXYkt0UWRlOXFxazJtdU9KTjh1MGYzcEZ5OEl2NEdXbjhBRTNrUk80amY4cExJWkFNMDhQb3Vvb3lsWGczTEVJcnVRLW9vdVV5ZTFxeUgwY2xLY0RXbUlRZ3gzb2d4c1NsRm9aTl9rWkdRTVBJbFVqaUpJc3FpTy0tbmZkSEFkLVhDbmMwR19MeEhtZHEtMENpQWdqY2hfdEN4Ymh0SERKSkRDeXJWSHc?oc=5",
-      "sourceName": "Google News – International Technology",
-      "region": "international",
-      "topic": "technologie",
-      "time": "Thu, 17 Dec 2026 23:25:56 GMT",
-      "coverage": [
-        {
-          "sourceName": "Google News – International Technology",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQX0RPclluV2FXYkt0UWRlOXFxazJtdU9KTjh1MGYzcEZ5OEl2NEdXbjhBRTNrUk80amY4cExJWkFNMDhQb3Vvb3lsWGczTEVJcnVRLW9vdVV5ZTFxeUgwY2xLY0RXbUlRZ3gzb2d4c1NsRm9aTl9rWkdRTVBJbFVqaUpJc3FpTy0tbmZkSEFkLVhDbmMwR19MeEhtZHEtMENpQWdqY2hfdEN4Ymh0SERKSkRDeXJWSHc?oc=5",
-          "summary": "What’s Going On in Cyberspace? What Recent Technology Failures Reveal About America’s Cyber and Digital Vulnerabilities CSIS | Center for Strategic and International Studies"
         }
       ],
       "sourcesCount": 1
@@ -1169,24 +1331,6 @@
       "sourcesCount": 1
     },
     {
-      "id": "2d83c4a38410",
-      "title": "Trump schwatzt Amtskollegen G20-Souvenir auf",
-      "summary": "Der türkische Präsident Erdogan schnappt sich beim G20-Gipfel das Schild mit der Aufschrift \"Türkei\". US-Präsident Trump hat ihn explizit dazu aufgefordert.",
-      "link": "https://www.zdfheute.de/video/erdogan-trump-schild-video-100.html",
-      "sourceName": "ZDF",
-      "region": "turkey",
-      "topic": "politik",
-      "time": "Thu, 17 Dec 2026 19:28:00 +0100",
-      "coverage": [
-        {
-          "sourceName": "ZDF",
-          "link": "https://www.zdfheute.de/video/erdogan-trump-schild-video-100.html",
-          "summary": "Der türkische Präsident Erdogan schnappt sich beim G20-Gipfel das Schild mit der Aufschrift \"Türkei\". US-Präsident Trump hat ihn explizit dazu aufgefordert."
-        }
-      ],
-      "sourcesCount": 1
-    },
-    {
       "id": "dabf5f396be4",
       "title": "BGH-Urteil: Auch Cookie-Drittanbieter können haften",
       "summary": "Cookies sind nur erlaubt, wenn Nutzer zustimmen. Oft werden sie aber nicht vom Webseitenbetreiber gesetzt, sondern von einem Drittanbieter - und ohne Einwilligung gespeichert.",
@@ -1259,24 +1403,6 @@
       "sourcesCount": 1
     },
     {
-      "id": "6fa62cf5446b",
-      "title": "Factbox-Epstein Is Rare Issue Where Trump's Supporters Reject Him, Reuters/Ipsos Polls Show - U.S. News & World Report",
-      "summary": "Factbox-Epstein Is Rare Issue Where Trump's Supporters Reject Him, Reuters/Ipsos Polls Show U.S. News & World Report",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNa0xVdk53cFhFOHBIY0RVLUVYNW5VeWJFWEdnV1d4YXJoU29EdGczN1p6U3p2bWY2a3I1eFh1NmZRRWphb3lGT2JzN3FDT3l2blNzdmtodElLWHYyemtKNTdvVmx0cmdJcU9fN0hRRS1hMmlBRjhyQmxGdmdZNTlseGhhVWxhRTB3d3NSTlBmZGlHaXc4ME1jTnhuQU1YdXpDeXlBU1J0Mm0yZjhIYjRqUDNUSUtBUmNwWjV3Vk1wV1RqdDVsWGc1aTVlWXN3cmNka0lZNGxESkJCbzczR3VR?oc=5",
-      "sourceName": "Google News – Reuters",
-      "region": "international",
-      "topic": "politik",
-      "time": "Thu, 17 Dec 2026 17:10:00 GMT",
-      "coverage": [
-        {
-          "sourceName": "Google News – Reuters",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNa0xVdk53cFhFOHBIY0RVLUVYNW5VeWJFWEdnV1d4YXJoU29EdGczN1p6U3p2bWY2a3I1eFh1NmZRRWphb3lGT2JzN3FDT3l2blNzdmtodElLWHYyemtKNTdvVmx0cmdJcU9fN0hRRS1hMmlBRjhyQmxGdmdZNTlseGhhVWxhRTB3d3NSTlBmZGlHaXc4ME1jTnhuQU1YdXpDeXlBU1J0Mm0yZjhIYjRqUDNUSUtBUmNwWjV3Vk1wV1RqdDVsWGc1aTVlWXN3cmNka0lZNGxESkJCbzczR3VR?oc=5",
-          "summary": "Factbox-Epstein Is Rare Issue Where Trump's Supporters Reject Him, Reuters/Ipsos Polls Show U.S. News & World Report"
-        }
-      ],
-      "sourcesCount": 1
-    },
-    {
       "id": "16dc57122493",
       "title": "US lawmakers vote to ban Chinese vehicle sales until 2042",
       "summary": "The measure is mostly symbolic as Chinese cars are already effectively banned in the US due to high tariffs.",
@@ -1295,24 +1421,6 @@
       "sourcesCount": 1
     },
     {
-      "id": "e07f5e2fc8dd",
-      "title": "Keine Entschädigung für Gastarbeiterfamilien: DFB räumt Lücken ein",
-      "summary": "Vier Jahre nach der WM in Katar warten Hinterbliebene verstorbener Gastarbeiter noch immer auf Entschädigung. Der DFB räumt nun ein, dass die FIFA der Wiedergutmachung nicht ausreichend nachgekommen ist.",
-      "link": "https://www.sportschau.de/fussball/keine-entschaedigung-fuer-gastarbeiterfamilien-dfb-raeumt-luecken-ein,vier-jahre-wm-katar-100.html",
-      "sourceName": "Tagesschau Sport",
-      "region": "international",
-      "topic": "gesellschaft",
-      "time": "Thu, 17 Dec 2026 16:26:16 +0100",
-      "coverage": [
-        {
-          "sourceName": "Tagesschau Sport",
-          "link": "https://www.sportschau.de/fussball/keine-entschaedigung-fuer-gastarbeiterfamilien-dfb-raeumt-luecken-ein,vier-jahre-wm-katar-100.html",
-          "summary": "Vier Jahre nach der WM in Katar warten Hinterbliebene verstorbener Gastarbeiter noch immer auf Entschädigung. Der DFB räumt nun ein, dass die FIFA der Wiedergutmachung nicht ausreichend nachgekommen ist."
-        }
-      ],
-      "sourcesCount": 1
-    },
-    {
       "id": "2b4909f5b295",
       "title": "HAVELSAN, yerli teknolojileri ilkokul öğrencileriyle buluşturdu",
       "summary": "Çocukların bilim, teknoloji ve mühendislik alanlarına ilgisini artırmak ve onları uygulamalı deneyimlerle buluşturmak amacıyla HAVELSAN tarafından hayata geçirilen \"Mühendis Çocuk Yollarda\" Projesi, Ankara'da öğrencilerle buluştu.",
@@ -1326,6 +1434,24 @@
           "sourceName": "TRT Haber Technologie",
           "link": "https://www.trthaber.com/haber/bilim-teknoloji/havelsan-yerli-teknolojileri-ilkokul-ogrencileriyle-bulusturdu-966968.html",
           "summary": "Çocukların bilim, teknoloji ve mühendislik alanlarına ilgisini artırmak ve onları uygulamalı deneyimlerle buluşturmak amacıyla HAVELSAN tarafından hayata geçirilen \"Mühendis Çocuk Yollarda\" Projesi, Ankara'da öğrencilerle buluştu."
+        }
+      ],
+      "sourcesCount": 1
+    },
+    {
+      "id": "d7b45acef557",
+      "title": "Energieriese RWE wird von vier Menschen aus Peru verklagt",
+      "summary": "Vier Menschen aus Peru reichen in dieser Woche eine neue Klimaklage gegen RWE ein. Sie fordern, dass der Energiekonzern für den Schutz vor einer möglichen Flutkatastrophe durch einen Gletschersee zahlen muss.",
+      "link": "https://www.tagesschau.de/wissen/klima/klage-rwe-klima-100.html",
+      "sourceName": "Tagesschau Wissen",
+      "region": "international",
+      "topic": "wirtschaft",
+      "time": "Thu, 17 Dec 2026 16:12:55 +0100",
+      "coverage": [
+        {
+          "sourceName": "Tagesschau Wissen",
+          "link": "https://www.tagesschau.de/wissen/klima/klage-rwe-klima-100.html",
+          "summary": "Vier Menschen aus Peru reichen in dieser Woche eine neue Klimaklage gegen RWE ein. Sie fordern, dass der Energiekonzern für den Schutz vor einer möglichen Flutkatastrophe durch einen Gletschersee zahlen muss."
         }
       ],
       "sourcesCount": 1
@@ -1596,6 +1722,24 @@
           "sourceName": "Google News – International Sport",
           "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ2l2cE9fU1AtNjZqLXdoZENneVdDSUpIQWw0V251eWNpejVaTVN2WlNIbDBWNGdTUUZLSUg3RkhweEtDUWhraWh5THdLbTE3bTdrWlZ2S09Oc295NnBzcklFRWE4QmJ3VE0wSm5MQWxxR3BnNmNhY1hCbXJPbDd6UkpVY3NkWXdRMWQ5VG1BUlhHemNGZWxMRw?oc=5",
           "summary": "Olympic Summit reiterates sport's political neutrality Inside The Games"
+        }
+      ],
+      "sourcesCount": 1
+    },
+    {
+      "id": "b59023338487",
+      "title": "These 10 charts show what changed in AI in 2026 - MIT Technology Review",
+      "summary": "These 10 charts show what changed in AI in 2026 MIT Technology Review",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE85dzMwSGRqd1BQUWZXQVRicm5RT0M5YXlsNG8wc0RXN1BVV3BuQ0pyRXpFTEdaNUExYUMtejVvZkdkZWREQkkyS1JjdTd5bHdGOXNqeEg4clJFSXZmcGZtSW9WaWNwRXJYV1R3NFRyRjNBbW5QWHfSAXtBVV95cUxObkZ3LXh6QlNoOVRubWdtSDV4UE1jNXYwN08yUWxseXg3TF9oV254LTlIZFNidm9na0xaT3lrTmpJRUFIWHhXRDRxZjFhcEgxSDVNandHc3JaSXk3TXJsakNyV3NqTm5OX2FGd3BIaUo4NzUyaFJNUzk5Slk?oc=5",
+      "sourceName": "Google News – International Technology",
+      "region": "international",
+      "topic": "technologie",
+      "time": "Thu, 17 Dec 2026 09:40:09 GMT",
+      "coverage": [
+        {
+          "sourceName": "Google News – International Technology",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE85dzMwSGRqd1BQUWZXQVRicm5RT0M5YXlsNG8wc0RXN1BVV3BuQ0pyRXpFTEdaNUExYUMtejVvZkdkZWREQkkyS1JjdTd5bHdGOXNqeEg4clJFSXZmcGZtSW9WaWNwRXJYV1R3NFRyRjNBbW5QWHfSAXtBVV95cUxObkZ3LXh6QlNoOVRubWdtSDV4UE1jNXYwN08yUWxseXg3TF9oV254LTlIZFNidm9na0xaT3lrTmpJRUFIWHhXRDRxZjFhcEgxSDVNandHc3JaSXk3TXJsakNyV3NqTm5OX2FGd3BIaUo4NzUyaFJNUzk5Slk?oc=5",
+          "summary": "These 10 charts show what changed in AI in 2026 MIT Technology Review"
         }
       ],
       "sourcesCount": 1
@@ -1889,6 +2033,42 @@
       "sourcesCount": 1
     },
     {
+      "id": "82abc5fe95be",
+      "title": "Nobelpreise in Stockholm und Oslo verliehen - auch Deutsche geehrt",
+      "summary": "In Stockholm und Oslo sind die diesjährigen Nobelpreise verliehen worden. Zu den Geehrten zählten auch zwei deutsche Forscher.",
+      "link": "https://www.tagesschau.de/wissen/forschung/nobelpreise-in-stockholm-und-oslo-verliehen-100.html",
+      "sourceName": "Tagesschau Wissen",
+      "region": "international",
+      "topic": "wissenschaft",
+      "time": "Thu, 10 Dec 2026 19:26:09 +0100",
+      "coverage": [
+        {
+          "sourceName": "Tagesschau Wissen",
+          "link": "https://www.tagesschau.de/wissen/forschung/nobelpreise-in-stockholm-und-oslo-verliehen-100.html",
+          "summary": "In Stockholm und Oslo sind die diesjährigen Nobelpreise verliehen worden. Zu den Geehrten zählten auch zwei deutsche Forscher."
+        }
+      ],
+      "sourcesCount": 1
+    },
+    {
+      "id": "d1e59f70e4a5",
+      "title": "Medizin-Nobelpreis geht auch an zwei deutsche Wissenschaftler",
+      "summary": "Medizin-Nobelpreis geht auch an zwei deutsche Wissenschaftler",
+      "link": "https://www.tagesschau.de/video/video-1699056.html",
+      "sourceName": "Tagesschau Wissen",
+      "region": "germany",
+      "topic": "wissenschaft",
+      "time": "Thu, 10 Dec 2026 17:36:33 +0100",
+      "coverage": [
+        {
+          "sourceName": "Tagesschau Wissen",
+          "link": "https://www.tagesschau.de/video/video-1699056.html",
+          "summary": "Medizin-Nobelpreis geht auch an zwei deutsche Wissenschaftler"
+        }
+      ],
+      "sourcesCount": 1
+    },
+    {
       "id": "bef2e1095cce",
       "title": "Türk matematikçinin yapay zeka yardımıyla çözdüğünü söylediği sorular dünya gündeminde",
       "summary": "Modern matematiğin onlarca yıldır çözülemeyen bazı problemleri yapay zeka desteğiyle çözdüğünü öne süren Türk matematikçi Levent Alpöge'nin iddialarının doğrulanması, matematik tarihinde yeni bir dönemin başlangıcı olabilir.",
@@ -1902,6 +2082,24 @@
           "sourceName": "TRT Haber Technologie",
           "link": "https://www.trthaber.com/haber/bilim-teknoloji/turk-matematikcinin-yapay-zeka-yardimiyla-cozdugunu-soyledigi-sorular-dunya-gundeminde-966132.html",
           "summary": "Modern matematiğin onlarca yıldır çözülemeyen bazı problemleri yapay zeka desteğiyle çözdüğünü öne süren Türk matematikçi Levent Alpöge'nin iddialarının doğrulanması, matematik tarihinde yeni bir dönemin başlangıcı olabilir."
+        }
+      ],
+      "sourcesCount": 1
+    },
+    {
+      "id": "00973b842cc9",
+      "title": "Mission im Weltall: Merkur-Sonde BepiColombo erfolgreich getrennt",
+      "summary": "Acht Jahre ist die Weltraumsonde BepiColombo bereits unterwegs. Jetzt gelang ein besonders kritisches Manöver der Mission: Die Sonde trennte sich in zwei Teilsonden auf.",
+      "link": "https://www.tagesschau.de/wissen/weltraum/weltraumsonde-bepicolombo-getrennt-100.html",
+      "sourceName": "Tagesschau Wissen",
+      "region": "international",
+      "topic": "wissenschaft",
+      "time": "Thu, 10 Dec 2026 13:56:00 +0100",
+      "coverage": [
+        {
+          "sourceName": "Tagesschau Wissen",
+          "link": "https://www.tagesschau.de/wissen/weltraum/weltraumsonde-bepicolombo-getrennt-100.html",
+          "summary": "Acht Jahre ist die Weltraumsonde BepiColombo bereits unterwegs. Jetzt gelang ein besonders kritisches Manöver der Mission: Die Sonde trennte sich in zwei Teilsonden auf."
         }
       ],
       "sourcesCount": 1
@@ -2033,6 +2231,42 @@
       "sourcesCount": 1
     },
     {
+      "id": "9844ffa91ba0",
+      "title": "Facharzt-Termine & IGel-Leistungen",
+      "summary": "Wer besonders dringend einen Facharzt-Termin braucht, soll in Zukunft höchstens 7 Tage warten. Der Medizinische Dienst des Bundes übt Kritik an sogenannten IGel-Leistungen: individuelle Gesundheitsleistungen, für die Patienten selber zahlen müssen.",
+      "link": "https://www.tagesschau.de/video/video-1694796.html",
+      "sourceName": "Tagesschau Wissen",
+      "region": "international",
+      "topic": "wissenschaft",
+      "time": "Thu, 03 Dec 2026 21:20:52 +0100",
+      "coverage": [
+        {
+          "sourceName": "Tagesschau Wissen",
+          "link": "https://www.tagesschau.de/video/video-1694796.html",
+          "summary": "Wer besonders dringend einen Facharzt-Termin braucht, soll in Zukunft höchstens 7 Tage warten. Der Medizinische Dienst des Bundes übt Kritik an sogenannten IGel-Leistungen: individuelle Gesundheitsleistungen, für die Patienten selber zahlen müssen."
+        }
+      ],
+      "sourcesCount": 1
+    },
+    {
+      "id": "1414d80e6ce3",
+      "title": "Bundesgericht: Nachweis über Masernimpfung für Schulkinder verpflichtend",
+      "summary": "Die Masernschutzpflicht für Schulkinder ist rechtens. Das hat das Bundesverwaltungsgericht entschieden.",
+      "link": "https://www.tagesschau.de/wissen/gesundheit/masern-impfnachweis-pflicht-100.html",
+      "sourceName": "Tagesschau Wissen",
+      "region": "international",
+      "topic": "technologie",
+      "time": "Thu, 03 Dec 2026 18:14:48 +0100",
+      "coverage": [
+        {
+          "sourceName": "Tagesschau Wissen",
+          "link": "https://www.tagesschau.de/wissen/gesundheit/masern-impfnachweis-pflicht-100.html",
+          "summary": "Die Masernschutzpflicht für Schulkinder ist rechtens. Das hat das Bundesverwaltungsgericht entschieden."
+        }
+      ],
+      "sourcesCount": 1
+    },
+    {
       "id": "1df1accfd0f6",
       "title": "A Sport for All: Celebrating Para Table Tennis on International Day of Persons with Disabilities - International Table Tennis Federation",
       "summary": "A Sport for All: Celebrating Para Table Tennis on International Day of Persons with Disabilities International Table Tennis Federation",
@@ -2100,6 +2334,132 @@
           "sourceName": "Google News – International Business",
           "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOT2NQaVFWNUxLb0xSOXNTamFlOW9UVUt0NU1XQmF6WTJrOUhUOVNJTkdIYTI2TjRrQWJ2ZDV6Vy02ekxrNW9aNU1tTXRoUnFkTURzczQ0S2JIMzA5UThCTHZaTGpmbkJnOXNJUmY5M2NWd1hDeGxwMWg5S2NDcUdVVlRpQTVBMGlUZTR2QjRrTm9VXy1SbkZKQ0hwRi1nWDhOdmlYOWQ5cG83eU9PRnR3eVBrY3lSYnM?oc=5",
           "summary": "How the International Business Dual Degree Program Shaped a Student’s Journey Poole College of Management"
+        }
+      ],
+      "sourcesCount": 1
+    },
+    {
+      "id": "c01b8ae47968",
+      "title": "Kremlin using sport to legitimise aggression, says Estonia PM as he pushes for EU ban on Russian athletes - The Guardian",
+      "summary": "Kremlin using sport to legitimise aggression, says Estonia PM as he pushes for EU ban on Russian athletes The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNX1dzSHh0Y1cyWWZLQ0hlUDVkN3VwOFdqNDI0eGQtWFhLSUNJaUpYNmNaOTBtYlJMclMyQUFyMEc3QTBERXpzNjlhd3A5dEZKdGM4SVFvYXhRU3VjdmRia2RzTjZfTmN5YXR0MWxyYUJnMjhwNXFNQ3RqMTJ3OEhEWHlpLTlrWHdCbUNMSWxSVDMxakYzSEhjeFdxTWFDdGJWMFRyeHBRZjlNM2V4SWV2c3N6VXFSMGs5dVBJMG9WZDBubFVZZUg4V3QyQnhhUQ?oc=5",
+      "sourceName": "Google News – International Sport",
+      "region": "international",
+      "topic": "sport",
+      "time": "Sun, 29 Nov 2026 08:00:00 GMT",
+      "coverage": [
+        {
+          "sourceName": "Google News – International Sport",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNX1dzSHh0Y1cyWWZLQ0hlUDVkN3VwOFdqNDI0eGQtWFhLSUNJaUpYNmNaOTBtYlJMclMyQUFyMEc3QTBERXpzNjlhd3A5dEZKdGM4SVFvYXhRU3VjdmRia2RzTjZfTmN5YXR0MWxyYUJnMjhwNXFNQ3RqMTJ3OEhEWHlpLTlrWHdCbUNMSWxSVDMxakYzSEhjeFdxTWFDdGJWMFRyeHBRZjlNM2V4SWV2c3N6VXFSMGs5dVBJMG9WZDBubFVZZUg4V3QyQnhhUQ?oc=5",
+          "summary": "Kremlin using sport to legitimise aggression, says Estonia PM as he pushes for EU ban on Russian athletes The Guardian"
+        }
+      ],
+      "sourcesCount": 1
+    },
+    {
+      "id": "197772fc27e2",
+      "title": "Van'da 5,7 büyüklüğünde deprem",
+      "summary": "Van'ın Muradiye ilçesi merkezli 5,7 büyüklüğünde deprem oldu. Ekipler saha taramalarına başladı.",
+      "link": "https://www.trthaber.com/haber/turkiye/vanda-57-buyuklugunde-deprem-967203.html",
+      "sourceName": "TRT Haber Türkei",
+      "region": "turkey",
+      "topic": "technologie",
+      "time": "Sun, 20 Dec 2026 00:49:00 +0300",
+      "coverage": [
+        {
+          "sourceName": "TRT Haber Türkei",
+          "link": "https://www.trthaber.com/haber/turkiye/vanda-57-buyuklugunde-deprem-967203.html",
+          "summary": "Van'ın Muradiye ilçesi merkezli 5,7 büyüklüğünde deprem oldu. Ekipler saha taramalarına başladı."
+        }
+      ],
+      "sourcesCount": 1
+    },
+    {
+      "id": "437e45cd29d1",
+      "title": "İşgalci İsrailliler bir aileyi 77 gündür evine hapsetti",
+      "summary": "Filistinlilerin topraklarını gasbeden İsraillilerin, işgal altındaki Batı Şeria'nın güneyindeki El Halil kentinde Filistinli bir ailenin evini 77 gündür aralıksız abluka altında tuttuğu ve ev sakinlerinin içeri girip çıkmak için İsrail tarafıyla koordinasyona başvurmak zorunda kaldığı belirtildi.",
+      "link": "https://www.trthaber.com/haber/dunya/isgalci-israilliler-bir-aileyi-77-gundur-evine-hapsetti-967202.html",
+      "sourceName": "TRT Haber Welt",
+      "region": "international",
+      "topic": "technologie",
+      "time": "Sun, 20 Dec 2026 00:27:00 +0300",
+      "coverage": [
+        {
+          "sourceName": "TRT Haber Welt",
+          "link": "https://www.trthaber.com/haber/dunya/isgalci-israilliler-bir-aileyi-77-gundur-evine-hapsetti-967202.html",
+          "summary": "Filistinlilerin topraklarını gasbeden İsraillilerin, işgal altındaki Batı Şeria'nın güneyindeki El Halil kentinde Filistinli bir ailenin evini 77 gündür aralıksız abluka altında tuttuğu ve ev sakinlerinin içeri girip çıkmak için İsrail tarafıyla koordinasyona başvurmak zorunda kaldığı belirtildi."
+        }
+      ],
+      "sourcesCount": 1
+    },
+    {
+      "id": "20c722a45c30",
+      "title": "Anthropic'ten yapay zeka geliştirilmesine güvenlik freni",
+      "summary": "ABD'li yapay zeka şirketi Anthropic'in kurucu ortaklarından Sam McCandlish, Claude yapay zeka modelinin, büyük dil modellerinin (LLM) ön eğitimine yönelik araştırmalarda kullanılmasını kısıtlayacaklarını bildirdi.",
+      "link": "https://www.trthaber.com/haber/dunya/anthropicten-yapay-zeka-gelistirilmesine-guvenlik-freni-967201.html",
+      "sourceName": "TRT Haber Welt",
+      "region": "turkey",
+      "topic": "politik",
+      "time": "Sun, 20 Dec 2026 00:22:00 +0300",
+      "coverage": [
+        {
+          "sourceName": "TRT Haber Welt",
+          "link": "https://www.trthaber.com/haber/dunya/anthropicten-yapay-zeka-gelistirilmesine-guvenlik-freni-967201.html",
+          "summary": "ABD'li yapay zeka şirketi Anthropic'in kurucu ortaklarından Sam McCandlish, Claude yapay zeka modelinin, büyük dil modellerinin (LLM) ön eğitimine yönelik araştırmalarda kullanılmasını kısıtlayacaklarını bildirdi."
+        }
+      ],
+      "sourcesCount": 1
+    },
+    {
+      "id": "931874628e0b",
+      "title": "Akdeniz'de 4 büyüklüğünde deprem",
+      "summary": "Akdeniz açıklarında saat 23.43'te 4 büyüklüğünde deprem meydana geldi.",
+      "link": "https://www.trthaber.com/haber/turkiye/akdenizde-4-buyuklugunde-deprem-967200.html",
+      "sourceName": "TRT Haber Türkei",
+      "region": "turkey",
+      "topic": "politik",
+      "time": "Sun, 20 Dec 2026 00:12:00 +0300",
+      "coverage": [
+        {
+          "sourceName": "TRT Haber Türkei",
+          "link": "https://www.trthaber.com/haber/turkiye/akdenizde-4-buyuklugunde-deprem-967200.html",
+          "summary": "Akdeniz açıklarında saat 23.43'te 4 büyüklüğünde deprem meydana geldi."
+        }
+      ],
+      "sourcesCount": 1
+    },
+    {
+      "id": "35c37d3e1428",
+      "title": "Kaçak sigara balonları yolcu uçağına çarptı",
+      "summary": "Litvanya'da meteoroloji balonlarına bağlı kaçak sigara yüklü kutular park halindeki yolcu uçağına çarparken, olayda uçak hasar görmedi.",
+      "link": "https://www.trthaber.com/haber/dunya/kacak-sigara-balonlari-yolcu-ucagina-carpti-967199.html",
+      "sourceName": "TRT Haber Welt",
+      "region": "turkey",
+      "topic": "technologie",
+      "time": "Sun, 20 Dec 2026 00:05:00 +0300",
+      "coverage": [
+        {
+          "sourceName": "TRT Haber Welt",
+          "link": "https://www.trthaber.com/haber/dunya/kacak-sigara-balonlari-yolcu-ucagina-carpti-967199.html",
+          "summary": "Litvanya'da meteoroloji balonlarına bağlı kaçak sigara yüklü kutular park halindeki yolcu uçağına çarparken, olayda uçak hasar görmedi."
+        }
+      ],
+      "sourcesCount": 1
+    },
+    {
+      "id": "d8eeb2b81f7f",
+      "title": "Illegale Drogen in Vapes - \"Baller-Liquids\" gefährden Jugendliche",
+      "summary": "Sie fallen nicht auf und sind einfach zu bekommen: sogenannte Baller-Liquids - starke Drogen für die E-Zigarette. Die Flüssigkeiten werden gezielt an Teenager verkauft.",
+      "link": "https://www.tagesschau.de/wissen/gesundheit/vapes-baller-liquids-drogen-jugendliche-100.html",
+      "sourceName": "Tagesschau Wissen",
+      "region": "international",
+      "topic": "wissenschaft",
+      "time": "Sun, 15 Nov 2026 05:11:26 +0100",
+      "coverage": [
+        {
+          "sourceName": "Tagesschau Wissen",
+          "link": "https://www.tagesschau.de/wissen/gesundheit/vapes-baller-liquids-drogen-jugendliche-100.html",
+          "summary": "Sie fallen nicht auf und sind einfach zu bekommen: sogenannte Baller-Liquids - starke Drogen für die E-Zigarette. Die Flüssigkeiten werden gezielt an Teenager verkauft."
         }
       ],
       "sourcesCount": 1
@@ -2177,6 +2537,24 @@
       "sourcesCount": 1
     },
     {
+      "id": "2d72381f8622",
+      "title": "Geminiden-Sternschnuppen erreichen ihren Höhepunkt",
+      "summary": "Ihre Entstehung war lange ein Rätsel: Der Sternschnuppenstrom der Geminiden steht kurz vor seinem Höhepunkt. Ihr Erscheinen am Nachthimmel verspricht ein Spektakel zu werden - doch das Wetter spielt wohl nicht mit.",
+      "link": "https://www.tagesschau.de/wissen/weltraum/sternschnuppen-geminiden-norddeutschland-100.html",
+      "sourceName": "Tagesschau Wissen",
+      "region": "international",
+      "topic": "wissenschaft",
+      "time": "Sun, 13 Dec 2026 09:05:31 +0100",
+      "coverage": [
+        {
+          "sourceName": "Tagesschau Wissen",
+          "link": "https://www.tagesschau.de/wissen/weltraum/sternschnuppen-geminiden-norddeutschland-100.html",
+          "summary": "Ihre Entstehung war lange ein Rätsel: Der Sternschnuppenstrom der Geminiden steht kurz vor seinem Höhepunkt. Ihr Erscheinen am Nachthimmel verspricht ein Spektakel zu werden - doch das Wetter spielt wohl nicht mit."
+        }
+      ],
+      "sourcesCount": 1
+    },
+    {
       "id": "25f248d78729",
       "title": "A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'",
       "summary": "Museums have changed over the last 20 years, with an arguably greater focus on parties, shops and experiences.",
@@ -2226,6 +2604,24 @@
           "sourceName": "TRT Haber Sport",
           "link": "https://www.trthaber.com/haber/spor/besiktastan-6-gollu-galibiyet-965627.html",
           "summary": "Süper Lig'in 14. haftasında Samsunspor'u konuk eden Beşiktaş, rakibini 6-2 mağlup etti."
+        }
+      ],
+      "sourcesCount": 1
+    },
+    {
+      "id": "fd794488476a",
+      "title": "Matthias Deiß, ARD Berlin, im Interview mit Bundespräsident Frank-Walter Steinmeier",
+      "summary": "Matthias Deiß, ARD Berlin, im Interview mit Bundespräsident Frank-Walter Steinmeier",
+      "link": "https://www.tagesschau.de/video/video-1675930.html",
+      "sourceName": "Tagesschau Wissen",
+      "region": "germany",
+      "topic": "politik",
+      "time": "Sun, 01 Nov 2026 09:01:01 +0100",
+      "coverage": [
+        {
+          "sourceName": "Tagesschau Wissen",
+          "link": "https://www.tagesschau.de/video/video-1675930.html",
+          "summary": "Matthias Deiß, ARD Berlin, im Interview mit Bundespräsident Frank-Walter Steinmeier"
         }
       ],
       "sourcesCount": 1
@@ -2303,6 +2699,168 @@
       "sourcesCount": 1
     },
     {
+      "id": "f4e1144a803d",
+      "title": "Müller: \"Vergleichbar mit der ersten Bayern-Meisterschaft\"",
+      "summary": "Thomas Müller in Feierlaune - aber die Stimme hält. Nach dem ersten MLS-Triumph mit den Vancouver Whitecaps meldet er sich live von der Siegerparade.",
+      "link": "https://www.zdfheute.de/sport/fussball-mls-thomas-mueller-vancouver-whitecaps-100.html",
+      "sourceName": "ZDF",
+      "region": "germany",
+      "topic": "politik",
+      "time": "Sat, 19 Dec 2026 23:06:00 +0100",
+      "coverage": [
+        {
+          "sourceName": "ZDF",
+          "link": "https://www.zdfheute.de/sport/fussball-mls-thomas-mueller-vancouver-whitecaps-100.html",
+          "summary": "Thomas Müller in Feierlaune - aber die Stimme hält. Nach dem ersten MLS-Triumph mit den Vancouver Whitecaps meldet er sich live von der Siegerparade."
+        }
+      ],
+      "sourcesCount": 1
+    },
+    {
+      "id": "3016f3c748ec",
+      "title": "Pietreczko als sechster Deutscher in Runde zwei der Darts-WM",
+      "summary": "Ricardo Pietreczko hat bei der Darts-WM 2027 als sechster deutscher Spieler die zweite Runde erreicht.",
+      "link": "https://www.sportschau.de/regional/rbb/rbb-darts-wm-pietreczko-als-sechster-deutscher-in-runde-zwei-100.html",
+      "sourceName": "Tagesschau Sport",
+      "region": "germany",
+      "topic": "sport",
+      "time": "Sat, 19 Dec 2026 22:47:22 +0100",
+      "coverage": [
+        {
+          "sourceName": "Tagesschau Sport",
+          "link": "https://www.sportschau.de/regional/rbb/rbb-darts-wm-pietreczko-als-sechster-deutscher-in-runde-zwei-100.html",
+          "summary": "Ricardo Pietreczko hat bei der Darts-WM 2027 als sechster deutscher Spieler die zweite Runde erreicht."
+        }
+      ],
+      "sourcesCount": 1
+    },
+    {
+      "id": "b4636fe5bd62",
+      "title": "Weihnachts-Showdown in der Bundesliga und MLS-Sieger Thomas Müller",
+      "summary": "\"das aktuelle sportstudio\" berichtet von den Spielen der 1. Bundesliga, zeigt Ausschnitte des Abendspiels als Free-TV-Premiere und den Sport des Tages.",
+      "link": "https://www.zdf.de/video/shows/das-aktuelle-sportstudio-220/das-aktuelle-sportstudio-vom-19-dezember-2026-100",
+      "sourceName": "ZDF",
+      "region": "international",
+      "topic": "sport",
+      "time": "Sat, 19 Dec 2026 22:30:00 +0100",
+      "coverage": [
+        {
+          "sourceName": "ZDF",
+          "link": "https://www.zdf.de/video/shows/das-aktuelle-sportstudio-220/das-aktuelle-sportstudio-vom-19-dezember-2026-100",
+          "summary": "\"das aktuelle sportstudio\" berichtet von den Spielen der 1. Bundesliga, zeigt Ausschnitte des Abendspiels als Free-TV-Premiere und den Sport des Tages."
+        }
+      ],
+      "sourcesCount": 1
+    },
+    {
+      "id": "3cf70b6a0c62",
+      "title": "Magdeburg gewinnt Schlagabtausch in Bochum",
+      "summary": "Zweimal den Ausgleich kassiert und am Ende doch gewonnen - der 1. FC Magdeburg hat ein rasantes Spiel beim VfL Bochum für sich entscheiden.",
+      "link": "https://www.sportschau.de/fussball/bundesliga2/magdeburg-gewinnt-schlagabtausch-in-bochum,spielbericht-vfl-bochum-magdeburg-100.html",
+      "sourceName": "Tagesschau Sport",
+      "region": "international",
+      "topic": "sport",
+      "time": "Sat, 19 Dec 2026 22:26:21 +0100",
+      "coverage": [
+        {
+          "sourceName": "Tagesschau Sport",
+          "link": "https://www.sportschau.de/fussball/bundesliga2/magdeburg-gewinnt-schlagabtausch-in-bochum,spielbericht-vfl-bochum-magdeburg-100.html",
+          "summary": "Zweimal den Ausgleich kassiert und am Ende doch gewonnen - der 1. FC Magdeburg hat ein rasantes Spiel beim VfL Bochum für sich entscheiden."
+        }
+      ],
+      "sourcesCount": 1
+    },
+    {
+      "id": "3b078bc5f0c5",
+      "title": "Tarım işçilerini taşıyan minibüs devrildi: 1 ölü",
+      "summary": "Şanlıurfa'nın Karaköprü ilçesinde tarım işçilerini taşıyan minibüsün devrilmesi sonucu 1 kişi hayatını kaybetti, 7 kişi yaralandı.",
+      "link": "https://www.trthaber.com/haber/turkiye/tarim-iscilerini-tasiyan-minibus-devrildi-1-olu-967195.html",
+      "sourceName": "TRT Haber Türkei",
+      "region": "turkey",
+      "topic": "technologie",
+      "time": "Sat, 19 Dec 2026 22:24:00 +0300",
+      "coverage": [
+        {
+          "sourceName": "TRT Haber Türkei",
+          "link": "https://www.trthaber.com/haber/turkiye/tarim-iscilerini-tasiyan-minibus-devrildi-1-olu-967195.html",
+          "summary": "Şanlıurfa'nın Karaköprü ilçesinde tarım işçilerini taşıyan minibüsün devrilmesi sonucu 1 kişi hayatını kaybetti, 7 kişi yaralandı."
+        }
+      ],
+      "sourcesCount": 1
+    },
+    {
+      "id": "25e22a536817",
+      "title": "India's Kumar extends record return for Asian darts",
+      "summary": "India's Nitin Kumar upsets Mike De Dekker to extend a record winning return for Asian darts at the World Championship, where Lisa Ashton is defeated by Dave Chisnall to leave Beau Greaves as the final woman in the field.",
+      "link": "https://www.bbc.co.uk/sport/darts/articles/cm5y1yvveql2o?at_medium=RSS&at_campaign=rss",
+      "sourceName": "BBC Sport",
+      "region": "international",
+      "topic": "sport",
+      "time": "Sat, 19 Dec 2026 22:21:09 GMT",
+      "coverage": [
+        {
+          "sourceName": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/darts/articles/cm5y1yvveql2o?at_medium=RSS&at_campaign=rss",
+          "summary": "India's Nitin Kumar upsets Mike De Dekker to extend a record winning return for Asian darts at the World Championship, where Lisa Ashton is defeated by Dave Chisnall to leave Beau Greaves as the final woman in the field."
+        }
+      ],
+      "sourcesCount": 1
+    },
+    {
+      "id": "1d7e97f0f42f",
+      "title": "ABD istihbaratı: Sırbistan'daki patlamadan Rusya sorumlu",
+      "summary": "ABD istihbarat kurumlarının, Sırbistan'ın başkenti Belgrad yakınlarındaki Baric'te faaliyet gösteren mühimmat fabrikasında meydana gelen ve 16 kişinin ölümüne yol açan patlamadan Rus istihbaratının sorumlu olduğunu değerlendirdiği öne sürüldü.",
+      "link": "https://www.trthaber.com/haber/dunya/abd-istihbarati-sirbistandaki-patlamadan-rusya-sorumlu-967196.html",
+      "sourceName": "TRT Haber Welt",
+      "region": "international",
+      "topic": "technologie",
+      "time": "Sat, 19 Dec 2026 22:21:00 +0300",
+      "coverage": [
+        {
+          "sourceName": "TRT Haber Welt",
+          "link": "https://www.trthaber.com/haber/dunya/abd-istihbarati-sirbistandaki-patlamadan-rusya-sorumlu-967196.html",
+          "summary": "ABD istihbarat kurumlarının, Sırbistan'ın başkenti Belgrad yakınlarındaki Baric'te faaliyet gösteren mühimmat fabrikasında meydana gelen ve 16 kişinin ölümüne yol açan patlamadan Rus istihbaratının sorumlu olduğunu değerlendirdiği öne sürüldü."
+        }
+      ],
+      "sourcesCount": 1
+    },
+    {
+      "id": "cbe04a8ea17c",
+      "title": "Domuz saldırısında yaralanan kişi mahsur kaldığı yerden kurtarıldı",
+      "summary": "Elazığ'ın Sivrice ilçesinde domuz saldırısında yaralanan kişi, mahsur kaldığı yerden kurtarıldı.",
+      "link": "https://www.trthaber.com/haber/turkiye/domuz-saldirisinda-yaralanan-kisi-mahsur-kaldigi-yerden-kurtarildi-967194.html",
+      "sourceName": "TRT Haber Türkei",
+      "region": "turkey",
+      "topic": "technologie",
+      "time": "Sat, 19 Dec 2026 22:18:00 +0300",
+      "coverage": [
+        {
+          "sourceName": "TRT Haber Türkei",
+          "link": "https://www.trthaber.com/haber/turkiye/domuz-saldirisinda-yaralanan-kisi-mahsur-kaldigi-yerden-kurtarildi-967194.html",
+          "summary": "Elazığ'ın Sivrice ilçesinde domuz saldırısında yaralanan kişi, mahsur kaldığı yerden kurtarıldı."
+        }
+      ],
+      "sourcesCount": 1
+    },
+    {
+      "id": "cf5b60c8d1b6",
+      "title": "Edwards submits Bouafia and calls out Van Steenis",
+      "summary": "Britain's Fabian Edwards sets his sights on PFL middleweight champion Costello van Steenis after a first-round submission win over Ilian Bouafia in Lyon.",
+      "link": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c6y4j49mwzdeo?at_medium=RSS&at_campaign=rss",
+      "sourceName": "BBC Sport",
+      "region": "international",
+      "topic": "technologie",
+      "time": "Sat, 19 Dec 2026 22:10:23 GMT",
+      "coverage": [
+        {
+          "sourceName": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c6y4j49mwzdeo?at_medium=RSS&at_campaign=rss",
+          "summary": "Britain's Fabian Edwards sets his sights on PFL middleweight champion Costello van Steenis after a first-round submission win over Ilian Bouafia in Lyon."
+        }
+      ],
+      "sourcesCount": 1
+    },
+    {
       "id": "891a274983c7",
       "title": "Galatasaray son dakikada 2 puan kaybetti",
       "summary": "Galatasaray, Süper Lig'in 16. haftasında son dakikalarda yediği golle sahasında Corendon Alanyaspor ile 1-1 berabere kaldı.",
@@ -2316,6 +2874,24 @@
           "sourceName": "TRT Haber Sport",
           "link": "https://www.trthaber.com/haber/spor/galatasaray-son-dakikada-2-puan-kaybetti-967193.html",
           "summary": "Galatasaray, Süper Lig'in 16. haftasında son dakikalarda yediği golle sahasında Corendon Alanyaspor ile 1-1 berabere kaldı."
+        }
+      ],
+      "sourcesCount": 1
+    },
+    {
+      "id": "cbf3392797a2",
+      "title": "Two-goal Gakpo offers Liverpool timely reminder of quality",
+      "summary": "Liverpool's win over Tottenham showed that Cody Gakpo is still a valuable asset for Andoni Iraola's side.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cr5y1yz7g0k3o?at_medium=RSS&at_campaign=rss",
+      "sourceName": "BBC Sport",
+      "region": "turkey",
+      "topic": "sport",
+      "time": "Sat, 19 Dec 2026 21:58:13 GMT",
+      "coverage": [
+        {
+          "sourceName": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cr5y1yz7g0k3o?at_medium=RSS&at_campaign=rss",
+          "summary": "Liverpool's win over Tottenham showed that Cody Gakpo is still a valuable asset for Andoni Iraola's side."
         }
       ],
       "sourcesCount": 1
@@ -2339,6 +2915,24 @@
       "sourcesCount": 1
     },
     {
+      "id": "7baf335ab99e",
+      "title": "Melania Trump accuses Republican lawmaker of 'baseless lies' about Epstein files - Reuters",
+      "summary": "Melania Trump accuses Republican lawmaker of 'baseless lies' about Epstein files Reuters",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdkY1SWEyXzRLN2k4TXZjQ2k5R2laTVZ1SDR4cWFIdlZSV3N1a1lhelRxWXNURGszSDVCcjdYalpxSnRyYXhoN3NsWjgyUTJEZFlNRE9HSFplejNmRXUyaEp5a3VNWGtfdGN3Q3FkTGRyMDlfSzNmT1lhSUtGbXNkY1NzMXhUMjJuSUF0RmxIVG5wUGhpYTgtcFZiTkppWjVhMERELWdtQnpmSTg3SFBXOGV4d2JDYlBheW9BMA?oc=5",
+      "sourceName": "Google News – Reuters",
+      "region": "international",
+      "topic": "politik",
+      "time": "Sat, 19 Dec 2026 21:35:03 GMT",
+      "coverage": [
+        {
+          "sourceName": "Google News – Reuters",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdkY1SWEyXzRLN2k4TXZjQ2k5R2laTVZ1SDR4cWFIdlZSV3N1a1lhelRxWXNURGszSDVCcjdYalpxSnRyYXhoN3NsWjgyUTJEZFlNRE9HSFplejNmRXUyaEp5a3VNWGtfdGN3Q3FkTGRyMDlfSzNmT1lhSUtGbXNkY1NzMXhUMjJuSUF0RmxIVG5wUGhpYTgtcFZiTkppWjVhMERELWdtQnpmSTg3SFBXOGV4d2JDYlBheW9BMA?oc=5",
+          "summary": "Melania Trump accuses Republican lawmaker of 'baseless lies' about Epstein files Reuters"
+        }
+      ],
+      "sourcesCount": 1
+    },
+    {
       "id": "d276b5da8bc0",
       "title": "Vanda bir depoda yangın",
       "summary": "Van’ın İpekyolu ilçesinde inşaat malzemelerinin olduğu bir depoda çıkan yangına müdahale ediliyor.",
@@ -2352,6 +2946,60 @@
           "sourceName": "TRT Haber Türkei",
           "link": "https://www.trthaber.com/haber/turkiye/vanda-bir-depoda-yangin-967191.html",
           "summary": "Van’ın İpekyolu ilçesinde inşaat malzemelerinin olduğu bir depoda çıkan yangına müdahale ediliyor."
+        }
+      ],
+      "sourcesCount": 1
+    },
+    {
+      "id": "8f1908033338",
+      "title": "International Business: Australian retailers report cyber incidents amid shopping rush - Gulf Daily News (Bahrain)",
+      "summary": "International Business: Australian retailers report cyber incidents amid shopping rush Gulf Daily News (Bahrain)",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5PYUVZSWQzcTZnaGFwNnhKZDd5TzFpWXAwS1YxMEF2ZjlGNEN2V0dLM2ZTQ3FnX1gwT3BJb2VpYjU5UUM4SkRjOUY0bjQxbkZmQ2hz?oc=5",
+      "sourceName": "Google News – International Business",
+      "region": "international",
+      "topic": "technologie",
+      "time": "Sat, 19 Dec 2026 21:18:47 GMT",
+      "coverage": [
+        {
+          "sourceName": "Google News – International Business",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5PYUVZSWQzcTZnaGFwNnhKZDd5TzFpWXAwS1YxMEF2ZjlGNEN2V0dLM2ZTQ3FnX1gwT3BJb2VpYjU5UUM4SkRjOUY0bjQxbkZmQ2hz?oc=5",
+          "summary": "International Business: Australian retailers report cyber incidents amid shopping rush Gulf Daily News (Bahrain)"
+        }
+      ],
+      "sourcesCount": 1
+    },
+    {
+      "id": "80eb26c9c1d4",
+      "title": "Borussia Dortmund verliert bei RB Leipzig die Nerven",
+      "summary": "Zwei Platzverweise und null Chance: Der BVB erlebt bei RB Leipzig einen bitteren Abend und verpasst damit die Wintermeisterschaft.",
+      "link": "https://www.sportschau.de/fussball/bundesliga/leipzig-spielt-mit-harmlosem-bvb-katz-und-maus,spielbericht-rb-leipzig-borussia-dortmund-116.html",
+      "sourceName": "Tagesschau Sport",
+      "region": "international",
+      "topic": "sport",
+      "time": "Sat, 19 Dec 2026 21:14:27 +0100",
+      "coverage": [
+        {
+          "sourceName": "Tagesschau Sport",
+          "link": "https://www.sportschau.de/fussball/bundesliga/leipzig-spielt-mit-harmlosem-bvb-katz-und-maus,spielbericht-rb-leipzig-borussia-dortmund-116.html",
+          "summary": "Zwei Platzverweise und null Chance: Der BVB erlebt bei RB Leipzig einen bitteren Abend und verpasst damit die Wintermeisterschaft."
+        }
+      ],
+      "sourcesCount": 1
+    },
+    {
+      "id": "2ea0bbf1b306",
+      "title": "Hunderte Festnahmen bei landesweiten Protesten in Frankreich",
+      "summary": "Begleitet von einem massiven Polizeiaufgebot haben in Frankreich erneut Tausende Menschen gegen soziale Ungleichheit und hohe Preise demonstriert. Laut Innenminister Nuñez wurden fast 700 Menschen festgenommen.",
+      "link": "https://www.tagesschau.de/ausland/europa/frankreich-proteste-262.html",
+      "sourceName": "Tagesschau Ausland",
+      "region": "international",
+      "topic": "politik",
+      "time": "Sat, 19 Dec 2026 21:11:20 +0100",
+      "coverage": [
+        {
+          "sourceName": "Tagesschau Ausland",
+          "link": "https://www.tagesschau.de/ausland/europa/frankreich-proteste-262.html",
+          "summary": "Begleitet von einem massiven Polizeiaufgebot haben in Frankreich erneut Tausende Menschen gegen soziale Ungleichheit und hohe Preise demonstriert. Laut Innenminister Nuñez wurden fast 700 Menschen festgenommen."
         }
       ],
       "sourcesCount": 1
@@ -2375,6 +3023,173 @@
       "sourcesCount": 1
     },
     {
+      "id": "01b4d12de041",
+      "title": "Gakpo lässt Liverpool gegen die \"Spurs\" jubeln",
+      "summary": "Der FC Liverpool hat dank zweier Treffer von Cody Gakpo gegen Tottenham einen wichtigen Sieg in der Premier League gefeiert und hält den Anschluss an die Spitze.",
+      "link": "https://www.sportschau.de/fussball/premier-league/gakpo-laesst-liverpool-gegen-die-spurs-jubeln,liverpool-tottenham-bericht-100.html",
+      "sourceName": "Tagesschau Sport",
+      "region": "turkey",
+      "topic": "sport",
+      "time": "Sat, 19 Dec 2026 21:04:18 +0100",
+      "coverage": [
+        {
+          "sourceName": "Tagesschau Sport",
+          "link": "https://www.sportschau.de/fussball/premier-league/gakpo-laesst-liverpool-gegen-die-spurs-jubeln,liverpool-tottenham-bericht-100.html",
+          "summary": "Der FC Liverpool hat dank zweier Treffer von Cody Gakpo gegen Tottenham einen wichtigen Sieg in der Premier League gefeiert und hält den Anschluss an die Spitze."
+        }
+      ],
+      "sourcesCount": 1
+    },
+    {
+      "id": "e1710aea4152",
+      "title": "New Colorado school says students can learn faster with AI, puts technology to the test - CBS News",
+      "summary": "New Colorado school says students can learn faster with AI, puts technology to the test CBS News",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdWx1b1k2UTVHdlhSQkYyY1c5TDhQRkZMTWN2YlpoTEtWNm9Ibm5lWEJKaVc0UDZDcG9YLUUyQXhvUUVwTy1LUEVadjVveXhRWUpTMkoyLXd6bmRPTlpiTk1ob3E1OGg5d05NOE91a0xUMHJfM3hKY2szSHU0TWJ6R0pwVEt3Tk5xMUQ5VGFfZl9zZw?oc=5",
+      "sourceName": "Google News – International Technology",
+      "region": "international",
+      "topic": "technologie",
+      "time": "Sat, 19 Dec 2026 20:53:13 GMT",
+      "coverage": [
+        {
+          "sourceName": "Google News – International Technology",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdWx1b1k2UTVHdlhSQkYyY1c5TDhQRkZMTWN2YlpoTEtWNm9Ibm5lWEJKaVc0UDZDcG9YLUUyQXhvUUVwTy1LUEVadjVveXhRWUpTMkoyLXd6bmRPTlpiTk1ob3E1OGg5d05NOE91a0xUMHJfM3hKY2szSHU0TWJ6R0pwVEt3Tk5xMUQ5VGFfZl9zZw?oc=5",
+          "summary": "New Colorado school says students can learn faster with AI, puts technology to the test CBS News"
+        },
+        {
+          "sourceName": "Google News – International Technology",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTVBxRm55ZlJ1alhCTFJRd1plTjBWNDk5NlpoUzFyRno2V0xmbHgyVHJ4ZE1VTnIzUnNMcUVsb28zNDJtYjFVSEMzZGxDaFVzaGN1cWJyeC1iMjRJTkZMVGJrR2dad0Y1cUpHLXlxYllFREl5UF9ZWTJCc3piSEN2ZXdzN0FyV0JldFVVd0JEdVA3WFpR?oc=5",
+          "summary": "New Colorado school puts AI technology to the test CBS News"
+        }
+      ],
+      "sourcesCount": 2
+    },
+    {
+      "id": "b6c7b9d35679",
+      "title": "Schlagzeilen",
+      "summary": "Schlagzeilen zu aktuellen Ereignissen - kurze Nachrichten im Ticker",
+      "link": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html",
+      "sourceName": "ZDF",
+      "region": "germany",
+      "topic": "politik",
+      "time": "Sat, 19 Dec 2026 20:52:00 +0100",
+      "coverage": [
+        {
+          "sourceName": "ZDF",
+          "link": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html",
+          "summary": "Schlagzeilen zu aktuellen Ereignissen - kurze Nachrichten im Ticker"
+        }
+      ],
+      "sourcesCount": 1
+    },
+    {
+      "id": "0c5e696e99fa",
+      "title": "Watkins attracting Premier League interest - Sunday's gossip",
+      "summary": "Ollie Watkins might be handed a route back to the Premier League, Manchester United are assessing left-back options, Dominik Szoboszlai is considering his Liverpool future, plus more.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/ck3wgw7pg9p0o?at_medium=RSS&at_campaign=rss",
+      "sourceName": "BBC Sport",
+      "region": "international",
+      "topic": "technologie",
+      "time": "Sat, 19 Dec 2026 20:47:37 GMT",
+      "coverage": [
+        {
+          "sourceName": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/football/articles/ck3wgw7pg9p0o?at_medium=RSS&at_campaign=rss",
+          "summary": "Ollie Watkins might be handed a route back to the Premier League, Manchester United are assessing left-back options, Dominik Szoboszlai is considering his Liverpool future, plus more."
+        }
+      ],
+      "sourcesCount": 1
+    },
+    {
+      "id": "7b3fb15aeb6b",
+      "title": "‘Security concern’ causes healthcare technology outage across NC, US - Raleigh News & Observer",
+      "summary": "‘Security concern’ causes healthcare technology outage across NC, US Raleigh News & Observer",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9HSy13Ml9WMmF5MzBhYTVxUHVYaGpDSFRhblBBWFlsdXd6czk4eDRPSThmMGZiN0o5Wnl0Z2YtRzhjbHk5XzhKR0JteDdVTWZBR0E4STlBekZRT0twM0FoM0xvY3EycTctTDFaMW96UHlxZ9IBckFVX3lxTE9rdF94N2JLanl4ME93RTgwX2tRdWlwWjctd0NtNUdVaGgzdVN1dzhock9ZNGxSSWxkOGRhQk9XQUxWZHhhLUlvNzM4MFlzUVhyemstRTh3SEdzd1VlN0VkV2JxcnFwYXNlR3VkTFVVTUdYQQ?oc=5",
+      "sourceName": "Google News – International Technology",
+      "region": "international",
+      "topic": "technologie",
+      "time": "Sat, 19 Dec 2026 20:45:00 GMT",
+      "coverage": [
+        {
+          "sourceName": "Google News – International Technology",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9HSy13Ml9WMmF5MzBhYTVxUHVYaGpDSFRhblBBWFlsdXd6czk4eDRPSThmMGZiN0o5Wnl0Z2YtRzhjbHk5XzhKR0JteDdVTWZBR0E4STlBekZRT0twM0FoM0xvY3EycTctTDFaMW96UHlxZ9IBckFVX3lxTE9rdF94N2JLanl4ME93RTgwX2tRdWlwWjctd0NtNUdVaGgzdVN1dzhock9ZNGxSSWxkOGRhQk9XQUxWZHhhLUlvNzM4MFlzUVhyemstRTh3SEdzd1VlN0VkV2JxcnFwYXNlR3VkTFVVTUdYQQ?oc=5",
+          "summary": "‘Security concern’ causes healthcare technology outage across NC, US Raleigh News & Observer"
+        }
+      ],
+      "sourcesCount": 1
+    },
+    {
+      "id": "60d13c771257",
+      "title": "Spurs denied 'clear penalty' in Liverpool defeat - De Zerbi",
+      "summary": "Tottenham manager Roberto De Zerbi questions VAR's decision not to award his side a penalty for Bradley Barcola's challenge on Destiny Udogie following their 2-1 Premier League defeat at Liverpool.",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cvn0d07gz05jo?at_medium=RSS&at_campaign=rss",
+      "sourceName": "BBC Sport",
+      "region": "international",
+      "topic": "sport",
+      "time": "Sat, 19 Dec 2026 20:41:48 GMT",
+      "coverage": [
+        {
+          "sourceName": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/football/videos/cvn0d07gz05jo?at_medium=RSS&at_campaign=rss",
+          "summary": "Tottenham manager Roberto De Zerbi questions VAR's decision not to award his side a penalty for Bradley Barcola's challenge on Destiny Udogie following their 2-1 Premier League defeat at Liverpool."
+        }
+      ],
+      "sourcesCount": 1
+    },
+    {
+      "id": "633d774ffe07",
+      "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+      "summary": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
+      "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+      "sourceName": "BBC World",
+      "region": "international",
+      "topic": "technologie",
+      "time": "Sat, 19 Dec 2026 20:38:17 GMT",
+      "coverage": [
+        {
+          "sourceName": "BBC World",
+          "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+          "summary": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife."
+        }
+      ],
+      "sourcesCount": 1
+    },
+    {
+      "id": "02f61c50d505",
+      "title": "Disney Acquires New Technology License From Character.ai - Disney Food Blog",
+      "summary": "Disney Acquires New Technology License From Character.ai Disney Food Blog",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOU3VPemZmT25KUFFsS2w2eE41ajdWNURnMXFhVU1za3pyaVJXem5ld3lqU2hmbnlzbVFUUWJMaEtpa3gzRmJPcW1hNkhqZ1ZERTFXYVJTX19BaExGUlN0emJRVXhEUDNTVVNWa0VSOVd6MGU5dGhNNFY0eFhiUjViRGZNWnlZRXVkNGhWek5NSFg5ZElRaWNwTTF3T3JyQlJa?oc=5",
+      "sourceName": "Google News – International Technology",
+      "region": "international",
+      "topic": "technologie",
+      "time": "Sat, 19 Dec 2026 20:35:29 GMT",
+      "coverage": [
+        {
+          "sourceName": "Google News – International Technology",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOU3VPemZmT25KUFFsS2w2eE41ajdWNURnMXFhVU1za3pyaVJXem5ld3lqU2hmbnlzbVFUUWJMaEtpa3gzRmJPcW1hNkhqZ1ZERTFXYVJTX19BaExGUlN0emJRVXhEUDNTVVNWa0VSOVd6MGU5dGhNNFY0eFhiUjViRGZNWnlZRXVkNGhWek5NSFg5ZElRaWNwTTF3T3JyQlJa?oc=5",
+          "summary": "Disney Acquires New Technology License From Character.ai Disney Food Blog"
+        }
+      ],
+      "sourcesCount": 1
+    },
+    {
+      "id": "52af9ecdd9c5",
+      "title": "McClaren takes interim charge of Rotherham after Bruce sacking",
+      "summary": "League Two strugglers Rotherham United sack boss Alex Bruce after less than five months in charge and replace him with head of football Steve McClaren.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cqx2vzknk8p8o?at_medium=RSS&at_campaign=rss",
+      "sourceName": "BBC Sport",
+      "region": "international",
+      "topic": "sport",
+      "time": "Sat, 19 Dec 2026 20:35:02 GMT",
+      "coverage": [
+        {
+          "sourceName": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cqx2vzknk8p8o?at_medium=RSS&at_campaign=rss",
+          "summary": "League Two strugglers Rotherham United sack boss Alex Bruce after less than five months in charge and replace him with head of football Steve McClaren."
+        }
+      ],
+      "sourcesCount": 1
+    },
+    {
       "id": "fab702195849",
       "title": "İstanbul'da polis uygulamalarında 33 kişi gözaltına alındı",
       "summary": "İstanbul Eyüpsultan'da çeşitli suçlardan aranan 31 kişi ile uyuşturucu suçlarına karıştığı belirlenen 2 şüpheli gözaltına alındı.",
@@ -2388,6 +3203,78 @@
           "sourceName": "TRT Haber Türkei",
           "link": "https://www.trthaber.com/haber/turkiye/istanbulda-polis-uygulamalarinda-33-kisi-gozaltina-alindi-967188.html",
           "summary": "İstanbul Eyüpsultan'da çeşitli suçlardan aranan 31 kişi ile uyuşturucu suçlarına karıştığı belirlenen 2 şüpheli gözaltına alındı."
+        }
+      ],
+      "sourcesCount": 1
+    },
+    {
+      "id": "834f839763fd",
+      "title": "Liverpool deserved win in 'high-level' game - Iraola",
+      "summary": "Andoni Iraola reacts to his Liverpool side's 2-1 win over Tottenham in an \"open and entertaining\" contest at Anfield.",
+      "link": "https://www.bbc.co.uk/sport/football/videos/c60mdmy8lv92o?at_medium=RSS&at_campaign=rss",
+      "sourceName": "BBC Sport",
+      "region": "international",
+      "topic": "technologie",
+      "time": "Sat, 19 Dec 2026 20:29:47 GMT",
+      "coverage": [
+        {
+          "sourceName": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/football/videos/c60mdmy8lv92o?at_medium=RSS&at_campaign=rss",
+          "summary": "Andoni Iraola reacts to his Liverpool side's 2-1 win over Tottenham in an \"open and entertaining\" contest at Anfield."
+        }
+      ],
+      "sourcesCount": 1
+    },
+    {
+      "id": "fbb7ef07c447",
+      "title": "US Links Russia's GRU Military Intelligence to Serbia Plant Blasts, NYT Reports - U.S. News & World Report",
+      "summary": "US Links Russia's GRU Military Intelligence to Serbia Plant Blasts, NYT Reports U.S. News & World Report",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNjlwWlB5TTR1WDJxc1A2LTBKSTFhd1A2c0o5SGcwaDhJemI1LWhQWGdoM3VwSl90YWtvSEltWm50ZnpzVlF5OUhIdEdwY3VEdHZVclhmcmE2bHZDR2JUWjlxRU92bTE1bGUzLTAzY3d0SzJpX0hrUHVtbGdyMnZudUdOZU56aDNDMnZ5QnpYbkdUNENidTZVbDhuYldUa1NGYmMteVF5Mm4xTExONGIzNTlKUnUwYXdqbDZkd3B3ZHg2am9uWTI1RWZfaw?oc=5",
+      "sourceName": "Google News – Reuters",
+      "region": "international",
+      "topic": "politik",
+      "time": "Sat, 19 Dec 2026 20:28:30 GMT",
+      "coverage": [
+        {
+          "sourceName": "Google News – Reuters",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNjlwWlB5TTR1WDJxc1A2LTBKSTFhd1A2c0o5SGcwaDhJemI1LWhQWGdoM3VwSl90YWtvSEltWm50ZnpzVlF5OUhIdEdwY3VEdHZVclhmcmE2bHZDR2JUWjlxRU92bTE1bGUzLTAzY3d0SzJpX0hrUHVtbGdyMnZudUdOZU56aDNDMnZ5QnpYbkdUNENidTZVbDhuYldUa1NGYmMteVF5Mm4xTExONGIzNTlKUnUwYXdqbDZkd3B3ZHg2am9uWTI1RWZfaw?oc=5",
+          "summary": "US Links Russia's GRU Military Intelligence to Serbia Plant Blasts, NYT Reports U.S. News & World Report"
+        }
+      ],
+      "sourcesCount": 1
+    },
+    {
+      "id": "9086a48e9df8",
+      "title": "Wasserstoff statt Diesel im Bus - rechnet sich das?",
+      "summary": "Die hohen Spritpreise treiben auch die Kosten im Nahverkehr in die Höhe. Ein Brandenburger Landkreis hofft auf neue, klimafreundliche Wasserstoff-Busse.",
+      "link": "https://www.tagesschau.de/wirtschaft/energie/oepnv-wasserstoff-100.html",
+      "sourceName": "Tagesschau Wirtschaft",
+      "region": "international",
+      "topic": "wissenschaft",
+      "time": "Sat, 19 Dec 2026 20:27:47 +0100",
+      "coverage": [
+        {
+          "sourceName": "Tagesschau Wirtschaft",
+          "link": "https://www.tagesschau.de/wirtschaft/energie/oepnv-wasserstoff-100.html",
+          "summary": "Die hohen Spritpreise treiben auch die Kosten im Nahverkehr in die Höhe. Ein Brandenburger Landkreis hofft auf neue, klimafreundliche Wasserstoff-Busse."
+        }
+      ],
+      "sourcesCount": 1
+    },
+    {
+      "id": "be63adc6d9c8",
+      "title": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
+      "summary": "Cody Gakpo's double gives Liverpool a 2-1 win over Tottenham in a tightly contested fixture, to move third in the Premier League.",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo?at_medium=RSS&at_campaign=rss",
+      "sourceName": "BBC Sport",
+      "region": "turkey",
+      "topic": "sport",
+      "time": "Sat, 19 Dec 2026 20:17:15 GMT",
+      "coverage": [
+        {
+          "sourceName": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo?at_medium=RSS&at_campaign=rss",
+          "summary": "Cody Gakpo's double gives Liverpool a 2-1 win over Tottenham in a tightly contested fixture, to move third in the Premier League."
         }
       ],
       "sourcesCount": 1
@@ -2411,6 +3298,78 @@
       "sourcesCount": 1
     },
     {
+      "id": "9c60a662d405",
+      "title": "Coventry earn late point to extend Bournemouth's winless run",
+      "summary": "Substitute Tatsuhiro Sakamoto's 89th-minute equaliser earns Coventry City a 1-1 away draw at Bournemouth, as Marco Rose's side go six games without a win in all competitions.",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cmy8611vnp78o?at_medium=RSS&at_campaign=rss",
+      "sourceName": "BBC Sport",
+      "region": "international",
+      "topic": "sport",
+      "time": "Sat, 19 Dec 2026 20:00:40 GMT",
+      "coverage": [
+        {
+          "sourceName": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/football/videos/cmy8611vnp78o?at_medium=RSS&at_campaign=rss",
+          "summary": "Substitute Tatsuhiro Sakamoto's 89th-minute equaliser earns Coventry City a 1-1 away draw at Bournemouth, as Marco Rose's side go six games without a win in all competitions."
+        }
+      ],
+      "sourcesCount": 1
+    },
+    {
+      "id": "0ae871bc8eb0",
+      "title": "Barnes scores twice as Newcastle come back to thrash Brentford",
+      "summary": "Harvey Barnes scores twice as Newcastle United come from behind to beat 10-man Brentford 4-1 at the Gtech Community Stadium in the Premier League.",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cw7v2vjddpv5o?at_medium=RSS&at_campaign=rss",
+      "sourceName": "BBC Sport",
+      "region": "international",
+      "topic": "technologie",
+      "time": "Sat, 19 Dec 2026 20:00:34 GMT",
+      "coverage": [
+        {
+          "sourceName": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/football/videos/cw7v2vjddpv5o?at_medium=RSS&at_campaign=rss",
+          "summary": "Harvey Barnes scores twice as Newcastle United come from behind to beat 10-man Brentford 4-1 at the Gtech Community Stadium in the Premier League."
+        }
+      ],
+      "sourcesCount": 1
+    },
+    {
+      "id": "b83a6761592d",
+      "title": "Calvert-Lewin at the double as Leeds see off 10-man Fulham",
+      "summary": "Dominic Calvert-Lewin scores twice as Leeds United beat 10-man Fulham 3-0 at Elland Road, to move up to fifth in the Premier League table.",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cmq5v990lle9o?at_medium=RSS&at_campaign=rss",
+      "sourceName": "BBC Sport",
+      "region": "international",
+      "topic": "sport",
+      "time": "Sat, 19 Dec 2026 20:00:31 GMT",
+      "coverage": [
+        {
+          "sourceName": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/football/videos/cmq5v990lle9o?at_medium=RSS&at_campaign=rss",
+          "summary": "Dominic Calvert-Lewin scores twice as Leeds United beat 10-man Fulham 3-0 at Elland Road, to move up to fifth in the Premier League table."
+        }
+      ],
+      "sourcesCount": 1
+    },
+    {
+      "id": "85acbbfb7d38",
+      "title": "Haaland scores twice as Man City beat Hull to keep pressure on Arsenal",
+      "summary": "Erling Haaland scores either side of half-time to give Manchester City just their second win in the Premier League in two months, with a 2-1 victory over Hull City at the Etihad to move to within three points of champions Arsenal at the top of the table.",
+      "link": "https://www.bbc.co.uk/sport/football/videos/ck868ee7wx5no?at_medium=RSS&at_campaign=rss",
+      "sourceName": "BBC Sport",
+      "region": "international",
+      "topic": "sport",
+      "time": "Sat, 19 Dec 2026 20:00:18 GMT",
+      "coverage": [
+        {
+          "sourceName": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/football/videos/ck868ee7wx5no?at_medium=RSS&at_campaign=rss",
+          "summary": "Erling Haaland scores either side of half-time to give Manchester City just their second win in the Premier League in two months, with a 2-1 victory over Hull City at the Etihad to move to within three points of champions Arsenal at the top of the table."
+        }
+      ],
+      "sourcesCount": 1
+    },
+    {
       "id": "c4ceecd4ae46",
       "title": "İran: Hürmüz Boğazı'nın doğusunda iki petrol tankerinde patlama meydana geldi",
       "summary": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın doğusunda petrol transferi yapan 2 petrol tankerinde patlama meydana geldiğini duyurdu.",
@@ -2424,6 +3383,24 @@
           "sourceName": "TRT Haber Welt",
           "link": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinin-dogusunda-iki-petrol-tankerinde-patlama-meydana-geldi-967186.html",
           "summary": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın doğusunda petrol transferi yapan 2 petrol tankerinde patlama meydana geldiğini duyurdu."
+        }
+      ],
+      "sourcesCount": 1
+    },
+    {
+      "id": "2a117d5b78da",
+      "title": "Mexican waterways choked with waste from booming tequila industry - Reuters",
+      "summary": "Mexican waterways choked with waste from booming tequila industry Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYnpGRWJWVlVmejBiRTdYd0I5cFRZcU9jZ2J1WktoeWtJTHA5ajMtRE5PekplUUpON2syTGVnMUtiRkJWQU5xcUNtZklqNmtVQS1QQlJFS2ZVQnJQdXV1OUFpWnRTaXViaktkRHNMTWg1bDd1TFJicUhRT2dYX2NQMEtIWUxrYWdZd2xicjFGc2lCemY2cGtpQ0lQZmk1R0ItemxSWjRUUUcwSkJrU005WGFySlB3UFRM?oc=5",
+      "sourceName": "Google News – Reuters",
+      "region": "international",
+      "topic": "politik",
+      "time": "Sat, 19 Dec 2026 19:42:26 GMT",
+      "coverage": [
+        {
+          "sourceName": "Google News – Reuters",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYnpGRWJWVlVmejBiRTdYd0I5cFRZcU9jZ2J1WktoeWtJTHA5ajMtRE5PekplUUpON2syTGVnMUtiRkJWQU5xcUNtZklqNmtVQS1QQlJFS2ZVQnJQdXV1OUFpWnRTaXViaktkRHNMTWg1bDd1TFJicUhRT2dYX2NQMEtIWUxrYWdZd2xicjFGc2lCemY2cGtpQ0lQZmk1R0ItemxSWjRUUUcwSkJrU005WGFySlB3UFRM?oc=5",
+          "summary": "Mexican waterways choked with waste from booming tequila industry Reuters"
         }
       ],
       "sourcesCount": 1
@@ -2447,6 +3424,114 @@
       "sourcesCount": 1
     },
     {
+      "id": "66c08013a226",
+      "title": "Sheehan treble as seven-try Leinster beat Glasgow",
+      "summary": "Dan Sheehan scores a hat-trick of tries as Leinster bounce back from a rare Champions Cup pool stage defeat with a bonus-point United Rugby Championship victory over Glasgow Warriors.",
+      "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o?at_medium=RSS&at_campaign=rss",
+      "sourceName": "BBC Sport",
+      "region": "international",
+      "topic": "sport",
+      "time": "Sat, 19 Dec 2026 19:27:52 GMT",
+      "coverage": [
+        {
+          "sourceName": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cx1l0l9m9vy9o?at_medium=RSS&at_campaign=rss",
+          "summary": "Dan Sheehan scores a hat-trick of tries as Leinster bounce back from a rare Champions Cup pool stage defeat with a bonus-point United Rugby Championship victory over Glasgow Warriors."
+        }
+      ],
+      "sourcesCount": 1
+    },
+    {
+      "id": "f9d1720b3669",
+      "title": "AP Technology SummaryBrief at 2:26 p.m. EST - dailyrecordnews.com",
+      "summary": "AP Technology SummaryBrief at 2:26 p.m. EST dailyrecordnews.com",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOUY3bExXQjBnWnBONk92T2Q1UHBYLVZLRzN6cXZUSjRsU2Q0TUpQeVhwLTg0cEpCUl9LMWo2REJITzNuNF94YnBLdldBZm1TSVlPVmxIazZVQ2ZYVGh6MmI0bjBVbWJsdm9IcEtxWmFreU5rNmdvYzc2c0lHa2dGbFhMeEpaSkdnSlNKeWptaVVld21ZcXBNczl0OVlIX2tJc2p5OXY2d19JdnVZQl96RlVkTHR5Q2ZnMDdfdFRkb0M3M05oVGJPNWVSLUlpdlQ4YU84NDNn?oc=5",
+      "sourceName": "Google News – International Technology",
+      "region": "international",
+      "topic": "technologie",
+      "time": "Sat, 19 Dec 2026 19:26:21 GMT",
+      "coverage": [
+        {
+          "sourceName": "Google News – International Technology",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOUY3bExXQjBnWnBONk92T2Q1UHBYLVZLRzN6cXZUSjRsU2Q0TUpQeVhwLTg0cEpCUl9LMWo2REJITzNuNF94YnBLdldBZm1TSVlPVmxIazZVQ2ZYVGh6MmI0bjBVbWJsdm9IcEtxWmFreU5rNmdvYzc2c0lHa2dGbFhMeEpaSkdnSlNKeWptaVVld21ZcXBNczl0OVlIX2tJc2p5OXY2d19JdnVZQl96RlVkTHR5Q2ZnMDdfdFRkb0M3M05oVGJPNWVSLUlpdlQ4YU84NDNn?oc=5",
+          "summary": "AP Technology SummaryBrief at 2:26 p.m. EST dailyrecordnews.com"
+        }
+      ],
+      "sourcesCount": 1
+    },
+    {
+      "id": "e4be6d22631b",
+      "title": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush - Reuters",
+      "summary": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush Reuters",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ01Rd05qV2Z0b2hmd2ZzMUdTX284STJVTzBGRmhkTFhSMmR1ekJELUozS1VhdC1pZzFvQmJxR2JNY2ZiWGczVTE5a2lpM0cxWlJaOTc2LUFrd0YzNnpZUmdydVlmY2Y5b0xHMkNHeHJUUEprSm52SE9WZ1ZYU180TlJjYnVlcEpDN0ZPemZ0U1dGOFBOTnpLOW01azBIVkhxLXhsRjN2R0N4Z0dkSE9rb2RXMEVRSWVSN1lLaGlHYw?oc=5",
+      "sourceName": "Google News – Reuters",
+      "region": "international",
+      "topic": "politik",
+      "time": "Sat, 19 Dec 2026 19:26:20 GMT",
+      "coverage": [
+        {
+          "sourceName": "Google News – Reuters",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ01Rd05qV2Z0b2hmd2ZzMUdTX284STJVTzBGRmhkTFhSMmR1ekJELUozS1VhdC1pZzFvQmJxR2JNY2ZiWGczVTE5a2lpM0cxWlJaOTc2LUFrd0YzNnpZUmdydVlmY2Y5b0xHMkNHeHJUUEprSm52SE9WZ1ZYU180TlJjYnVlcEpDN0ZPemZ0U1dGOFBOTnpLOW01azBIVkhxLXhsRjN2R0N4Z0dkSE9rb2RXMEVRSWVSN1lLaGlHYw?oc=5",
+          "summary": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush Reuters"
+        }
+      ],
+      "sourcesCount": 1
+    },
+    {
+      "id": "9baefd3a52b7",
+      "title": "Missing elderly couple safe return home continues ALPR camera technology benefit discussion - WRAL",
+      "summary": "Missing elderly couple safe return home continues ALPR camera technology benefit discussion WRAL",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPXzAwa3VwUmJBdjJKWFFUMEFEN3VzZmdXR19PUU93eHhoWC1zTkR3T19NaUszb1pteW5fd1llVHJlSkhtME1wVmFsLS1oeTkzZGdBVlBhSkUzYWlqVWtZZTFrQlVvalFENTBKZmxobThkel9VN0VsaENYdXZPUGtFQktoQ2lyRTYyT09z?oc=5",
+      "sourceName": "Google News – International Technology",
+      "region": "international",
+      "topic": "technologie",
+      "time": "Sat, 19 Dec 2026 19:25:32 GMT",
+      "coverage": [
+        {
+          "sourceName": "Google News – International Technology",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPXzAwa3VwUmJBdjJKWFFUMEFEN3VzZmdXR19PUU93eHhoWC1zTkR3T19NaUszb1pteW5fd1llVHJlSkhtME1wVmFsLS1oeTkzZGdBVlBhSkUzYWlqVWtZZTFrQlVvalFENTBKZmxobThkel9VN0VsaENYdXZPUGtFQktoQ2lyRTYyT09z?oc=5",
+          "summary": "Missing elderly couple safe return home continues ALPR camera technology benefit discussion WRAL"
+        }
+      ],
+      "sourcesCount": 1
+    },
+    {
+      "id": "b07ba10f2455",
+      "title": "Gakpo stars while Solanke flops - player ratings for Liverpool v Spurs",
+      "summary": "How Liverpool and Tottenham's players rated in their Premier League match at Anfield.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/crkgvg1k3qdyo?at_medium=RSS&at_campaign=rss",
+      "sourceName": "BBC Sport",
+      "region": "turkey",
+      "topic": "sport",
+      "time": "Sat, 19 Dec 2026 19:24:58 GMT",
+      "coverage": [
+        {
+          "sourceName": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/football/articles/crkgvg1k3qdyo?at_medium=RSS&at_campaign=rss",
+          "summary": "How Liverpool and Tottenham's players rated in their Premier League match at Anfield."
+        }
+      ],
+      "sourcesCount": 1
+    },
+    {
+      "id": "3e9f83a8d997",
+      "title": "Clement celebrates Norwich win on call with team",
+      "summary": "Norwich City players celebrate win against Wolves with video call with manager Phillippe Clement, who was watching from home.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cm9d7d30304no?at_medium=RSS&at_campaign=rss",
+      "sourceName": "BBC Sport",
+      "region": "international",
+      "topic": "technologie",
+      "time": "Sat, 19 Dec 2026 19:24:12 GMT",
+      "coverage": [
+        {
+          "sourceName": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cm9d7d30304no?at_medium=RSS&at_campaign=rss",
+          "summary": "Norwich City players celebrate win against Wolves with video call with manager Phillippe Clement, who was watching from home."
+        }
+      ],
+      "sourcesCount": 1
+    },
+    {
       "id": "66f350508062",
       "title": "Hakkari'de 43 kilogram uyuşturucu ele geçirildi",
       "summary": "Hakkari'nin Yüksekova ilçesinde 41 kilo 964 gram sentetik uyuşturucu ve 1 kilo 756 gram skunk ele geçirildi.",
@@ -2460,6 +3545,78 @@
           "sourceName": "TRT Haber Türkei",
           "link": "https://www.trthaber.com/haber/turkiye/hakkaride-43-kilogram-uyusturucu-ele-gecirildi-967184.html",
           "summary": "Hakkari'nin Yüksekova ilçesinde 41 kilo 964 gram sentetik uyuşturucu ve 1 kilo 756 gram skunk ele geçirildi."
+        }
+      ],
+      "sourcesCount": 1
+    },
+    {
+      "id": "bf895e4f045a",
+      "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+      "summary": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
+      "link": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+      "sourceName": "BBC World",
+      "region": "international",
+      "topic": "politik",
+      "time": "Sat, 19 Dec 2026 19:12:38 GMT",
+      "coverage": [
+        {
+          "sourceName": "BBC World",
+          "link": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+          "summary": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies."
+        }
+      ],
+      "sourcesCount": 1
+    },
+    {
+      "id": "2b0dc5c3bd6a",
+      "title": "This or that? \"Sportler des Jahres\"-Edition",
+      "summary": "Roter Teppich oder Siegerehrung? Gala-Outfit oder Trainingsanzug?",
+      "link": "https://www.zdfheute.de/sport/video/sportler-des-jahres-this-or-that-100.html",
+      "sourceName": "ZDF",
+      "region": "germany",
+      "topic": "politik",
+      "time": "Sat, 19 Dec 2026 19:08:53 +0100",
+      "coverage": [
+        {
+          "sourceName": "ZDF",
+          "link": "https://www.zdfheute.de/sport/video/sportler-des-jahres-this-or-that-100.html",
+          "summary": "Roter Teppich oder Siegerehrung? Gala-Outfit oder Trainingsanzug?"
+        }
+      ],
+      "sourcesCount": 1
+    },
+    {
+      "id": "e38d62729d66",
+      "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+      "summary": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
+      "link": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
+      "sourceName": "BBC World",
+      "region": "international",
+      "topic": "politik",
+      "time": "Sat, 19 Dec 2026 19:07:20 GMT",
+      "coverage": [
+        {
+          "sourceName": "BBC World",
+          "link": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
+          "summary": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days."
+        }
+      ],
+      "sourcesCount": 1
+    },
+    {
+      "id": "34b6e2069fd0",
+      "title": "'Best referees in the galaxy' - Arbeloa fumes after loss",
+      "summary": "Fulham boss Alvaro Arbeloa sarcastically states he has to say the Premier League has \"the best referees in the galaxy\" after several decisions in the 3-0 defeat by Leeds.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cvde1epdw0jzo?at_medium=RSS&at_campaign=rss",
+      "sourceName": "BBC Sport",
+      "region": "international",
+      "topic": "sport",
+      "time": "Sat, 19 Dec 2026 19:06:55 GMT",
+      "coverage": [
+        {
+          "sourceName": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cvde1epdw0jzo?at_medium=RSS&at_campaign=rss",
+          "summary": "Fulham boss Alvaro Arbeloa sarcastically states he has to say the Premier League has \"the best referees in the galaxy\" after several decisions in the 3-0 defeat by Leeds."
         }
       ],
       "sourcesCount": 1
@@ -2483,6 +3640,24 @@
       "sourcesCount": 1
     },
     {
+      "id": "03f8b9e216f0",
+      "title": "The Rangers 'revelation' who trains in his local park",
+      "summary": "Kim Min-Su's influence on Rangers is beginning to tell and the youngster is making his presence felt around Glasgow, too.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6n90rnxlqr4o?at_medium=RSS&at_campaign=rss",
+      "sourceName": "BBC Sport",
+      "region": "international",
+      "topic": "technologie",
+      "time": "Sat, 19 Dec 2026 18:49:48 GMT",
+      "coverage": [
+        {
+          "sourceName": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/football/articles/c6n90rnxlqr4o?at_medium=RSS&at_campaign=rss",
+          "summary": "Kim Min-Su's influence on Rangers is beginning to tell and the youngster is making his presence felt around Glasgow, too."
+        }
+      ],
+      "sourcesCount": 1
+    },
+    {
       "id": "17652bcf3825",
       "title": "A Dutch Ecovillage’s Data Portal Recasts Biodiversity Technology - Bioengineer.org",
       "summary": "A Dutch Ecovillage’s Data Portal Recasts Biodiversity Technology Bioengineer.org",
@@ -2501,6 +3676,24 @@
       "sourcesCount": 1
     },
     {
+      "id": "57ba1ffe1a65",
+      "title": "Donnarumma slips up again to leave questions over Man City keeper",
+      "summary": "Gianluigi Donnarumma's latest howler for Manchester City was met with sheer disbelief at Etihad Stadium on Saturday.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&at_campaign=rss",
+      "sourceName": "BBC Sport",
+      "region": "international",
+      "topic": "technologie",
+      "time": "Sat, 19 Dec 2026 18:46:10 GMT",
+      "coverage": [
+        {
+          "sourceName": "BBC Sport",
+          "link": "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&at_campaign=rss",
+          "summary": "Gianluigi Donnarumma's latest howler for Manchester City was met with sheer disbelief at Etihad Stadium on Saturday."
+        }
+      ],
+      "sourcesCount": 1
+    },
+    {
       "id": "2a1758f9fe93",
       "title": "Köln holt nach Rückstand in Mainz noch einen Punkt",
       "summary": "Der 1. FC Köln hat bei Mainz 05 nach einem 0:2-Rückstand noch ein 2:2 geholt - beide Mannschaften lieferten ein rasantes Spiel.",
@@ -2514,24 +3707,6 @@
           "sourceName": "Tagesschau Sport",
           "link": "https://www.sportschau.de/fussball/bundesliga/22-nach-02-koeln-holt-in-mainz-noch-einen-punkt,spielbericht-mainz-05-koeln-100.html",
           "summary": "Der 1. FC Köln hat bei Mainz 05 nach einem 0:2-Rückstand noch ein 2:2 geholt - beide Mannschaften lieferten ein rasantes Spiel."
-        }
-      ],
-      "sourcesCount": 1
-    },
-    {
-      "id": "b80beb5f20ea",
-      "title": "AI Detection Is The Breakout Music Technology Of 2026 - Forbes",
-      "summary": "AI Detection Is The Breakout Music Technology Of 2026 Forbes",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTUh5dV9vMlFDNExub0lORlRnelYzY3NuNVktYm94Tk1aN1ZiMnN5cS1CZmFTWWZHVzdPeHU3UFRoalFpNkJpVTBoUGlyY2pBV3dITFN3VWRmMjNBdjZIWGZyS2ItREo4LS02MTcwM2tXNkk4b3dmZjVENEdfSFBVNzNQYTJaTko0V01Tbm54czVqSS0tVTVNblpYVGlDazYxRHJjeUJCQW1vSUpTbGc?oc=5",
-      "sourceName": "Google News – International Technology",
-      "region": "international",
-      "topic": "technologie",
-      "time": "Sat, 19 Dec 2026 18:42:36 GMT",
-      "coverage": [
-        {
-          "sourceName": "Google News – International Technology",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTUh5dV9vMlFDNExub0lORlRnelYzY3NuNVktYm94Tk1aN1ZiMnN5cS1CZmFTWWZHVzdPeHU3UFRoalFpNkJpVTBoUGlyY2pBV3dITFN3VWRmMjNBdjZIWGZyS2ItREo4LS02MTcwM2tXNkk4b3dmZjVENEdfSFBVNzNQYTJaTko0V01Tbm54czVqSS0tVTVNblpYVGlDazYxRHJjeUJCQW1vSUpTbGc?oc=5",
-          "summary": "AI Detection Is The Breakout Music Technology Of 2026 Forbes"
         }
       ],
       "sourcesCount": 1
@@ -2591,26 +3766,8 @@
       "sourcesCount": 1
     },
     {
-      "id": "b6c7b9d35679",
-      "title": "Schlagzeilen",
-      "summary": "Schlagzeilen zu aktuellen Ereignissen - kurze Nachrichten im Ticker",
-      "link": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html",
-      "sourceName": "ZDF",
-      "region": "germany",
-      "topic": "politik",
-      "time": "Sat, 19 Dec 2026 18:30:00 +0100",
-      "coverage": [
-        {
-          "sourceName": "ZDF",
-          "link": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html",
-          "summary": "Schlagzeilen zu aktuellen Ereignissen - kurze Nachrichten im Ticker"
-        }
-      ],
-      "sourcesCount": 1
-    },
-    {
       "id": "5a8e89d207e5",
-      "title": "Hamburgs Ersatztorwart Sander Tangvik nervt die SV Elversberg",
+      "title": "Hamburgs Ersatztorwart Tangvik nervt die SV Elversberg",
       "summary": "Sander Tangvik erhielt kurzfristig die Aufgabe, in Elversberg das Tor des Hamburger SV zu hüten. Der Norweger nutzte seine Chance eindrucksvoll.",
       "link": "https://www.sportschau.de/fussball/bundesliga/hamburgs-ersatzkeeper-nervt-elversberg,spielbericht-sv-elversberg-hamburger-sv-100.html",
       "sourceName": "Tagesschau Sport",
@@ -2640,24 +3797,6 @@
           "sourceName": "TRT Haber Welt",
           "link": "https://www.trthaber.com/haber/dunya/italyada-gocmen-botu-kayaliklara-carpti-19-kisi-hayatini-kaybetti-967183.html",
           "summary": "İtalya'nın güneyindeki Lampedusa Adası açıklarında düzensiz göçmenleri taşıyan botun dün kayalıklara çarpmasıyla yaşanan kazada 19 kişi hayatını kaybetti."
-        }
-      ],
-      "sourcesCount": 1
-    },
-    {
-      "id": "d4099c326058",
-      "title": "Syria, Nepal push for independent UN probe of Israeli fire that killed four peacekeepers - Reuters",
-      "summary": "Syria, Nepal push for independent UN probe of Israeli fire that killed four peacekeepers Reuters",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcllnbHEwcTUyUE1JMXE0aWRhSmR3cDFiYV9SZWJOMF9neTZvd0hyb3VnRHpITEtFZnZjeUpBYTJyazIxT3hyOHRlUmlEeV9YQ3NKcTVJNWZTcmRHejVwM2dhY01QdTJ6bllOeUxkdkZuLXV0bnBkT3haMEpEazdwVEFXTm5qS1BHOXFxUWgyc2pFUGduVzRQLThORVlhODBpYkdjM0owRXVPWFlBT2VJU2Z0VTFudTNxN2lqeGlfUW53b1NLQ2hXcHVNQ01oX0xh?oc=5",
-      "sourceName": "Google News – Reuters",
-      "region": "international",
-      "topic": "technologie",
-      "time": "Sat, 19 Dec 2026 18:13:58 GMT",
-      "coverage": [
-        {
-          "sourceName": "Google News – Reuters",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcllnbHEwcTUyUE1JMXE0aWRhSmR3cDFiYV9SZWJOMF9neTZvd0hyb3VnRHpITEtFZnZjeUpBYTJyazIxT3hyOHRlUmlEeV9YQ3NKcTVJNWZTcmRHejVwM2dhY01QdTJ6bllOeUxkdkZuLXV0bnBkT3haMEpEazdwVEFXTm5qS1BHOXFxUWgyc2pFUGduVzRQLThORVlhODBpYkdjM0owRXVPWFlBT2VJU2Z0VTFudTNxN2lqeGlfUW53b1NLQ2hXcHVNQ01oX0xh?oc=5",
-          "summary": "Syria, Nepal push for independent UN probe of Israeli fire that killed four peacekeepers Reuters"
         }
       ],
       "sourcesCount": 1
@@ -2694,24 +3833,6 @@
           "sourceName": "BBC Sport",
           "link": "https://www.bbc.co.uk/sport/football/videos/cqvg2gekk9v7o?at_medium=RSS&at_campaign=rss",
           "summary": "Manchester City manager Enzo Maresca believes his side \"deserved\" their 2-1 Premier League win against Hull City, but admits the visitors caused his team problems at the Etihad Stadium."
-        }
-      ],
-      "sourcesCount": 1
-    },
-    {
-      "id": "f44f6f32bfa4",
-      "title": "Chinas Rechenzentren-Boom",
-      "summary": "Mit dem KI-Boom wächst der Bedarf an Datenzentren. Während der Westen über Strompreise und Datenschutz streitet, nutzt China günstige, grüne Energie und duldet keinen Widerstand.",
-      "link": "https://www.zdfheute.de/politik/ausland/ki-china-usa-rechenzentrum-wettlauf-100.html",
-      "sourceName": "ZDF",
-      "region": "international",
-      "topic": "technologie",
-      "time": "Sat, 19 Dec 2026 18:09:00 +0100",
-      "coverage": [
-        {
-          "sourceName": "ZDF",
-          "link": "https://www.zdfheute.de/politik/ausland/ki-china-usa-rechenzentrum-wettlauf-100.html",
-          "summary": "Mit dem KI-Boom wächst der Bedarf an Datenzentren. Während der Westen über Strompreise und Datenschutz streitet, nutzt China günstige, grüne Energie und duldet keinen Widerstand."
         }
       ],
       "sourcesCount": 1
@@ -2880,7 +4001,7 @@
     },
     {
       "id": "7b49cd5d3c07",
-      "title": "Bayer Leverkusen setzt Siegesserie fort",
+      "title": "Bayer Leverkusen setzt gegen Frankfurt Siegesserie fort",
       "summary": "Bayer Leverkusen hat seine Siegesserie gegen Eintracht Frankfurt fortgesetzt, profitiert dabei aber auch von einer umstrittenen Elfmeterentscheidung.",
       "link": "https://www.sportschau.de/fussball/bundesliga/leverkusen-setzt-serie-fort,spielbericht-bayer-leverkusen-eintracht-frankfurt-106.html",
       "sourceName": "Tagesschau Sport",
@@ -2987,24 +4108,6 @@
       "sourcesCount": 1
     },
     {
-      "id": "25e22a536817",
-      "title": "Greaves last woman standing as Chisnall beats Ashton",
-      "summary": "Lisa Ashton is defeated by Dave Chisnall to leave Beau Greaves as the final woman left in the PDC World Darts Championship.",
-      "link": "https://www.bbc.co.uk/sport/darts/articles/cm5y1yvveql2o?at_medium=RSS&at_campaign=rss",
-      "sourceName": "BBC Sport",
-      "region": "international",
-      "topic": "sport",
-      "time": "Sat, 19 Dec 2026 16:55:25 GMT",
-      "coverage": [
-        {
-          "sourceName": "BBC Sport",
-          "link": "https://www.bbc.co.uk/sport/darts/articles/cm5y1yvveql2o?at_medium=RSS&at_campaign=rss",
-          "summary": "Lisa Ashton is defeated by Dave Chisnall to leave Beau Greaves as the final woman left in the PDC World Darts Championship."
-        }
-      ],
-      "sourcesCount": 1
-    },
-    {
       "id": "5e6c21edd508",
       "title": "Proteste gegen hohe Lebenshaltungskosten in Frankreich",
       "summary": "Die Sicherheitsvorkehrungen sind immens: In Frankreich sind wegen neuer Proteste gegen soziale Ungleichheit und hohe Preise 70.000 Polizisten im Einsatz. An den Demonstrationen beteiligen sich bislang aber nur wenige Menschen.",
@@ -3036,24 +4139,6 @@
           "sourceName": "Google News – International Technology",
           "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQd182UFBDckxZMmd5Vm9PN1FhaGFnRTlnaFR3eXZVckUxbHVIdjNZcGFkSUdrX0lhWmFqSENsMnlVLVI4ckhrT1lCT2xEV1FkT29JRTdPbWo2dW41VUhUZHdnclpXanRHUWtMSVk4b0lFT1dFR2w3bkFRemZyVUJ0M2hWaU5QdDRYdnZBQmtEN2hPaklRT2ZrQUN3R0MzN2V6dEE?oc=5",
           "summary": "Aquafortus raises $17 million to commercialize ABX technology Midland Reporter-Telegram"
-        }
-      ],
-      "sourcesCount": 1
-    },
-    {
-      "id": "e4be6d22631b",
-      "title": "French cities ramp up defences on concern new unrest could disrupt Christmas shopping - Reuters",
-      "summary": "French cities ramp up defences on concern new unrest could disrupt Christmas shopping Reuters",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ01Rd05qV2Z0b2hmd2ZzMUdTX284STJVTzBGRmhkTFhSMmR1ekJELUozS1VhdC1pZzFvQmJxR2JNY2ZiWGczVTE5a2lpM0cxWlJaOTc2LUFrd0YzNnpZUmdydVlmY2Y5b0xHMkNHeHJUUEprSm52SE9WZ1ZYU180TlJjYnVlcEpDN0ZPemZ0U1dGOFBOTnpLOW01azBIVkhxLXhsRjN2R0N4Z0dkSE9rb2RXMEVRSWVSN1lLaGlHYw?oc=5",
-      "sourceName": "Google News – Reuters",
-      "region": "international",
-      "topic": "politik",
-      "time": "Sat, 19 Dec 2026 16:50:09 GMT",
-      "coverage": [
-        {
-          "sourceName": "Google News – Reuters",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ01Rd05qV2Z0b2hmd2ZzMUdTX284STJVTzBGRmhkTFhSMmR1ekJELUozS1VhdC1pZzFvQmJxR2JNY2ZiWGczVTE5a2lpM0cxWlJaOTc2LUFrd0YzNnpZUmdydVlmY2Y5b0xHMkNHeHJUUEprSm52SE9WZ1ZYU180TlJjYnVlcEpDN0ZPemZ0U1dGOFBOTnpLOW01azBIVkhxLXhsRjN2R0N4Z0dkSE9rb2RXMEVRSWVSN1lLaGlHYw?oc=5",
-          "summary": "French cities ramp up defences on concern new unrest could disrupt Christmas shopping Reuters"
         }
       ],
       "sourcesCount": 1
@@ -3113,6 +4198,24 @@
       "sourcesCount": 1
     },
     {
+      "id": "6e42186c982a",
+      "title": "WTTC forecasts 11.2 per cent growth in international business travel in 2027 - BW Hotelier",
+      "summary": "WTTC forecasts 11.2 per cent growth in international business travel in 2027 BW Hotelier",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQ0tYM3FOMlBFemNBWmM5ZndvSlJXQkt1ME1CVjAyMUVEUF9UU3IxVWc5SW9qZlFxbktDSjc0aW1lT2ZwLWhhb1VyVE5jclVMWlJaZDBBdm1keUJwSDdVdGltX3JZWWtqNUZMRlFwSTVULTRELWIyNDZBLW1JMllyLWQ5b0ZJRmd1MnB0M3JrUmJtSVBXWXA1a0JqWlBSY1ZGMVBGNndsOHpuMURiT0pHNWhNS0xMeGU1YXc?oc=5",
+      "sourceName": "Google News – International Business",
+      "region": "international",
+      "topic": "wirtschaft",
+      "time": "Sat, 19 Dec 2026 16:30:00 GMT",
+      "coverage": [
+        {
+          "sourceName": "Google News – International Business",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQ0tYM3FOMlBFemNBWmM5ZndvSlJXQkt1ME1CVjAyMUVEUF9UU3IxVWc5SW9qZlFxbktDSjc0aW1lT2ZwLWhhb1VyVE5jclVMWlJaZDBBdm1keUJwSDdVdGltX3JZWWtqNUZMRlFwSTVULTRELWIyNDZBLW1JMllyLWQ5b0ZJRmd1MnB0M3JrUmJtSVBXWXA1a0JqWlBSY1ZGMVBGNndsOHpuMURiT0pHNWhNS0xMeGU1YXc?oc=5",
+          "summary": "WTTC forecasts 11.2 per cent growth in international business travel in 2027 BW Hotelier"
+        }
+      ],
+      "sourcesCount": 1
+    },
+    {
       "id": "0215dc391fc9",
       "title": "Top Chinese diplomat calls for strengthened technology monitoring due to risks of AI - Anadolu Ajansı",
       "summary": "Top Chinese diplomat calls for strengthened technology monitoring due to risks of AI Anadolu Ajansı",
@@ -3149,24 +4252,6 @@
       "sourcesCount": 1
     },
     {
-      "id": "77a614148328",
-      "title": "So läuft der Wintersport am Sonntag in der Sportschau",
-      "summary": "Die Skispringer sind in Engelberg gefragt, die Alpinen fahren in Alta Badia und St. Moritz.Außerdem gibts Bob in Cortina.",
-      "link": "https://www.sportschau.de/wintersport/so-laeuft-der-wintersport-am-wochenende-in-der-sportschau,so-laeuft-der-wintersport-in-der-sportschau-104.html",
-      "sourceName": "Tagesschau Sport",
-      "region": "local",
-      "topic": "sport",
-      "time": "Sat, 19 Dec 2026 16:14:00 +0100",
-      "coverage": [
-        {
-          "sourceName": "Tagesschau Sport",
-          "link": "https://www.sportschau.de/wintersport/so-laeuft-der-wintersport-am-wochenende-in-der-sportschau,so-laeuft-der-wintersport-in-der-sportschau-104.html",
-          "summary": "Die Skispringer sind in Engelberg gefragt, die Alpinen fahren in Alta Badia und St. Moritz.Außerdem gibts Bob in Cortina."
-        }
-      ],
-      "sourcesCount": 1
-    },
-    {
       "id": "0bbe87018dc9",
       "title": "Sorge um Rajkovacic: Würzburg verliert zu Hause gegen Großaspach",
       "summary": "Die Würzburger Kickers konnten das Kellerduell am 18. Spieltag der 3.",
@@ -3185,37 +4270,19 @@
       "sourcesCount": 1
     },
     {
-      "id": "30341d96d472",
-      "title": "Wall St Week Ahead: Inflation data headlines holiday-shortened week as investors hope for Santa rally - Reuters",
-      "summary": "Wall St Week Ahead: Inflation data headlines holiday-shortened week as investors hope for Santa rally Reuters",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT0RiNWJzV0d5OTNlMF9sUGdnb0ppcEhNS2Jad0FOS2VTbUM4WjJUOWNzSWh5bmRkRW5vWFBnbjNzc1hsUTVKeEFieXVTalAwOHg5MkJvVUZXNmJtUERRMWh5R21KaWpMOFJfckp6TXVoeld5RklER1U1eExNTWtmN2FvZFFPblE0TWlqdnJrS2hDcGl4TVFUek5td0tKUWxCYUY5a1NQS0JWUF9mcURKNHo2SXE3dG9KSWVVazVR?oc=5",
-      "sourceName": "Google News – Reuters",
+      "id": "0df8e61e7a0f",
+      "title": "War's das für Trainer Senft? KSC-Comeback endet mit bitterem Schlusspunkt",
+      "summary": "Der KSC zeigt gegen Dynamo starke Comeback-Qualitäten, leistet sich aber viel zu viele Fehler. Der Trainer wackelt.",
+      "link": "https://www.sportschau.de/regional/swr/swr-wars-das-fuer-trainer-senft-ksc-comeback-endet-mit-bitterem-schlusspunkt-100.html",
+      "sourceName": "Tagesschau Sport",
       "region": "international",
-      "topic": "wirtschaft",
-      "time": "Sat, 19 Dec 2026 16:08:09 GMT",
+      "topic": "technologie",
+      "time": "Sat, 19 Dec 2026 16:10:10 +0100",
       "coverage": [
         {
-          "sourceName": "Google News – Reuters",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT0RiNWJzV0d5OTNlMF9sUGdnb0ppcEhNS2Jad0FOS2VTbUM4WjJUOWNzSWh5bmRkRW5vWFBnbjNzc1hsUTVKeEFieXVTalAwOHg5MkJvVUZXNmJtUERRMWh5R21KaWpMOFJfckp6TXVoeld5RklER1U1eExNTWtmN2FvZFFPblE0TWlqdnJrS2hDcGl4TVFUek5td0tKUWxCYUY5a1NQS0JWUF9mcURKNHo2SXE3dG9KSWVVazVR?oc=5",
-          "summary": "Wall St Week Ahead: Inflation data headlines holiday-shortened week as investors hope for Santa rally Reuters"
-        }
-      ],
-      "sourcesCount": 1
-    },
-    {
-      "id": "d67386f14c99",
-      "title": "Micron slides as consumer market weakness, looming data-center regulations cloud outlook - Reuters",
-      "summary": "Micron slides as consumer market weakness, looming data-center regulations cloud outlook Reuters",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNN1hBazB1UW96RGNvb251T003bTlOZ1Fkcm05S3NneTVqT1VnNmRTeUdvVVoyU2dUNjA5RnpGZTFMVFZGelBpRW5xdU15ZS1teXh1Qlo2bTlOeGxwUERheDVfNlpYdHhWa0ozSFBhM254NnlPdERScTdwYlF6WGhUTEd3UU9qRE02a3YtV3J2dGttM3JUa0E1Mm5NRk0zQkVQbnlHVVdUMWVkc285UTlwMkR3?oc=5",
-      "sourceName": "Google News – Reuters",
-      "region": "international",
-      "topic": "wirtschaft",
-      "time": "Sat, 19 Dec 2026 16:05:53 GMT",
-      "coverage": [
-        {
-          "sourceName": "Google News – Reuters",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNN1hBazB1UW96RGNvb251T003bTlOZ1Fkcm05S3NneTVqT1VnNmRTeUdvVVoyU2dUNjA5RnpGZTFMVFZGelBpRW5xdU15ZS1teXh1Qlo2bTlOeGxwUERheDVfNlpYdHhWa0ozSFBhM254NnlPdERScTdwYlF6WGhUTEd3UU9qRE02a3YtV3J2dGttM3JUa0E1Mm5NRk0zQkVQbnlHVVdUMWVkc285UTlwMkR3?oc=5",
-          "summary": "Micron slides as consumer market weakness, looming data-center regulations cloud outlook Reuters"
+          "sourceName": "Tagesschau Sport",
+          "link": "https://www.sportschau.de/regional/swr/swr-wars-das-fuer-trainer-senft-ksc-comeback-endet-mit-bitterem-schlusspunkt-100.html",
+          "summary": "Der KSC zeigt gegen Dynamo starke Comeback-Qualitäten, leistet sich aber viel zu viele Fehler. Der Trainer wackelt."
         }
       ],
       "sourcesCount": 1
@@ -3252,14 +4319,9 @@
           "sourceName": "Google News – International Business",
           "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPVUVqVldpQTlSQU1NTWdRSld4THE3OFg0THAxTHd2X0FxN1lmT3h5SHpDRk10RFRXNkJDUDlGcWhaVlFQVlY0REVRRExlUUdnZHBVUGc5UFJBRXEyN2RzT0NaS3ltbFFGeG1TWU03WERxSTVfRl9WSDg1cUZNUHBzZXJuSktGWV9tTDNZY2tsY2tPYXpqdGFiTjRIaThXeS1UekI4MDhJek1heDZUblpIODE5SWJEeHNvdk0zLTdnSHlHaXMxZXFpZVZDc0ctQmZCMFQwVkcwVHlrVEF4LVFXQkJXdmNpTXB4djhYVXpNdFJka01pSy0xeDVR0gH_AUFVX3lxTE8wdGY2WnU4anJYUERhcGJ5dUV6S3VTZi1wbHBLYTBlQlVEZS1KSmYwQ1pOWXM3QUdKSU0yb0pJNU44VWhORXdHTlF5RWlCMEtJcEFFY0RDT21xWWVDMVFySFp6dzdsNWpvNHFIaW1SeUJ6Y3VOVDg4ZUpRWFR3U1dkWkM1aDVYX3lLamlwNC1xZ1BGVUs4VFFoc2U3aFpVcUpzY1pHcjg2aVBBUGhwZ0RubDc3aXJkellyeWFKTDJleXRDVG1XUHppdzgzeE44X0c5ZmxPc3ZHalpPeW5KM1BQVlh2alJQbE9JVjIySFV0Z01GV3EzUFhRQTlnYS1Hdw?oc=5",
           "summary": "Global business travel arrivals to grow 11.2% to 206.6 million in 2027: WTTC ET TravelWorld"
-        },
-        {
-          "sourceName": "Google News – International Business",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQS09TOEpyT1FILWFaQVQwWEgtOFd3TExHakpjY0Q2QkxOMXVueHRtUUEwZ3dUcUVRclhGSlJpWTJyQmM4VUljcWxVb2tSbk5rSFVWb2hPTnBjcUxhUGhSTE1Ra001Z19tWFo2aXFCdGVpVVNXcFpxdTlHNF90MGZlUG85QlhaeU5ienpJMjhnc0Fnajd5cTRXMS1GNTVqWXZuRlE?oc=5",
-          "summary": "International business travel arrivals to grow 11% in 2027, says WTTC Travel Trends Today"
         }
       ],
-      "sourcesCount": 2
+      "sourcesCount": 1
     },
     {
       "id": "68f06dc2b65d",
@@ -3442,24 +4504,6 @@
       "sourcesCount": 1
     },
     {
-      "id": "b6fa691ce2de",
-      "title": "Ade, Gesamtweltcup? Gröden-Absagen erhöhen Druck auf Odermatt",
-      "summary": "Für Marco Odermatt sind die Absagen in Gröden ein herber Rückschlag im Duell mit Lucas Pinheiro Braathen um den Gesamtweltcup.",
-      "link": "https://www.sportschau.de/wintersport/ski-alpin/warum-die-absagen-von-groeden-odermatt-unter-druck-setzen,ski-alpin-gesamtweltcup-groeden-marco-odermatt-lucas-pinheiro-braathen-100.html",
-      "sourceName": "Tagesschau Sport",
-      "region": "international",
-      "topic": "sport",
-      "time": "Sat, 19 Dec 2026 15:44:10 +0100",
-      "coverage": [
-        {
-          "sourceName": "Tagesschau Sport",
-          "link": "https://www.sportschau.de/wintersport/ski-alpin/warum-die-absagen-von-groeden-odermatt-unter-druck-setzen,ski-alpin-gesamtweltcup-groeden-marco-odermatt-lucas-pinheiro-braathen-100.html",
-          "summary": "Für Marco Odermatt sind die Absagen in Gröden ein herber Rückschlag im Duell mit Lucas Pinheiro Braathen um den Gesamtweltcup."
-        }
-      ],
-      "sourcesCount": 1
-    },
-    {
       "id": "42d12b07da2f",
       "title": "Nach überstimmtem Trump-Veto - Oklahoma klagt wegen Epstein-Akten",
       "summary": "Im Streit um die Veröffentlichung weiterer Epstein-Akten wächst auch der juristische Druck auf die Trump-Regierung. Der republikanische Bundesstaat Oklahoma verklagt nun das Justizministerium auf Herausgabe von Dokumenten.",
@@ -3473,6 +4517,24 @@
           "sourceName": "Tagesschau Ausland",
           "link": "https://www.tagesschau.de/ausland/amerika/oklahoma-reicht-klage-wegen-epstein-akten-an-100.html",
           "summary": "Im Streit um die Veröffentlichung weiterer Epstein-Akten wächst auch der juristische Druck auf die Trump-Regierung. Der republikanische Bundesstaat Oklahoma verklagt nun das Justizministerium auf Herausgabe von Dokumenten."
+        }
+      ],
+      "sourcesCount": 1
+    },
+    {
+      "id": "0ca3d3e18eab",
+      "title": "Four more bodies recovered off Lampedusa island after migrant shipwreck - Reuters",
+      "summary": "Four more bodies recovered off Lampedusa island after migrant shipwreck Reuters",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTkZxaG04aEU1dkNSVEF0dVB4bzlVSEFzZ3BRZ045Rkw5a0RqcmhlT2RKRVpPZXAwSDB1S3FOa0hNS19ad3ZpTlI3Z2pDVFl2V2gxSTNDYVZoRjJEWHZ3RlNiRDRWWUUtaW5fLTdlX0xKVFZ5UlpIdnhjc05NbWFXeVdIZDAyVlJDSUllSTFYbzdDYy01Ym1rQVBzVVR6aG5kVTRZcXFaOUdrNDhUTnI0QWNPcEpjUEU?oc=5",
+      "sourceName": "Google News – Reuters",
+      "region": "international",
+      "topic": "politik",
+      "time": "Sat, 19 Dec 2026 15:33:20 GMT",
+      "coverage": [
+        {
+          "sourceName": "Google News – Reuters",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTkZxaG04aEU1dkNSVEF0dVB4bzlVSEFzZ3BRZ045Rkw5a0RqcmhlT2RKRVpPZXAwSDB1S3FOa0hNS19ad3ZpTlI3Z2pDVFl2V2gxSTNDYVZoRjJEWHZ3RlNiRDRWWUUtaW5fLTdlX0xKVFZ5UlpIdnhjc05NbWFXeVdIZDAyVlJDSUllSTFYbzdDYy01Ym1rQVBzVVR6aG5kVTRZcXFaOUdrNDhUTnI0QWNPcEpjUEU?oc=5",
+          "summary": "Four more bodies recovered off Lampedusa island after migrant shipwreck Reuters"
         }
       ],
       "sourcesCount": 1
@@ -3527,24 +4589,6 @@
           "sourceName": "Google News – Reuters",
           "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmVfZUJHRDhkLVhvMlVVRHo2NDJvQTdENFRTdUVQNHRHZFNqMWh4UEtWUWcxSTZFNkNMRlhoS0k4UXlqRmVVR3gzN2RON21VZHU2T2JZb0toa01BYldBamFoUEdHTWQwQVlHVXRkRkhnczNxWFpONkN3a0tEQjZ6NUc4N01tTWZ6VGFVWGJ3ZG1ldTNqdEdJRHd5a3E5VEFFdWJTMEhEdGtzNUNVcERyYnJtaw?oc=5",
           "summary": "EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says Reuters"
-        }
-      ],
-      "sourcesCount": 1
-    },
-    {
-      "id": "c30f331e4c43",
-      "title": "Once shunned, Chinese brands become prized tenants at Shanghai's luxury malls - Reuters",
-      "summary": "Once shunned, Chinese brands become prized tenants at Shanghai's luxury malls Reuters",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVDhnSEFyZnFkVmdscDNXUU5qV3BIWFNjRHZiSjI2b2V5SjZfV3psX3ltV3VfVjhmZTc1LUpTRWhtUWg3MkNCdTRUZTlEQlFBU2o0UHZhSEZybjlqUjh6Q3FRMUNUT1RaUVdfUVVQSERaV1VhNHU2NEZTdElsNllYcTFMOVF5bi1Oem9obDloVWlZLTRLbkcyVGRxcjluVkRkbXRDZlpGY2hrMlpYWTl5Uk5vaU4zUW4xa0Y2b3Y4Nnp3bmpmSmt1Z2N5cVBGQQ?oc=5",
-      "sourceName": "Google News – Reuters",
-      "region": "international",
-      "topic": "technologie",
-      "time": "Sat, 19 Dec 2026 15:20:37 GMT",
-      "coverage": [
-        {
-          "sourceName": "Google News – Reuters",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVDhnSEFyZnFkVmdscDNXUU5qV3BIWFNjRHZiSjI2b2V5SjZfV3psX3ltV3VfVjhmZTc1LUpTRWhtUWg3MkNCdTRUZTlEQlFBU2o0UHZhSEZybjlqUjh6Q3FRMUNUT1RaUVdfUVVQSERaV1VhNHU2NEZTdElsNllYcTFMOVF5bi1Oem9obDloVWlZLTRLbkcyVGRxcjluVkRkbXRDZlpGY2hrMlpYWTl5Uk5vaU4zUW4xa0Y2b3Y4Nnp3bmpmSmt1Z2N5cVBGQQ?oc=5",
-          "summary": "Once shunned, Chinese brands become prized tenants at Shanghai's luxury malls Reuters"
         }
       ],
       "sourcesCount": 1
@@ -3622,6 +4666,24 @@
       "sourcesCount": 1
     },
     {
+      "id": "32c137c03b65",
+      "title": "John Daly embraces newer technology… somewhat - GolfWRX",
+      "summary": "John Daly embraces newer technology… somewhat GolfWRX",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE55RS1ST2dlZjdqamVobTRpSjZmSkJHSWNvYkJWVG1PdnptdU95Z3dTNXNQck5WcDZxeVhOeG90Z0ViRFI4WTFiMGdDSmhDUTBLTk05cjk2MkRRUEZpeF9ZZkZ5azNTYkNQUjRLUlFXVkhyTlVhNzVUelVKejI?oc=5",
+      "sourceName": "Google News – International Technology",
+      "region": "international",
+      "topic": "technologie",
+      "time": "Sat, 19 Dec 2026 14:55:58 GMT",
+      "coverage": [
+        {
+          "sourceName": "Google News – International Technology",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE55RS1ST2dlZjdqamVobTRpSjZmSkJHSWNvYkJWVG1PdnptdU95Z3dTNXNQck5WcDZxeVhOeG90Z0ViRFI4WTFiMGdDSmhDUTBLTk05cjk2MkRRUEZpeF9ZZkZ5azNTYkNQUjRLUlFXVkhyTlVhNzVUelVKejI?oc=5",
+          "summary": "John Daly embraces newer technology… somewhat GolfWRX"
+        }
+      ],
+      "sourcesCount": 1
+    },
+    {
       "id": "4bcf775e6114",
       "title": "Skispringen: Maruyama verhindert ersten Weltcup-Sieg von Reisch",
       "summary": "Neun Tage vor dem Beginn der ersten Frauen-Vierschanzentournee hat Agnes Reisch einen starken Auftritt gezeigt und für das beste deutsche Saisonergebnis gesorgt.",
@@ -3635,24 +4697,6 @@
           "sourceName": "Tagesschau Sport",
           "link": "https://www.sportschau.de/wintersport/skispringen/maruyama-verhindert-ersten-weltcup-sieg-von-reisch,frauen-engelberg-100.html",
           "summary": "Neun Tage vor dem Beginn der ersten Frauen-Vierschanzentournee hat Agnes Reisch einen starken Auftritt gezeigt und für das beste deutsche Saisonergebnis gesorgt."
-        }
-      ],
-      "sourcesCount": 1
-    },
-    {
-      "id": "32c137c03b65",
-      "title": "John Daly embraces newer technology… somewhat - GolfWRX",
-      "summary": "John Daly embraces newer technology… somewhat GolfWRX",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE55RS1ST2dlZjdqamVobTRpSjZmSkJHSWNvYkJWVG1PdnptdU95Z3dTNXNQck5WcDZxeVhOeG90Z0ViRFI4WTFiMGdDSmhDUTBLTk05cjk2MkRRUEZpeF9ZZkZ5azNTYkNQUjRLUlFXVkhyTlVhNzVUelVKejI?oc=5",
-      "sourceName": "Google News – International Technology",
-      "region": "international",
-      "topic": "technologie",
-      "time": "Sat, 19 Dec 2026 14:51:18 GMT",
-      "coverage": [
-        {
-          "sourceName": "Google News – International Technology",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE55RS1ST2dlZjdqamVobTRpSjZmSkJHSWNvYkJWVG1PdnptdU95Z3dTNXNQck5WcDZxeVhOeG90Z0ViRFI4WTFiMGdDSmhDUTBLTk05cjk2MkRRUEZpeF9ZZkZ5azNTYkNQUjRLUlFXVkhyTlVhNzVUelVKejI?oc=5",
-          "summary": "John Daly embraces newer technology… somewhat GolfWRX"
         }
       ],
       "sourcesCount": 1
@@ -3694,19 +4738,19 @@
       "sourcesCount": 1
     },
     {
-      "id": "54cb1d71484a",
-      "title": "Yemen's Houthis say they hit power stations in Saudi Arabia's Jazan region - Reuters",
-      "summary": "Yemen's Houthis say they hit power stations in Saudi Arabia's Jazan region Reuters",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQmdDTllhcWMwanVZY2xmUlF1OC1Nbm41WS05QTc3NVIzOTBXam5WbzNpanBwbElScHpySXZDNFB5R243QnduNTRXUzVBUm5DWUhLRjIwYTVwUXFZNy1TZS1POU43Y0Rfd1FoSjQzUmFUUjlZN3piU0dmY0JUYi1IWUZjdlVyWjV0d3NHWVQ2eUN6a3VfTHhxNUU4bTFNbFN2VTVqUjBJMk5aZkdCRENtVzdhdGRvUThfTFY4RE9saVh6VTFIZFBUSldtZ3o?oc=5",
-      "sourceName": "Google News – Reuters",
+      "id": "b80beb5f20ea",
+      "title": "AI Detection Is The Breakout Music Technology Of 2026 - Forbes",
+      "summary": "AI Detection Is The Breakout Music Technology Of 2026 Forbes",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTUh5dV9vMlFDNExub0lORlRnelYzY3NuNVktYm94Tk1aN1ZiMnN5cS1CZmFTWWZHVzdPeHU3UFRoalFpNkJpVTBoUGlyY2pBV3dITFN3VWRmMjNBdjZIWGZyS2ItREo4LS02MTcwM2tXNkk4b3dmZjVENEdfSFBVNzNQYTJaTko0V01Tbm54czVqSS0tVTVNblpYVGlDazYxRHJjeUJCQW1vSUpTbGc?oc=5",
+      "sourceName": "Google News – International Technology",
       "region": "international",
-      "topic": "politik",
-      "time": "Sat, 19 Dec 2026 14:17:35 GMT",
+      "topic": "technologie",
+      "time": "Sat, 19 Dec 2026 14:22:29 GMT",
       "coverage": [
         {
-          "sourceName": "Google News – Reuters",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQmdDTllhcWMwanVZY2xmUlF1OC1Nbm41WS05QTc3NVIzOTBXam5WbzNpanBwbElScHpySXZDNFB5R243QnduNTRXUzVBUm5DWUhLRjIwYTVwUXFZNy1TZS1POU43Y0Rfd1FoSjQzUmFUUjlZN3piU0dmY0JUYi1IWUZjdlVyWjV0d3NHWVQ2eUN6a3VfTHhxNUU4bTFNbFN2VTVqUjBJMk5aZkdCRENtVzdhdGRvUThfTFY4RE9saVh6VTFIZFBUSldtZ3o?oc=5",
-          "summary": "Yemen's Houthis say they hit power stations in Saudi Arabia's Jazan region Reuters"
+          "sourceName": "Google News – International Technology",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTUh5dV9vMlFDNExub0lORlRnelYzY3NuNVktYm94Tk1aN1ZiMnN5cS1CZmFTWWZHVzdPeHU3UFRoalFpNkJpVTBoUGlyY2pBV3dITFN3VWRmMjNBdjZIWGZyS2ItREo4LS02MTcwM2tXNkk4b3dmZjVENEdfSFBVNzNQYTJaTko0V01Tbm54czVqSS0tVTVNblpYVGlDazYxRHJjeUJCQW1vSUpTbGc?oc=5",
+          "summary": "AI Detection Is The Breakout Music Technology Of 2026 Forbes"
         }
       ],
       "sourcesCount": 1
@@ -3725,24 +4769,6 @@
           "sourceName": "Tagesschau Sport",
           "link": "https://www.sportschau.de/regional/wdr/wdr-frauen-des-1-fc-koeln-glaenzen-im-letzten-spiel-des-jahres-100.html",
           "summary": "Starker Jahresabschluss für die Frauen des 1. FC Köln: Gegen Aufsteiger VfB Stuttgart gelang ein souveräner Sieg."
-        }
-      ],
-      "sourcesCount": 1
-    },
-    {
-      "id": "bea190e5dfb7",
-      "title": "Make money doing the work you believe in - Substack",
-      "summary": "Make money doing the work you believe in Substack",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5QbGJKZDFRWkwyNzZjSWtQaU90RDFwN1pOUDlvV2FFT09kM0V0VHg2OElMMFl5VEw2VzI4RThKellNVzlYai1WVXdZdWtBZERMbXJReUZlQmduMXg5eWFYZg?oc=5",
-      "sourceName": "Google News – International Technology",
-      "region": "international",
-      "topic": "technologie",
-      "time": "Sat, 19 Dec 2026 14:04:09 GMT",
-      "coverage": [
-        {
-          "sourceName": "Google News – International Technology",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5QbGJKZDFRWkwyNzZjSWtQaU90RDFwN1pOUDlvV2FFT09kM0V0VHg2OElMMFl5VEw2VzI4RThKellNVzlYai1WVXdZdWtBZERMbXJReUZlQmduMXg5eWFYZg?oc=5",
-          "summary": "Make money doing the work you believe in Substack"
         }
       ],
       "sourcesCount": 1
@@ -3784,6 +4810,24 @@
       "sourcesCount": 1
     },
     {
+      "id": "1761dab58bd1",
+      "title": "Modelling agencies urge fashion brands to disclose use of AI-generated models - The Guardian",
+      "summary": "Modelling agencies urge fashion brands to disclose use of AI-generated models The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaVEybm1RS2xDR2hqYUJIRHo4UFlWeE9kWDU5UXhBckYtRHhSQUt5LTMwS0RxR1ZCS2E4YzdydnRiaWVHejFEYzY1dDB5eUFDOWhYSHJLOVNWTUJ1cTJWXzRHV1U5Tm5tSExJc2FHUUpnZUNIczllX0FSdkM1MHFzd2VSQmVTN0hERmpiZE1ONDlLRTlmdDRnQnpBcUNrT29YWkVaSnY1Z2lZTld4Y3Zv?oc=5",
+      "sourceName": "Google News – International Technology",
+      "region": "international",
+      "topic": "technologie",
+      "time": "Sat, 19 Dec 2026 14:02:00 GMT",
+      "coverage": [
+        {
+          "sourceName": "Google News – International Technology",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaVEybm1RS2xDR2hqYUJIRHo4UFlWeE9kWDU5UXhBckYtRHhSQUt5LTMwS0RxR1ZCS2E4YzdydnRiaWVHejFEYzY1dDB5eUFDOWhYSHJLOVNWTUJ1cTJWXzRHV1U5Tm5tSExJc2FHUUpnZUNIczllX0FSdkM1MHFzd2VSQmVTN0hERmpiZE1ONDlLRTlmdDRnQnpBcUNrT29YWkVaSnY1Z2lZTld4Y3Zv?oc=5",
+          "summary": "Modelling agencies urge fashion brands to disclose use of AI-generated models The Guardian"
+        }
+      ],
+      "sourcesCount": 1
+    },
+    {
       "id": "d0e0c060cb69",
       "title": "Beyin ölümü gerçekleşen hastanın organları 6 kişiye umut oldu",
       "summary": "Amasya'da beyin kanaması nedeniyle tedavi gördüğü hastanede beyin ölümü gerçekleşen 41 yaşındaki hastanın bağışlanan organları, nakil bekleyen 6 kişiye nakledilecek.",
@@ -3815,24 +4859,6 @@
           "sourceName": "TRT Haber Türkei",
           "link": "https://www.trthaber.com/haber/turkiye/e-doktor-sistemiyle-48-bin-100-hukumlu-ve-tutuklu-uzaktan-muayene-edildi-967165.html",
           "summary": "Adalet Bakanı Akın Gürlek, \"Sağlık Bakanlığımızla işbirliği içinde hayata geçirdiğimiz E-Doktor sistemiyle bugüne kadar 48 bin 100 hükümlü ve tutuklunun uzaktan muayenesini gerçekleştirdik.\" dedi."
-        }
-      ],
-      "sourcesCount": 1
-    },
-    {
-      "id": "3bf89e68f46b",
-      "title": "Seagate Technology (NASDAQ:STX) Screens Well for Dividend Quality and Income Investors - ChartMill",
-      "summary": "Seagate Technology (NASDAQ:STX) Screens Well for Dividend Quality and Income Investors ChartMill",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNV1lkdk90akw0by1yNlJEbWs3UndVSmZHRk1ma1N5eTRfZWJMdVpvQXA1czdBS0NLZHBFUFJyT2lHZDNQSHdrbEU5eHpST1V3OXgxM2F5ZlpOSnhxRDlGZmpqbGM5NUJOWjNnUklYYmtkWE4tX21FOXhVR095dFJ0anVIRnJSZ09mY2h1SnlTWHNMUkoxZGhaMllRQllja0RxVTRNQTdxd2E1NFZRMGtEZkRuWWNoVS1hdWd3WmhfbWJyWFJObWNCWWJuazVwdzQ?oc=5",
-      "sourceName": "Google News – International Technology",
-      "region": "international",
-      "topic": "technologie",
-      "time": "Sat, 19 Dec 2026 13:50:36 GMT",
-      "coverage": [
-        {
-          "sourceName": "Google News – International Technology",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNV1lkdk90akw0by1yNlJEbWs3UndVSmZHRk1ma1N5eTRfZWJMdVpvQXA1czdBS0NLZHBFUFJyT2lHZDNQSHdrbEU5eHpST1V3OXgxM2F5ZlpOSnhxRDlGZmpqbGM5NUJOWjNnUklYYmtkWE4tX21FOXhVR095dFJ0anVIRnJSZ09mY2h1SnlTWHNMUkoxZGhaMllRQllja0RxVTRNQTdxd2E1NFZRMGtEZkRuWWNoVS1hdWd3WmhfbWJyWFJObWNCWWJuazVwdzQ?oc=5",
-          "summary": "Seagate Technology (NASDAQ:STX) Screens Well for Dividend Quality and Income Investors ChartMill"
         }
       ],
       "sourcesCount": 1
@@ -4072,19 +5098,19 @@
       "sourcesCount": 1
     },
     {
-      "id": "1e312338a58f",
-      "title": "Angst vor neuer Gewalt bei Protesten des rechten Lagers",
-      "summary": "Die israelische Polizei bereitet sich mit einem Großaufgebot auf erneute Proteste des rechten Lagers vor. Zuletzt wurden dort Parolen wie \"Tod den Arabern\" gerufen.",
-      "link": "https://www.tagesschau.de/ausland/asien/israel-proteste-ausschreitungen-eisenkot-netanjahu-100.html",
-      "sourceName": "Tagesschau Ausland",
+      "id": "4a5a7783360f",
+      "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO - Reuters",
+      "summary": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO Reuters",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaWtlN1NXWjhtUVFUOUpmamFHSXV5LUpYZVB3RVQ3OFlaZl9JQW9FSnBoVTIwcC1MUVRLbGF3b2d6UDlhakE2bFVuanc0UDJmdjNWSUFTbWZGOTUtaElEYmh3YkNYWjlEb1JNdzVZaVlfMXE2VlpqRnRRaTRQMGNYYTdUZlZCTGctMm9uX0tDLXNlZG5OcjJZaFNaVjdvY1RJWkFlWWVWRFJyMGo4Q0ZN?oc=5",
+      "sourceName": "Google News – Reuters",
       "region": "international",
-      "topic": "politik",
-      "time": "Sat, 19 Dec 2026 12:12:25 +0100",
+      "topic": "technologie",
+      "time": "Sat, 19 Dec 2026 12:29:46 GMT",
       "coverage": [
         {
-          "sourceName": "Tagesschau Ausland",
-          "link": "https://www.tagesschau.de/ausland/asien/israel-proteste-ausschreitungen-eisenkot-netanjahu-100.html",
-          "summary": "Die israelische Polizei bereitet sich mit einem Großaufgebot auf erneute Proteste des rechten Lagers vor. Zuletzt wurden dort Parolen wie \"Tod den Arabern\" gerufen."
+          "sourceName": "Google News – Reuters",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaWtlN1NXWjhtUVFUOUpmamFHSXV5LUpYZVB3RVQ3OFlaZl9JQW9FSnBoVTIwcC1MUVRLbGF3b2d6UDlhakE2bFVuanc0UDJmdjNWSUFTbWZGOTUtaElEYmh3YkNYWjlEb1JNdzVZaVlfMXE2VlpqRnRRaTRQMGNYYTdUZlZCTGctMm9uX0tDLXNlZG5OcjJZaFNaVjdvY1RJWkFlWWVWRFJyMGo4Q0ZN?oc=5",
+          "summary": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO Reuters"
         }
       ],
       "sourcesCount": 1
@@ -4121,24 +5147,6 @@
           "sourceName": "TRT Haber Wirtschaft",
           "link": "https://www.trthaber.com/haber/ekonomi/epdk-konutlarda-dogal-gaz-serbest-tuketici-limitini-degistirmedi-967158.html",
           "summary": "Enerji Piyasası Düzenleme Kurumu (EPDK), konut tüketicileri için doğal gaz piyasasında serbest tüketici olma sınırını yıllık 75 bin standart metreküp olarak korudu."
-        }
-      ],
-      "sourcesCount": 1
-    },
-    {
-      "id": "6e42186c982a",
-      "title": "WTTC forecasts 11.2 per cent growth in international business travel in 2027 - BW Hotelier",
-      "summary": "WTTC forecasts 11.2 per cent growth in international business travel in 2027 BW Hotelier",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQ0tYM3FOMlBFemNBWmM5ZndvSlJXQkt1ME1CVjAyMUVEUF9UU3IxVWc5SW9qZlFxbktDSjc0aW1lT2ZwLWhhb1VyVE5jclVMWlJaZDBBdm1keUJwSDdVdGltX3JZWWtqNUZMRlFwSTVULTRELWIyNDZBLW1JMllyLWQ5b0ZJRmd1MnB0M3JrUmJtSVBXWXA1a0JqWlBSY1ZGMVBGNndsOHpuMURiT0pHNWhNS0xMeGU1YXc?oc=5",
-      "sourceName": "Google News – International Business",
-      "region": "international",
-      "topic": "wirtschaft",
-      "time": "Sat, 19 Dec 2026 11:59:28 GMT",
-      "coverage": [
-        {
-          "sourceName": "Google News – International Business",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQ0tYM3FOMlBFemNBWmM5ZndvSlJXQkt1ME1CVjAyMUVEUF9UU3IxVWc5SW9qZlFxbktDSjc0aW1lT2ZwLWhhb1VyVE5jclVMWlJaZDBBdm1keUJwSDdVdGltX3JZWWtqNUZMRlFwSTVULTRELWIyNDZBLW1JMllyLWQ5b0ZJRmd1MnB0M3JrUmJtSVBXWXA1a0JqWlBSY1ZGMVBGNndsOHpuMURiT0pHNWhNS0xMeGU1YXc?oc=5",
-          "summary": "WTTC forecasts 11.2 per cent growth in international business travel in 2027 BW Hotelier"
         }
       ],
       "sourcesCount": 1
@@ -4409,1029 +5417,6 @@
           "sourceName": "TRT Haber Wirtschaft",
           "link": "https://www.trthaber.com/haber/ekonomi/turkiye-plastik-poset-uygulamasiyla-50-milyar-lira-tasarruf-sagladi-967146.html",
           "summary": "Türkiye, 2019'da hayata geçirdiği plastik poşetlerin ücretlendirilmesi uygulamasıyla yaklaşık 3,6 milyon ton plastik atığın oluşumunun önüne geçerek yaklaşık 50 milyar lira tasarruf sağladı."
-        }
-      ],
-      "sourcesCount": 1
-    },
-    {
-      "id": "58fd30c6f08b",
-      "title": "Senate makes last-ditch effort to pass chip bills - The Hill",
-      "summary": "Senate makes last-ditch effort to pass chip bills The Hill",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRUVnX1NRV015S2NtWHZrNFY0aGVCVWs4TTgtb3N5bUMxUGVSc0hOckNZRC1DeHkxX0NtVTQzclVCcUVfM0VqYW0yVHRqekpaaUR2Q2d3cnc4bzdQUmRveVdYVHlWQnJUallMaHpkSnIxaVpLZHlSSERKQ3Zva0JvQ0FGSDjSAYoBQVVfeXFMUGNRbjhhT0Y3VFB5ZlRCaUlvUkg1Y19ZWG9QVlJFM0dlQmVhLWFRTEQzM2VQT1dpRjJVcFR4anhGRVdfb1F0bVNORjZRZVFJalE1ZlBQYVFFVHZkMDZSQWgyOUh1R0pqb1BzODZ4VVVfcHNtOXNUa3hiaDg1eTdQdEFOS2psQjE5YlhB?oc=5",
-      "sourceName": "Google News – International Technology",
-      "region": "international",
-      "topic": "technologie",
-      "time": "Sat, 19 Dec 2026 11:00:00 GMT",
-      "coverage": [
-        {
-          "sourceName": "Google News – International Technology",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRUVnX1NRV015S2NtWHZrNFY0aGVCVWs4TTgtb3N5bUMxUGVSc0hOckNZRC1DeHkxX0NtVTQzclVCcUVfM0VqYW0yVHRqekpaaUR2Q2d3cnc4bzdQUmRveVdYVHlWQnJUallMaHpkSnIxaVpLZHlSSERKQ3Zva0JvQ0FGSDjSAYoBQVVfeXFMUGNRbjhhT0Y3VFB5ZlRCaUlvUkg1Y19ZWG9QVlJFM0dlQmVhLWFRTEQzM2VQT1dpRjJVcFR4anhGRVdfb1F0bVNORjZRZVFJalE1ZlBQYVFFVHZkMDZSQWgyOUh1R0pqb1BzODZ4VVVfcHNtOXNUa3hiaDg1eTdQdEFOS2psQjE5YlhB?oc=5",
-          "summary": "Senate makes last-ditch effort to pass chip bills The Hill"
-        }
-      ],
-      "sourcesCount": 1
-    },
-    {
-      "id": "77cdc9413633",
-      "title": "BİK'ten gazete ve haber sitelerine yapay zeka yasağı",
-      "summary": "Basın İlan Kurumu, resmi ilan şartlarında değişikliğe gitti. Buna göre, gazete ve haber sitelerinde yapay zekayla otomatik içerik üretimine izin verilmeyecek, trafik ölçümünde okur sayısı esas alınacak.",
-      "link": "https://www.trthaber.com/haber/ekonomi/bikten-gazete-ve-haber-sitelerine-yapay-zeka-yasagi-967144.html",
-      "sourceName": "TRT Haber Wirtschaft",
-      "region": "turkey",
-      "topic": "wirtschaft",
-      "time": "Sat, 19 Dec 2026 10:58:00 +0300",
-      "coverage": [
-        {
-          "sourceName": "TRT Haber Wirtschaft",
-          "link": "https://www.trthaber.com/haber/ekonomi/bikten-gazete-ve-haber-sitelerine-yapay-zeka-yasagi-967144.html",
-          "summary": "Basın İlan Kurumu, resmi ilan şartlarında değişikliğe gitti. Buna göre, gazete ve haber sitelerinde yapay zekayla otomatik içerik üretimine izin verilmeyecek, trafik ölçümünde okur sayısı esas alınacak."
-        }
-      ],
-      "sourcesCount": 1
-    },
-    {
-      "id": "1296bac9ce39",
-      "title": "Beauden who? Russell shows off Prem star quality",
-      "summary": "Finn Russell scores 32 points in Bath's 77-17 win at Newcastle Red Bulls in a \"world class\" performance.",
-      "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cmwy0y7x4pgno?at_medium=RSS&at_campaign=rss",
-      "sourceName": "BBC Sport",
-      "region": "international",
-      "topic": "sport",
-      "time": "Sat, 19 Dec 2026 10:54:13 GMT",
-      "coverage": [
-        {
-          "sourceName": "BBC Sport",
-          "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cmwy0y7x4pgno?at_medium=RSS&at_campaign=rss",
-          "summary": "Finn Russell scores 32 points in Bath's 77-17 win at Newcastle Red Bulls in a \"world class\" performance."
-        }
-      ],
-      "sourcesCount": 1
-    },
-    {
-      "id": "868e2d71a4da",
-      "title": "Wie die VW-Krise Beschäftigten auch eine Chance bieten kann",
-      "summary": "Die Autobranche steckt in der Krise. Niedersachsen ist mit dem angeschlagenen VW-Konzern besonders betroffen.",
-      "link": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/volkswagen-mitarbeitende-jobsuche-100.html",
-      "sourceName": "Tagesschau Wirtschaft",
-      "region": "germany",
-      "topic": "wirtschaft",
-      "time": "Sat, 19 Dec 2026 10:53:39 +0100",
-      "coverage": [
-        {
-          "sourceName": "Tagesschau Wirtschaft",
-          "link": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/volkswagen-mitarbeitende-jobsuche-100.html",
-          "summary": "Die Autobranche steckt in der Krise. Niedersachsen ist mit dem angeschlagenen VW-Konzern besonders betroffen."
-        }
-      ],
-      "sourcesCount": 1
-    },
-    {
-      "id": "c3b3fa36c72a",
-      "title": "Müller mit Vancouver erstmals MLS-Champion",
-      "summary": "Thomas Müller hat mit den Vancouver Whitecaps vor einer Rekordkulisse erstmals den Titel in der Major League Soccer gewonnen.",
-      "link": "https://www.sportschau.de/fussball/mehr-internationale-ligen/mueller-mit-vancouver-erstmals-mls-champion,mueller-holt-mls-titel-100.html",
-      "sourceName": "Tagesschau Sport",
-      "region": "germany",
-      "topic": "sport",
-      "time": "Sat, 19 Dec 2026 10:47:32 +0100",
-      "coverage": [
-        {
-          "sourceName": "Tagesschau Sport",
-          "link": "https://www.sportschau.de/fussball/mehr-internationale-ligen/mueller-mit-vancouver-erstmals-mls-champion,mueller-holt-mls-titel-100.html",
-          "summary": "Thomas Müller hat mit den Vancouver Whitecaps vor einer Rekordkulisse erstmals den Titel in der Major League Soccer gewonnen."
-        }
-      ],
-      "sourcesCount": 1
-    },
-    {
-      "id": "5448c201ce04",
-      "title": "Muller and Gauld help Vancouver win first MLS Cup",
-      "summary": "Former Germany forward Thomas Muller helps Vancouver Whitecaps claim their first MLS Cup with a 1-0 win against New England Revolution.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmx272925q9do?at_medium=RSS&at_campaign=rss",
-      "sourceName": "BBC Sport",
-      "region": "international",
-      "topic": "technologie",
-      "time": "Sat, 19 Dec 2026 10:38:08 GMT",
-      "coverage": [
-        {
-          "sourceName": "BBC Sport",
-          "link": "https://www.bbc.co.uk/sport/football/articles/cmx272925q9do?at_medium=RSS&at_campaign=rss",
-          "summary": "Former Germany forward Thomas Muller helps Vancouver Whitecaps claim their first MLS Cup with a 1-0 win against New England Revolution."
-        }
-      ],
-      "sourcesCount": 1
-    },
-    {
-      "id": "a7a945f1a5fa",
-      "title": "Anthropic, Claude'un yapay zeka araştırmalarına yönelik güvenlik sınırlarını genişletti",
-      "summary": "Yapay zeka şirketi Anthropic, kontrolsüz teknolojik sıçramaların önüne geçmek amacıyla yeni Claude Opus modelinde büyük dil modellerinin ön eğitimine yönelik araştırma taleplerini engelleyeceğini duyurdu. Şirket ayrıca bir sonraki büyük ön eğitim sürecini en az altı hafta ertelediğini açıkladı.",
-      "link": "https://www.trthaber.com/haber/dunya/anthropic-claudeun-yapay-zeka-arastirmalarina-yonelik-guvenlik-sinirlarini-genisletti-967143.html",
-      "sourceName": "TRT Haber Welt",
-      "region": "international",
-      "topic": "technologie",
-      "time": "Sat, 19 Dec 2026 10:38:00 +0300",
-      "coverage": [
-        {
-          "sourceName": "TRT Haber Welt",
-          "link": "https://www.trthaber.com/haber/dunya/anthropic-claudeun-yapay-zeka-arastirmalarina-yonelik-guvenlik-sinirlarini-genisletti-967143.html",
-          "summary": "Yapay zeka şirketi Anthropic, kontrolsüz teknolojik sıçramaların önüne geçmek amacıyla yeni Claude Opus modelinde büyük dil modellerinin ön eğitimine yönelik araştırma taleplerini engelleyeceğini duyurdu. Şirket ayrıca bir sonraki büyük ön eğitim sürecini en az altı hafta ertelediğini açıkladı."
-        }
-      ],
-      "sourcesCount": 1
-    },
-    {
-      "id": "5a4da558f7d8",
-      "title": "Lesch bei Lanz+Precht: Gerade passiert \"Energierevolution\"",
-      "summary": "Warum redet kaum noch jemand über den Klimawandel? Während Markus Lanz alarmiert ist, blickt Forscher Harald Lesch bei Lanz+Precht überraschend optimistisch in die Zukunft.",
-      "link": "https://www.zdfheute.de/video/politik-lup-klima-video-100.html",
-      "sourceName": "ZDF",
-      "region": "international",
-      "topic": "wissenschaft",
-      "time": "Sat, 19 Dec 2026 10:31:00 +0100",
-      "coverage": [
-        {
-          "sourceName": "ZDF",
-          "link": "https://www.zdfheute.de/video/politik-lup-klima-video-100.html",
-          "summary": "Warum redet kaum noch jemand über den Klimawandel? Während Markus Lanz alarmiert ist, blickt Forscher Harald Lesch bei Lanz+Precht überraschend optimistisch in die Zukunft."
-        }
-      ],
-      "sourcesCount": 1
-    },
-    {
-      "id": "221ee9b1e8b5",
-      "title": "World title storm brewing between Cacace and Ball",
-      "summary": "WBA super-featherweight champion Anthony Cacace and Nick Ball ready to produce a pre-Christmas cracker in Belfast on Saturday.",
-      "link": "https://www.bbc.co.uk/sport/boxing/articles/cvrlgl3rg905o?at_medium=RSS&at_campaign=rss",
-      "sourceName": "BBC Sport",
-      "region": "international",
-      "topic": "sport",
-      "time": "Sat, 19 Dec 2026 10:29:38 GMT",
-      "coverage": [
-        {
-          "sourceName": "BBC Sport",
-          "link": "https://www.bbc.co.uk/sport/boxing/articles/cvrlgl3rg905o?at_medium=RSS&at_campaign=rss",
-          "summary": "WBA super-featherweight champion Anthony Cacace and Nick Ball ready to produce a pre-Christmas cracker in Belfast on Saturday."
-        }
-      ],
-      "sourcesCount": 1
-    },
-    {
-      "id": "a5e476e18d71",
-      "title": "New Zealand lead despite another Head century",
-      "summary": "Australia opener Travis Head hits another big hundred in Adelaide but New Zealand build a slender lead on day three of the second Test.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cwrkgkjkr12ko?at_medium=RSS&at_campaign=rss",
-      "sourceName": "BBC Sport",
-      "region": "international",
-      "topic": "technologie",
-      "time": "Sat, 19 Dec 2026 10:21:17 GMT",
-      "coverage": [
-        {
-          "sourceName": "BBC Sport",
-          "link": "https://www.bbc.co.uk/sport/cricket/articles/cwrkgkjkr12ko?at_medium=RSS&at_campaign=rss",
-          "summary": "Australia opener Travis Head hits another big hundred in Adelaide but New Zealand build a slender lead on day three of the second Test."
-        }
-      ],
-      "sourcesCount": 1
-    },
-    {
-      "id": "ef5bb2aaa0b4",
-      "title": "ICE erfasst Auto: Tödlicher Unfall an Bahnübergang",
-      "summary": "Bei einem Unfall an einem Bahnübergang in Brandenburg hat ein ICE ein Auto erfasst. Beide Pkw-Insassen kamen ums Leben.",
-      "link": "https://www.zdfheute.de/video/ice-unfall-brandenburg-bahnuebergang-video-100.html",
-      "sourceName": "ZDF",
-      "region": "local",
-      "topic": "politik",
-      "time": "Sat, 19 Dec 2026 09:54:00 +0100",
-      "coverage": [
-        {
-          "sourceName": "ZDF",
-          "link": "https://www.zdfheute.de/video/ice-unfall-brandenburg-bahnuebergang-video-100.html",
-          "summary": "Bei einem Unfall an einem Bahnübergang in Brandenburg hat ein ICE ein Auto erfasst. Beide Pkw-Insassen kamen ums Leben."
-        }
-      ],
-      "sourcesCount": 1
-    },
-    {
-      "id": "e68a393ed486",
-      "title": "Soykırımcı İsrail'in Gazze'ye saldırısında anne, baba ve kızları hayatını kaybetti",
-      "summary": "Soykırımcı İsrail ordusunun Gazze Şeridi'nin orta kesiminde bir eve düzenlediği hava saldırısında Filistinli çift ile kızları yaşamını yitirdi.",
-      "link": "https://www.trthaber.com/haber/dunya/soykirimci-israilin-gazzeye-saldirisinda-anne-baba-ve-kizlari-hayatini-kaybetti-967140.html",
-      "sourceName": "TRT Haber Welt",
-      "region": "international",
-      "topic": "technologie",
-      "time": "Sat, 19 Dec 2026 09:46:00 +0300",
-      "coverage": [
-        {
-          "sourceName": "TRT Haber Welt",
-          "link": "https://www.trthaber.com/haber/dunya/soykirimci-israilin-gazzeye-saldirisinda-anne-baba-ve-kizlari-hayatini-kaybetti-967140.html",
-          "summary": "Soykırımcı İsrail ordusunun Gazze Şeridi'nin orta kesiminde bir eve düzenlediği hava saldırısında Filistinli çift ile kızları yaşamını yitirdi."
-        }
-      ],
-      "sourcesCount": 1
-    },
-    {
-      "id": "3a1d4d615242",
-      "title": "Sigorta şirketinin ödemediği manevi tazminatı hakem heyeti kararıyla aldı",
-      "summary": "Kasko poliçesinde 500 bin lira limitli manevi tazminat teminatı bulunan tüketici, kaza sonrası ödediği tazminatı sigorta şirketinden alamayınca Tüketici Hakem heyetine başvurdu. Heyet, sigorta şirketini haksız bularak 68 bin 318 lira 7 kuruşluk tutarın faiziyle birlikte tüketiciye ödenmesine karar verdi.",
-      "link": "https://www.trthaber.com/haber/turkiye/sigorta-sirketinin-odemedigi-manevi-tazminati-hakem-heyeti-karariyla-aldi-967141.html",
-      "sourceName": "TRT Haber Türkei",
-      "region": "international",
-      "topic": "technologie",
-      "time": "Sat, 19 Dec 2026 09:45:00 +0300",
-      "coverage": [
-        {
-          "sourceName": "TRT Haber Türkei",
-          "link": "https://www.trthaber.com/haber/turkiye/sigorta-sirketinin-odemedigi-manevi-tazminati-hakem-heyeti-karariyla-aldi-967141.html",
-          "summary": "Kasko poliçesinde 500 bin lira limitli manevi tazminat teminatı bulunan tüketici, kaza sonrası ödediği tazminatı sigorta şirketinden alamayınca Tüketici Hakem heyetine başvurdu. Heyet, sigorta şirketini haksız bularak 68 bin 318 lira 7 kuruşluk tutarın faiziyle birlikte tüketiciye ödenmesine karar verdi."
-        }
-      ],
-      "sourcesCount": 1
-    },
-    {
-      "id": "f4dc34784e3e",
-      "title": "Jahrelang nur Enttäuschungen, jetzt Weltspitze: Das Erfolgsrezept der DHB-Frauen",
-      "summary": "Dass die WM-Silbermedaille aus dem vergangenen Jahr kein Ausrutscher war, das stellen die deutschen Handballerinnen gerade bei der EM unter Beweis. Im Finale spielen sie um Gold.",
-      "link": "https://www.sportschau.de/handball/nationalmannschaft/wie-bei-dhb-frauen-aus-frust-freude-wurde,vorbericht-finale-100.html",
-      "sourceName": "Tagesschau Sport",
-      "region": "international",
-      "topic": "sport",
-      "time": "Sat, 19 Dec 2026 09:44:24 +0100",
-      "coverage": [
-        {
-          "sourceName": "Tagesschau Sport",
-          "link": "https://www.sportschau.de/handball/nationalmannschaft/wie-bei-dhb-frauen-aus-frust-freude-wurde,vorbericht-finale-100.html",
-          "summary": "Dass die WM-Silbermedaille aus dem vergangenen Jahr kein Ausrutscher war, das stellen die deutschen Handballerinnen gerade bei der EM unter Beweis. Im Finale spielen sie um Gold."
-        }
-      ],
-      "sourcesCount": 1
-    },
-    {
-      "id": "c4e1eb3a6637",
-      "title": "Do Celtic face goalkeeping conundrum for critical spell?",
-      "summary": "With a potentially season-defining period approaching, BBC Scotland examines the uncertainty surrounding Celtic's goalkeeping situation.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cm2d96wnp87zo?at_medium=RSS&at_campaign=rss",
-      "sourceName": "BBC Sport",
-      "region": "international",
-      "topic": "technologie",
-      "time": "Sat, 19 Dec 2026 09:40:07 GMT",
-      "coverage": [
-        {
-          "sourceName": "BBC Sport",
-          "link": "https://www.bbc.co.uk/sport/football/articles/cm2d96wnp87zo?at_medium=RSS&at_campaign=rss",
-          "summary": "With a potentially season-defining period approaching, BBC Scotland examines the uncertainty surrounding Celtic's goalkeeping situation."
-        }
-      ],
-      "sourcesCount": 1
-    },
-    {
-      "id": "7d3de667de33",
-      "title": "İngiltere'de haftada 100'den fazla siber saldırı düzenleniyor",
-      "summary": "İngiltere veri koruma kurumu, ülkede kişisel verileri hedef alan siber saldırıların haftada 100'ün üzerine çıktığını açıkladı. Yapay zeka destekli saldırı dalgasının etkisiyle 2026 yılının siber saldırılar açısından rekor kırması bekleniyor.",
-      "link": "https://www.trthaber.com/haber/dunya/ingilterede-haftada-100den-fazla-siber-saldiri-duzenleniyor-967139.html",
-      "sourceName": "TRT Haber Welt",
-      "region": "turkey",
-      "topic": "technologie",
-      "time": "Sat, 19 Dec 2026 09:27:00 +0300",
-      "coverage": [
-        {
-          "sourceName": "TRT Haber Welt",
-          "link": "https://www.trthaber.com/haber/dunya/ingilterede-haftada-100den-fazla-siber-saldiri-duzenleniyor-967139.html",
-          "summary": "İngiltere veri koruma kurumu, ülkede kişisel verileri hedef alan siber saldırıların haftada 100'ün üzerine çıktığını açıkladı. Yapay zeka destekli saldırı dalgasının etkisiyle 2026 yılının siber saldırılar açısından rekor kırması bekleniyor."
-        }
-      ],
-      "sourcesCount": 1
-    },
-    {
-      "id": "f358600b85ee",
-      "title": "\"Einfach und wirkungsvoll\" - was die US-Demokraten planen",
-      "summary": "Wenn sie im US-Kongress Anfang Januar die Macht übernehmen, wollen die Demokraten schnell viele populäre Gesetze auf den Weg bringen. Und selbst wenn Trump dann sein Veto nutzen sollte, könnten sie nur gewinnen - so das Kalkül.",
-      "link": "https://www.tagesschau.de/ausland/amerika/usa-senat-demokraten-100.html",
-      "sourceName": "Tagesschau Ausland",
-      "region": "international",
-      "topic": "politik",
-      "time": "Sat, 19 Dec 2026 09:21:55 +0100",
-      "coverage": [
-        {
-          "sourceName": "Tagesschau Ausland",
-          "link": "https://www.tagesschau.de/ausland/amerika/usa-senat-demokraten-100.html",
-          "summary": "Wenn sie im US-Kongress Anfang Januar die Macht übernehmen, wollen die Demokraten schnell viele populäre Gesetze auf den Weg bringen. Und selbst wenn Trump dann sein Veto nutzen sollte, könnten sie nur gewinnen - so das Kalkül."
-        }
-      ],
-      "sourcesCount": 1
-    },
-    {
-      "id": "93b974e10829",
-      "title": "Googleın yapay zeka araştırmacısı 'Yapay Zeka Çernobili' uyarısıyla istifa etti",
-      "summary": "Google DeepMind'ın önde gelen araştırmacılarından Neel Nanda, sektördeki kontrolsüz hızın büyük bir felakete yol açabileceği uyarısında bulunarak görevinden ayrıldı. Nanda, yapay zeka sistemlerinin işleyişini anlama yetisinin kaybedildiğini belirterek geliştirme sürecinin yavaşlatılması çağrısında bulundu.",
-      "link": "https://www.trthaber.com/haber/dunya/googlein-yapay-zeka-arastirmacisi-yapay-zeka-cernobili-uyarisiyla-istifa-etti-967138.html",
-      "sourceName": "TRT Haber Welt",
-      "region": "turkey",
-      "topic": "technologie",
-      "time": "Sat, 19 Dec 2026 09:20:00 +0300",
-      "coverage": [
-        {
-          "sourceName": "TRT Haber Welt",
-          "link": "https://www.trthaber.com/haber/dunya/googlein-yapay-zeka-arastirmacisi-yapay-zeka-cernobili-uyarisiyla-istifa-etti-967138.html",
-          "summary": "Google DeepMind'ın önde gelen araştırmacılarından Neel Nanda, sektördeki kontrolsüz hızın büyük bir felakete yol açabileceği uyarısında bulunarak görevinden ayrıldı. Nanda, yapay zeka sistemlerinin işleyişini anlama yetisinin kaybedildiğini belirterek geliştirme sürecinin yavaşlatılması çağrısında bulundu."
-        }
-      ],
-      "sourcesCount": 1
-    },
-    {
-      "id": "0a53c8f25848",
-      "title": "\"Der wahre Feind ist der Kommandeur hinter dir\"",
-      "summary": "Russlands Angriffskrieg gegen die Ukraine ist an Brutalität kaum zu überbieten. Eigene Soldaten werden massenhaft in \"Fleischstürmen“ geopfert, Verweigerer \"auf null gesetzt\".",
-      "link": "https://www.zdfheute.de/politik/ausland/russland-angriffskrieg-ukraine-putin-soldaten-blutzoll-100.html",
-      "sourceName": "ZDF",
-      "region": "international",
-      "topic": "politik",
-      "time": "Sat, 19 Dec 2026 09:20:00 +0100",
-      "coverage": [
-        {
-          "sourceName": "ZDF",
-          "link": "https://www.zdfheute.de/politik/ausland/russland-angriffskrieg-ukraine-putin-soldaten-blutzoll-100.html",
-          "summary": "Russlands Angriffskrieg gegen die Ukraine ist an Brutalität kaum zu überbieten. Eigene Soldaten werden massenhaft in \"Fleischstürmen“ geopfert, Verweigerer \"auf null gesetzt\"."
-        }
-      ],
-      "sourcesCount": 1
-    },
-    {
-      "id": "8d3409219d68",
-      "title": "Young people fear AI is taking their jobs. Mounting evidence suggests they're right - Reuters",
-      "summary": "Young people fear AI is taking their jobs. Mounting evidence suggests they're right Reuters",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQS3U5U2U0TmN1ZXVMVjNOZHBrbEE3dWY3SDNaSHUwSGlSN2JrQkFPWFBtbURjZ0UtSUp5TVh6QlplZk92SnFGZHNubHJ2eE04WHl6aWRaZm9TeUVsVkhjQ1ptUXJwN2trcDR3QVJSXzljdDltV2xDdmFZSkYzcmkwa1I0TTNMc1FIOFVwZjY5U3U5S0ZkOTFrM1h3aS01N3BqRTB5T182VERqQi1uckNYaXZLU2VMejVXNmNFd1FWOE5sSG90RmM0emEyWW1IQ00?oc=5",
-      "sourceName": "Google News – Reuters",
-      "region": "international",
-      "topic": "technologie",
-      "time": "Sat, 19 Dec 2026 09:00:32 GMT",
-      "coverage": [
-        {
-          "sourceName": "Google News – Reuters",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQS3U5U2U0TmN1ZXVMVjNOZHBrbEE3dWY3SDNaSHUwSGlSN2JrQkFPWFBtbURjZ0UtSUp5TVh6QlplZk92SnFGZHNubHJ2eE04WHl6aWRaZm9TeUVsVkhjQ1ptUXJwN2trcDR3QVJSXzljdDltV2xDdmFZSkYzcmkwa1I0TTNMc1FIOFVwZjY5U3U5S0ZkOTFrM1h3aS01N3BqRTB5T182VERqQi1uckNYaXZLU2VMejVXNmNFd1FWOE5sSG90RmM0emEyWW1IQ00?oc=5",
-          "summary": "Young people fear AI is taking their jobs. Mounting evidence suggests they're right Reuters"
-        }
-      ],
-      "sourcesCount": 1
-    },
-    {
-      "id": "ae10e158c8ad",
-      "title": "Wie ein Imam Jugendliche vor Radikalisierung auf Telegram warnt",
-      "summary": "Die Telegram-App verspricht grenzenlose und unzensierte Kommunikation. Kritiker sehen darin aber auch ein Werkzeug für Terroristen und Geheimdienste.",
-      "link": "https://www.zdfheute.de/video/panorama-telegram-jugendliche-radikalisierung-100.html",
-      "sourceName": "ZDF",
-      "region": "germany",
-      "topic": "politik",
-      "time": "Sat, 19 Dec 2026 08:02:00 +0100",
-      "coverage": [
-        {
-          "sourceName": "ZDF",
-          "link": "https://www.zdfheute.de/video/panorama-telegram-jugendliche-radikalisierung-100.html",
-          "summary": "Die Telegram-App verspricht grenzenlose und unzensierte Kommunikation. Kritiker sehen darin aber auch ein Werkzeug für Terroristen und Geheimdienste."
-        }
-      ],
-      "sourcesCount": 1
-    },
-    {
-      "id": "58ccd617fb65",
-      "title": "Fernandez v Cherki - Man City's revolving door at number 10",
-      "summary": "BBC Sport analyses the evolution of Manchester City’s midfield, focusing on the differing profiles of Enzo Fernandez and Rayan Cherki.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmgrevlzevzwo?at_medium=RSS&at_campaign=rss",
-      "sourceName": "BBC Sport",
-      "region": "international",
-      "topic": "sport",
-      "time": "Sat, 19 Dec 2026 07:39:44 GMT",
-      "coverage": [
-        {
-          "sourceName": "BBC Sport",
-          "link": "https://www.bbc.co.uk/sport/football/articles/cmgrevlzevzwo?at_medium=RSS&at_campaign=rss",
-          "summary": "BBC Sport analyses the evolution of Manchester City’s midfield, focusing on the differing profiles of Enzo Fernandez and Rayan Cherki."
-        }
-      ],
-      "sourcesCount": 1
-    },
-    {
-      "id": "accbe48368f3",
-      "title": "Kampf gegen das Vergessen",
-      "summary": "Zehn Jahre nach dem Terroranschlag auf den Berliner Weihnachtsmarkt hat sich bei der Opferhilfe vieles verbessert. Doch beim Gedenken fühlen sich Hinterbliebene übergangen.",
-      "link": "https://www.zdfheute.de/politik/deutschland/breitscheidplatz-anschlag-weihnachtsmarkt-berlin-terror-100.html",
-      "sourceName": "ZDF",
-      "region": "local",
-      "topic": "politik",
-      "time": "Sat, 19 Dec 2026 07:39:00 +0100",
-      "coverage": [
-        {
-          "sourceName": "ZDF",
-          "link": "https://www.zdfheute.de/politik/deutschland/breitscheidplatz-anschlag-weihnachtsmarkt-berlin-terror-100.html",
-          "summary": "Zehn Jahre nach dem Terroranschlag auf den Berliner Weihnachtsmarkt hat sich bei der Opferhilfe vieles verbessert. Doch beim Gedenken fühlen sich Hinterbliebene übergangen."
-        }
-      ],
-      "sourcesCount": 1
-    },
-    {
-      "id": "309b41b52f86",
-      "title": "US says thousands of Somali refugees could be deported",
-      "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
-      "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-      "sourceName": "BBC World",
-      "region": "international",
-      "topic": "technologie",
-      "time": "Sat, 19 Dec 2026 07:27:23 GMT",
-      "coverage": [
-        {
-          "sourceName": "BBC World",
-          "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-          "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US."
-        }
-      ],
-      "sourcesCount": 1
-    },
-    {
-      "id": "b6b09a1a7fb7",
-      "title": "Portland explores hydrogen fuel-cell technology for its vehicles - KATU",
-      "summary": "Portland explores hydrogen fuel-cell technology for its vehicles KATU",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObFpYR21ZZGgyQWJFRl9rWEl6T2NJd1Q2UEFacUxxbXRhcFkwQmpoUkRVWWt5RVpZamFkVmhzQS03TW5DajdnSmdSQXdqV1lHVHZjYlQ3T25XSDlFQnp5WDE2VUhJck95bWkyTUxadE1faEM2bWhvUzRpSjhlbHpjcXlYWl9hOHJURHQ3a2VnVWJ0RDNEajdV?oc=5",
-      "sourceName": "Google News – International Technology",
-      "region": "international",
-      "topic": "technologie",
-      "time": "Sat, 19 Dec 2026 07:15:38 GMT",
-      "coverage": [
-        {
-          "sourceName": "Google News – International Technology",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObFpYR21ZZGgyQWJFRl9rWEl6T2NJd1Q2UEFacUxxbXRhcFkwQmpoUkRVWWt5RVpZamFkVmhzQS03TW5DajdnSmdSQXdqV1lHVHZjYlQ3T25XSDlFQnp5WDE2VUhJck95bWkyTUxadE1faEM2bWhvUzRpSjhlbHpjcXlYWl9hOHJURHQ3a2VnVWJ0RDNEajdV?oc=5",
-          "summary": "Portland explores hydrogen fuel-cell technology for its vehicles KATU"
-        }
-      ],
-      "sourcesCount": 1
-    },
-    {
-      "id": "d2a2ae51e6cf",
-      "title": "İstanbul'da temel kazısı sırasında hasar gören bina tahliye edildi",
-      "summary": "Sultangazi'de bir inşaatın temel kazısı sırasında hasar gören 5 katlı bina tedbir amaçlı tahliye edildi.",
-      "link": "https://www.trthaber.com/haber/turkiye/istanbulda-temel-kazisi-sirasinda-hasar-goren-bina-tahliye-edildi-967137.html",
-      "sourceName": "TRT Haber Türkei",
-      "region": "turkey",
-      "topic": "politik",
-      "time": "Sat, 19 Dec 2026 07:13:00 +0300",
-      "coverage": [
-        {
-          "sourceName": "TRT Haber Türkei",
-          "link": "https://www.trthaber.com/haber/turkiye/istanbulda-temel-kazisi-sirasinda-hasar-goren-bina-tahliye-edildi-967137.html",
-          "summary": "Sultangazi'de bir inşaatın temel kazısı sırasında hasar gören 5 katlı bina tedbir amaçlı tahliye edildi."
-        }
-      ],
-      "sourcesCount": 1
-    },
-    {
-      "id": "43623be7f896",
-      "title": "Araç takip ve kamera sistemi zorunluluğuna kademeli erteleme",
-      "summary": "Karayolları Trafik Yönetmeliği'nde yapılan değişiklikle kapsam dahilindeki taşıtlarda araç takip ve kamera sistemi, görüntü kayıt cihazı ile acil durum butonu bulundurma zorunluluğu, araçların model yıllarına göre 1 Ocak 2028'den 1 Ocak 2032'ye kadar kademeli olarak ertelendi.",
-      "link": "https://www.trthaber.com/haber/ekonomi/arac-takip-ve-kamera-sistemi-zorunluluguna-kademeli-erteleme-967136.html",
-      "sourceName": "TRT Haber Wirtschaft",
-      "region": "turkey",
-      "topic": "technologie",
-      "time": "Sat, 19 Dec 2026 06:59:00 +0300",
-      "coverage": [
-        {
-          "sourceName": "TRT Haber Wirtschaft",
-          "link": "https://www.trthaber.com/haber/ekonomi/arac-takip-ve-kamera-sistemi-zorunluluguna-kademeli-erteleme-967136.html",
-          "summary": "Karayolları Trafik Yönetmeliği'nde yapılan değişiklikle kapsam dahilindeki taşıtlarda araç takip ve kamera sistemi, görüntü kayıt cihazı ile acil durum butonu bulundurma zorunluluğu, araçların model yıllarına göre 1 Ocak 2028'den 1 Ocak 2032'ye kadar kademeli olarak ertelendi."
-        }
-      ],
-      "sourcesCount": 1
-    },
-    {
-      "id": "fa84cabbcaa0",
-      "title": "Who am I? Plus today's other quizzes",
-      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cm9q88v15x15o?at_medium=RSS&at_campaign=rss",
-      "sourceName": "BBC Sport",
-      "region": "international",
-      "topic": "technologie",
-      "time": "Sat, 19 Dec 2026 06:30:52 GMT",
-      "coverage": [
-        {
-          "sourceName": "BBC Sport",
-          "link": "https://www.bbc.co.uk/sport/football/articles/cm9q88v15x15o?at_medium=RSS&at_campaign=rss",
-          "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
-        }
-      ],
-      "sourcesCount": 1
-    },
-    {
-      "id": "f65cd76dbe14",
-      "title": "How swimming is trying to catch the eye beyond the Olympics",
-      "summary": "BBC Sport looks at the two competitions trying to help swimming outside of its Olympic \"mountain\".",
-      "link": "https://www.bbc.co.uk/sport/swimming/articles/ckx27dxey1lwo?at_medium=RSS&at_campaign=rss",
-      "sourceName": "BBC Sport",
-      "region": "international",
-      "topic": "sport",
-      "time": "Sat, 19 Dec 2026 06:26:40 GMT",
-      "coverage": [
-        {
-          "sourceName": "BBC Sport",
-          "link": "https://www.bbc.co.uk/sport/swimming/articles/ckx27dxey1lwo?at_medium=RSS&at_campaign=rss",
-          "summary": "BBC Sport looks at the two competitions trying to help swimming outside of its Olympic \"mountain\"."
-        }
-      ],
-      "sourcesCount": 1
-    },
-    {
-      "id": "f12eb30bba74",
-      "title": "The people in football with a mission to save lives",
-      "summary": "This season all 20 teams are taking part in the Premier League's Together Against Suicide campaign.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmwy8qeqpyjdo?at_medium=RSS&at_campaign=rss",
-      "sourceName": "BBC Sport",
-      "region": "international",
-      "topic": "technologie",
-      "time": "Sat, 19 Dec 2026 06:18:18 GMT",
-      "coverage": [
-        {
-          "sourceName": "BBC Sport",
-          "link": "https://www.bbc.co.uk/sport/football/articles/cmwy8qeqpyjdo?at_medium=RSS&at_campaign=rss",
-          "summary": "This season all 20 teams are taking part in the Premier League's Together Against Suicide campaign."
-        }
-      ],
-      "sourcesCount": 1
-    },
-    {
-      "id": "4b065aa1249f",
-      "title": "Anthropic'in piyasa değeri 2 trilyon doları aştı",
-      "summary": "Claude yapay zeka modellerinin geliştiricisi Anthropic'in piyasa değeri, hisselerindeki yükselişle ilk kez 2 trilyon doların üzerine çıktı.",
-      "link": "https://www.trthaber.com/haber/dunya/anthropicin-piyasa-degeri-2-trilyon-dolari-asti-967134.html",
-      "sourceName": "TRT Haber Welt",
-      "region": "turkey",
-      "topic": "technologie",
-      "time": "Sat, 19 Dec 2026 06:14:00 +0300",
-      "coverage": [
-        {
-          "sourceName": "TRT Haber Welt",
-          "link": "https://www.trthaber.com/haber/dunya/anthropicin-piyasa-degeri-2-trilyon-dolari-asti-967134.html",
-          "summary": "Claude yapay zeka modellerinin geliştiricisi Anthropic'in piyasa değeri, hisselerindeki yükselişle ilk kez 2 trilyon doların üzerine çıktı."
-        }
-      ],
-      "sourcesCount": 1
-    },
-    {
-      "id": "71069b6f5878",
-      "title": "İsrail'in yıktığı tarihi Kemaliye Medresesi'nin duvarı eğitim çadırlarının üzerine çöktü",
-      "summary": "Katil İsrail'in Gazze Şeridi'nin kuzeyinde patlayıcı yüklü bir robotu infilak ettirmesi sonucu tarihi Kemaliye Medresesi'nin duvarının büyük bölümü yıkılarak okul bahçesindeki eğitim çadırlarının üzerine çöktü.",
-      "link": "https://www.trthaber.com/haber/dunya/israilin-yiktigi-tarihi-kemaliye-medresesinin-duvari-egitim-cadirlarinin-uzerine-coktu-967133.html",
-      "sourceName": "TRT Haber Welt",
-      "region": "turkey",
-      "topic": "technologie",
-      "time": "Sat, 19 Dec 2026 06:07:00 +0300",
-      "coverage": [
-        {
-          "sourceName": "TRT Haber Welt",
-          "link": "https://www.trthaber.com/haber/dunya/israilin-yiktigi-tarihi-kemaliye-medresesinin-duvari-egitim-cadirlarinin-uzerine-coktu-967133.html",
-          "summary": "Katil İsrail'in Gazze Şeridi'nin kuzeyinde patlayıcı yüklü bir robotu infilak ettirmesi sonucu tarihi Kemaliye Medresesi'nin duvarının büyük bölümü yıkılarak okul bahçesindeki eğitim çadırlarının üzerine çöktü."
-        }
-      ],
-      "sourcesCount": 1
-    },
-    {
-      "id": "ed6bb8cab06c",
-      "title": "Çin, Yaogan sınıfı yer gözlem uydusunu fırlattı",
-      "summary": "Çin, uzaktan algılama özellikli \"Yaogan\" sınıfı yer gözlem uydusunu uzaya gönderdi.",
-      "link": "https://www.trthaber.com/haber/dunya/cin-yaogan-sinifi-yer-gozlem-uydusunu-firlatti-967132.html",
-      "sourceName": "TRT Haber Welt",
-      "region": "international",
-      "topic": "politik",
-      "time": "Sat, 19 Dec 2026 06:04:00 +0300",
-      "coverage": [
-        {
-          "sourceName": "TRT Haber Welt",
-          "link": "https://www.trthaber.com/haber/dunya/cin-yaogan-sinifi-yer-gozlem-uydusunu-firlatti-967132.html",
-          "summary": "Çin, uzaktan algılama özellikli \"Yaogan\" sınıfı yer gözlem uydusunu uzaya gönderdi."
-        }
-      ],
-      "sourcesCount": 1
-    },
-    {
-      "id": "2756a78e5f7f",
-      "title": "Trump presses South Korea on trade gap, troop costs at summit - Reuters",
-      "summary": "Trump presses South Korea on trade gap, troop costs at summit Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWmJ2V1Nsel9BWjA2cVo5VmliaXVQcHltejFsUFpNVWtrRndsY1BFcWJlOGsxUnJ2VWZmSjR5RUVzakhVanhGR19tU2RQLXU3a3dxZnlFRGRmZFFDcmlPUW52UmxZYkhRNXQ2c0tVWTc5UWp0OE04Ukhtaml3a21RZU11Z2FGU1JxU3JwYi1mMTlXZ1J1UXNtMVB1RmRtTUhtR3RyWm9Bb3I1U3F5cmpGVDRPb3dqWV9s?oc=5",
-      "sourceName": "Google News – Reuters",
-      "region": "international",
-      "topic": "politik",
-      "time": "Sat, 19 Dec 2026 05:28:19 GMT",
-      "coverage": [
-        {
-          "sourceName": "Google News – Reuters",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWmJ2V1Nsel9BWjA2cVo5VmliaXVQcHltejFsUFpNVWtrRndsY1BFcWJlOGsxUnJ2VWZmSjR5RUVzakhVanhGR19tU2RQLXU3a3dxZnlFRGRmZFFDcmlPUW52UmxZYkhRNXQ2c0tVWTc5UWp0OE04Ukhtaml3a21RZU11Z2FGU1JxU3JwYi1mMTlXZ1J1UXNtMVB1RmRtTUhtR3RyWm9Bb3I1U3F5cmpGVDRPb3dqWV9s?oc=5",
-          "summary": "Trump presses South Korea on trade gap, troop costs at summit Reuters"
-        }
-      ],
-      "sourcesCount": 1
-    },
-    {
-      "id": "4cf71af6f78b",
-      "title": "Anthropic expands Claude safeguards on AI research - Reuters",
-      "summary": "Anthropic expands Claude safeguards on AI research Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYjFsOWpZZmhyZEVFSTVtWnRpWVZfWXNXLTRpLXktd2c5cUUweC0xOEhiSEFqTWZydzAyaS1mRzZmUXJZNDg4a3VtMmJMQmFEeUpLRmdJOUlXYzZkeVRUZWdoMWtRYVVPdkh1QVRqODZvNUJiY0llOWtmX3BCUnBtQkdkNTkzM29YMmlocUNoNzd0S0dYWUwxLURNYkFsb3hjdzZSWjNFWFZhMTA?oc=5",
-      "sourceName": "Google News – Reuters",
-      "region": "international",
-      "topic": "technologie",
-      "time": "Sat, 19 Dec 2026 05:19:09 GMT",
-      "coverage": [
-        {
-          "sourceName": "Google News – Reuters",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYjFsOWpZZmhyZEVFSTVtWnRpWVZfWXNXLTRpLXktd2c5cUUweC0xOEhiSEFqTWZydzAyaS1mRzZmUXJZNDg4a3VtMmJMQmFEeUpLRmdJOUlXYzZkeVRUZWdoMWtRYVVPdkh1QVRqODZvNUJiY0llOWtmX3BCUnBtQkdkNTkzM29YMmlocUNoNzd0S0dYWUwxLURNYkFsb3hjdzZSWjNFWFZhMTA?oc=5",
-          "summary": "Anthropic expands Claude safeguards on AI research Reuters"
-        }
-      ],
-      "sourcesCount": 1
-    },
-    {
-      "id": "a23ede57b57a",
-      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-      "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-      "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "sourceName": "BBC World",
-      "region": "international",
-      "topic": "sport",
-      "time": "Sat, 19 Dec 2026 05:13:33 GMT",
-      "coverage": [
-        {
-          "sourceName": "BBC World",
-          "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-          "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear."
-        }
-      ],
-      "sourcesCount": 1
-    },
-    {
-      "id": "bff175f94d47",
-      "title": "KULR Technology Group, Inc. Announces Executive Departure and Annual Meeting Voting Results - Nasdaq",
-      "summary": "KULR Technology Group, Inc. Announces Executive Departure and Annual Meeting Voting Results Nasdaq",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRngtMUd3NkFmUURtekNRS2RZSnJGSUw4UTU5TU1KaUtYS3F0LUxhdlRPNnRTcmw5OG1Gc3RWNk9NQV9helJBdGtUOThPRDBmMG5ldDZpSklocDhybS1MZDlwdXV3T0JrdUpKNzRIWVNaTjQ1dWdreEVYcmRfbnFQU1E5WWlvcWRqOWVrTnhFNmQ4WEdqZHZ2cjVDcm5LTlNUTmg3SzRiaEtabkM0Vl90WXppSVB4WUFWMU1CNXBR?oc=5",
-      "sourceName": "Google News – International Technology",
-      "region": "international",
-      "topic": "technologie",
-      "time": "Sat, 19 Dec 2026 04:48:00 GMT",
-      "coverage": [
-        {
-          "sourceName": "Google News – International Technology",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRngtMUd3NkFmUURtekNRS2RZSnJGSUw4UTU5TU1KaUtYS3F0LUxhdlRPNnRTcmw5OG1Gc3RWNk9NQV9helJBdGtUOThPRDBmMG5ldDZpSklocDhybS1MZDlwdXV3T0JrdUpKNzRIWVNaTjQ1dWdreEVYcmRfbnFQU1E5WWlvcWRqOWVrTnhFNmQ4WEdqZHZ2cjVDcm5LTlNUTmg3SzRiaEtabkM0Vl90WXppSVB4WUFWMU1CNXBR?oc=5",
-          "summary": "KULR Technology Group, Inc. Announces Executive Departure and Annual Meeting Voting Results Nasdaq"
-        }
-      ],
-      "sourcesCount": 1
-    },
-    {
-      "id": "2a58502ed33d",
-      "title": "Fiji extends state of disaster as El Niño fuels severe drought",
-      "summary": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
-      "link": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
-      "sourceName": "BBC World",
-      "region": "international",
-      "topic": "politik",
-      "time": "Sat, 19 Dec 2026 04:47:47 GMT",
-      "coverage": [
-        {
-          "sourceName": "BBC World",
-          "link": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
-          "summary": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels."
-        }
-      ],
-      "sourcesCount": 1
-    },
-    {
-      "id": "d86c78b80820",
-      "title": "Huzur İstanbul uygulamasında 1160 kişi yakalandı",
-      "summary": "İstanbul'da düzenlenen \"Huzur İstanbul\" uygulamasında çeşitli suçlardan aranan 733 şüphelinin de aralarında bulunduğu 1160 kişi gözaltına alındı.",
-      "link": "https://www.trthaber.com/haber/turkiye/huzur-istanbul-uygulamasinda-1160-kisi-yakalandi-967131.html",
-      "sourceName": "TRT Haber Türkei",
-      "region": "turkey",
-      "topic": "technologie",
-      "time": "Sat, 19 Dec 2026 04:01:00 +0300",
-      "coverage": [
-        {
-          "sourceName": "TRT Haber Türkei",
-          "link": "https://www.trthaber.com/haber/turkiye/huzur-istanbul-uygulamasinda-1160-kisi-yakalandi-967131.html",
-          "summary": "İstanbul'da düzenlenen \"Huzur İstanbul\" uygulamasında çeşitli suçlardan aranan 733 şüphelinin de aralarında bulunduğu 1160 kişi gözaltına alındı."
-        }
-      ],
-      "sourcesCount": 1
-    },
-    {
-      "id": "c01f818c0fb0",
-      "title": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
-      "summary": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
-      "link": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
-      "sourceName": "BBC World",
-      "region": "international",
-      "topic": "technologie",
-      "time": "Sat, 19 Dec 2026 03:33:24 GMT",
-      "coverage": [
-        {
-          "sourceName": "BBC World",
-          "link": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
-          "summary": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case."
-        }
-      ],
-      "sourcesCount": 1
-    },
-    {
-      "id": "0a30298b1bae",
-      "title": "Sponsored Workshop: From Unsupported to AI-Ready - Future-Proofing Your Brewery’s Technology - Brewbound",
-      "summary": "Sponsored Workshop: From Unsupported to AI-Ready - Future-Proofing Your Brewery’s Technology Brewbound",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPalM3OG55NEtMbHU1a1V5cW1sY000bXFBTUl6RVBLRkpKbFZMOW9iMjFzb2tCYVNidk5vZXgzbHpDaGVhSEVGSTdGa0dnY2I4UU5RVHdqdDZRVUlBbld2cnpSR3V6TUt1Z0dmdWFzQ1NLT0c4UEN1RVlSQkxXVVNES0tQc00xNkhTakp6VjhhcjJyU3V1NVk5YzhMZmRtWXhMeVlPcWxRTQ?oc=5",
-      "sourceName": "Google News – International Technology",
-      "region": "international",
-      "topic": "technologie",
-      "time": "Sat, 19 Dec 2026 03:30:00 GMT",
-      "coverage": [
-        {
-          "sourceName": "Google News – International Technology",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPalM3OG55NEtMbHU1a1V5cW1sY000bXFBTUl6RVBLRkpKbFZMOW9iMjFzb2tCYVNidk5vZXgzbHpDaGVhSEVGSTdGa0dnY2I4UU5RVHdqdDZRVUlBbld2cnpSR3V6TUt1Z0dmdWFzQ1NLT0c4UEN1RVlSQkxXVVNES0tQc00xNkhTakp6VjhhcjJyU3V1NVk5YzhMZmRtWXhMeVlPcWxRTQ?oc=5",
-          "summary": "Sponsored Workshop: From Unsupported to AI-Ready - Future-Proofing Your Brewery’s Technology Brewbound"
-        }
-      ],
-      "sourcesCount": 1
-    },
-    {
-      "id": "43206f95da14",
-      "title": "Committee reworks proposed UK technology policy after backlash - WKYT",
-      "summary": "Committee reworks proposed UK technology policy after backlash WKYT",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPT2d6QThrQVBid2h1Ri1Wd09YSnVYYjducFdlbHBSZUdQRUhjcUZva2ota0hOUG50LVdlZDJxaG5SeUl1NTlNdFBDdGN1SjB3R2xnck84a3o4Z0hOc1E5T1g3RFJhRTZ4Q3hwSllJZUVTVVFDWjJadU9GX0RIeHBJNHhsSk5iTUdUQkNIWTJFV1Z2ZDJ0V3p5V3dDVdIBrwFBVV95cUxOQ2MtcjExUDMzc3dQaXRFQ0QxTWRyWGtsUTdfbElNQkFIMjJPcGxNTWhTaEcwTFpvdDA1WUYwZ2lKQ3BJVFY3VXVETUpPRDJtMVFJTTlWMUlPWTF2UUd3NTRoOEFyc0RPVThxQzMzNE1tdXl3dU5MLWdVM2QtbEZ3WE40NXRLMy1DV3F1UHRpVDZmMHN3c2x2a0s5WjEtNnFvNDVmWDJmdm5PYnNfMTNJ?oc=5",
-      "sourceName": "Google News – International Technology",
-      "region": "international",
-      "topic": "technologie",
-      "time": "Sat, 19 Dec 2026 03:16:00 GMT",
-      "coverage": [
-        {
-          "sourceName": "Google News – International Technology",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPT2d6QThrQVBid2h1Ri1Wd09YSnVYYjducFdlbHBSZUdQRUhjcUZva2ota0hOUG50LVdlZDJxaG5SeUl1NTlNdFBDdGN1SjB3R2xnck84a3o4Z0hOc1E5T1g3RFJhRTZ4Q3hwSllJZUVTVVFDWjJadU9GX0RIeHBJNHhsSk5iTUdUQkNIWTJFV1Z2ZDJ0V3p5V3dDVdIBrwFBVV95cUxOQ2MtcjExUDMzc3dQaXRFQ0QxTWRyWGtsUTdfbElNQkFIMjJPcGxNTWhTaEcwTFpvdDA1WUYwZ2lKQ3BJVFY3VXVETUpPRDJtMVFJTTlWMUlPWTF2UUd3NTRoOEFyc0RPVThxQzMzNE1tdXl3dU5MLWdVM2QtbEZ3WE40NXRLMy1DV3F1UHRpVDZmMHN3c2x2a0s5WjEtNnFvNDVmWDJmdm5PYnNfMTNJ?oc=5",
-          "summary": "Committee reworks proposed UK technology policy after backlash WKYT"
-        }
-      ],
-      "sourcesCount": 1
-    },
-    {
-      "id": "bd0755e5894a",
-      "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
-      "summary": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace.",
-      "link": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
-      "sourceName": "BBC World",
-      "region": "international",
-      "topic": "technologie",
-      "time": "Sat, 19 Dec 2026 03:10:23 GMT",
-      "coverage": [
-        {
-          "sourceName": "BBC World",
-          "link": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
-          "summary": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace."
-        }
-      ],
-      "sourcesCount": 1
-    },
-    {
-      "id": "aa036f64578b",
-      "title": "Orange County police officer charged with using license plate reading technology to track ex-wife and daughter - CBS News",
-      "summary": "Orange County police officer charged with using license plate reading technology to track ex-wife and daughter CBS News",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMGQyaXl0eEoxVDk3ek5McjBOZEZvTm8zM1JydUdjNzlWdEJXTEY2QnQzYWMxZjRtQXpwT2JqM0twX0F6bFQwcE95eHZTX3RvRVM3NWRKdU1qX0t5dXdzSktVdllPQ3ZQQWJ1X1BxcU9Zal9lYVl5MjRJQWFuM2lMNzJCeXktZDk2M1hSQkJ6ejZlTkFNS1lfb3ZaTFdJVVVwNVJOTGVCWloxb0UwbFNyY2hpc3BzVnpCZlBWSDFlbmN6d19QRTNNcjFCNkluQQ?oc=5",
-      "sourceName": "Google News – International Technology",
-      "region": "international",
-      "topic": "technologie",
-      "time": "Sat, 19 Dec 2026 02:22:18 GMT",
-      "coverage": [
-        {
-          "sourceName": "Google News – International Technology",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMGQyaXl0eEoxVDk3ek5McjBOZEZvTm8zM1JydUdjNzlWdEJXTEY2QnQzYWMxZjRtQXpwT2JqM0twX0F6bFQwcE95eHZTX3RvRVM3NWRKdU1qX0t5dXdzSktVdllPQ3ZQQWJ1X1BxcU9Zal9lYVl5MjRJQWFuM2lMNzJCeXktZDk2M1hSQkJ6ejZlTkFNS1lfb3ZaTFdJVVVwNVJOTGVCWloxb0UwbFNyY2hpc3BzVnpCZlBWSDFlbmN6d19QRTNNcjFCNkluQQ?oc=5",
-          "summary": "Orange County police officer charged with using license plate reading technology to track ex-wife and daughter CBS News"
-        }
-      ],
-      "sourcesCount": 1
-    },
-    {
-      "id": "9275dc1843b4",
-      "title": "Erschossener US-Krankenversicherungschef: Mehr als 35 Jahre Haft für Luigi Mangione",
-      "summary": "Rund zwei Jahre nach den tödlichen Schüssen auf einen US-Krankenversicherungschef in Manhattan hat das Bundesgericht in New York sein Urteil gesprochen. Der 28-jährige Mangione muss für mehr als 35 Jahre ins Gefängnis.",
-      "link": "https://www.tagesschau.de/ausland/amerika/luigi-mangione-haft-100.html",
-      "sourceName": "Tagesschau Ausland",
-      "region": "international",
-      "topic": "politik",
-      "time": "Sat, 19 Dec 2026 02:06:33 +0100",
-      "coverage": [
-        {
-          "sourceName": "Tagesschau Ausland",
-          "link": "https://www.tagesschau.de/ausland/amerika/luigi-mangione-haft-100.html",
-          "summary": "Rund zwei Jahre nach den tödlichen Schüssen auf einen US-Krankenversicherungschef in Manhattan hat das Bundesgericht in New York sein Urteil gesprochen. Der 28-jährige Mangione muss für mehr als 35 Jahre ins Gefängnis."
-        }
-      ],
-      "sourcesCount": 1
-    },
-    {
-      "id": "263ef1f3132e",
-      "title": "Technology and Science News - ABC News - Breaking News, Latest News and Videos",
-      "summary": "Technology and Science News ABC News - Breaking News, Latest News and Videos",
-      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1nNVJUeWZac09qQjV0emtENkdNODhfR1NRb24zZVFLU2JsYzQtaDVqTjNST2Q2aExqTENJY3dnSjlGZkU3?oc=5",
-      "sourceName": "Google News – International Technology",
-      "region": "international",
-      "topic": "technologie",
-      "time": "Sat, 19 Dec 2026 02:05:08 GMT",
-      "coverage": [
-        {
-          "sourceName": "Google News – International Technology",
-          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1nNVJUeWZac09qQjV0emtENkdNODhfR1NRb24zZVFLU2JsYzQtaDVqTjNST2Q2aExqTENJY3dnSjlGZkU3?oc=5",
-          "summary": "Technology and Science News ABC News - Breaking News, Latest News and Videos"
-        }
-      ],
-      "sourcesCount": 1
-    },
-    {
-      "id": "c9ddf6fa4de5",
-      "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
-      "summary": "Millennials flocked to the Mexican vacation spot during Covid, but locals say a downturn in visitors could help Tulum get back to its roots.",
-      "link": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
-      "sourceName": "BBC World",
-      "region": "international",
-      "topic": "politik",
-      "time": "Sat, 19 Dec 2026 01:58:10 GMT",
-      "coverage": [
-        {
-          "sourceName": "BBC World",
-          "link": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
-          "summary": "Millennials flocked to the Mexican vacation spot during Covid, but locals say a downturn in visitors could help Tulum get back to its roots."
-        }
-      ],
-      "sourcesCount": 1
-    },
-    {
-      "id": "9abaa87e34da",
-      "title": "EXCLUSIVE: Read Boise City’s Sweeping NDA With Micron Technology - Idaho Freedom",
-      "summary": "EXCLUSIVE: Read Boise City’s Sweeping NDA With Micron Technology Idaho Freedom",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMDU3UHE1T3g4RS1WVE5iaC1xVF9OQlZFS0tCU3ZJV2VXSVQ3V1EtaWExT25fbEZYX250Qzd3SzBYTFJ3d1NLTEJwQnAxS0lCQjRKSWdKUjViQ2pnVkI1OXZsWl8tVElNaF94Rk5yaDNXV0dTQnN6SUFHdUdlOXZkMXp3akpxOHJnMURmWlg4QWZOQQ?oc=5",
-      "sourceName": "Google News – International Technology",
-      "region": "international",
-      "topic": "technologie",
-      "time": "Sat, 19 Dec 2026 01:57:56 GMT",
-      "coverage": [
-        {
-          "sourceName": "Google News – International Technology",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMDU3UHE1T3g4RS1WVE5iaC1xVF9OQlZFS0tCU3ZJV2VXSVQ3V1EtaWExT25fbEZYX250Qzd3SzBYTFJ3d1NLTEJwQnAxS0lCQjRKSWdKUjViQ2pnVkI1OXZsWl8tVElNaF94Rk5yaDNXV0dTQnN6SUFHdUdlOXZkMXp3akpxOHJnMURmWlg4QWZOQQ?oc=5",
-          "summary": "EXCLUSIVE: Read Boise City’s Sweeping NDA With Micron Technology Idaho Freedom"
-        }
-      ],
-      "sourcesCount": 1
-    },
-    {
-      "id": "2b4096df987e",
-      "title": "The internet failed as a social technology - by Noah Smith - Noahpinion",
-      "summary": "The internet failed as a social technology - by Noah Smith Noahpinion",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5hTlkwQjAxN0UwWEpPaDBlSWREZG42cHp3Y3FFczN0Q1RieFdyenlsYl9XU0xvbkxwM2M1cGdzMDl3MXZzQkE4bjFsSVBJSl9TaHNDUWwxLUtBQ2l2Z2xtX2pHWHJrVFhzV0laZW92RlpyZUdkY2FOZGlMb1Q?oc=5",
-      "sourceName": "Google News – International Technology",
-      "region": "international",
-      "topic": "technologie",
-      "time": "Sat, 19 Dec 2026 01:32:00 GMT",
-      "coverage": [
-        {
-          "sourceName": "Google News – International Technology",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5hTlkwQjAxN0UwWEpPaDBlSWREZG42cHp3Y3FFczN0Q1RieFdyenlsYl9XU0xvbkxwM2M1cGdzMDl3MXZzQkE4bjFsSVBJSl9TaHNDUWwxLUtBQ2l2Z2xtX2pHWHJrVFhzV0laZW92RlpyZUdkY2FOZGlMb1Q?oc=5",
-          "summary": "The internet failed as a social technology - by Noah Smith Noahpinion"
-        }
-      ],
-      "sourcesCount": 1
-    },
-    {
-      "id": "ae2278f8d3c9",
-      "title": "US soldier convicted of wire fraud over Polymarket bets on Maduro's ouster - Reuters",
-      "summary": "US soldier convicted of wire fraud over Polymarket bets on Maduro's ouster Reuters",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNFh3Mkl5Wk1ZeWhYcGZEcFdNYVoxeTctSTZ0U2NPMXlOa3h6UU04MUt5NHY1TXVCY01PQXYzWTRTRk94X2VhVVBwMkZwNDNHNTRFM0FsMzJqaW5IWWloTXJoUHN3M25GZkdQdTNGR3RkenQ5RGtXMG9ORTQ0dmpiZlpzNHAxamlFR3pSblk5R2FDVlQ5aVN1a1d0LWhPb3BIWHdrTV9oenp3V0E1QVhXbE5jdFNDZw?oc=5",
-      "sourceName": "Google News – Reuters",
-      "region": "international",
-      "topic": "wirtschaft",
-      "time": "Sat, 19 Dec 2026 01:20:26 GMT",
-      "coverage": [
-        {
-          "sourceName": "Google News – Reuters",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNFh3Mkl5Wk1ZeWhYcGZEcFdNYVoxeTctSTZ0U2NPMXlOa3h6UU04MUt5NHY1TXVCY01PQXYzWTRTRk94X2VhVVBwMkZwNDNHNTRFM0FsMzJqaW5IWWloTXJoUHN3M25GZkdQdTNGR3RkenQ5RGtXMG9ORTQ0dmpiZlpzNHAxamlFR3pSblk5R2FDVlQ5aVN1a1d0LWhPb3BIWHdrTV9oenp3V0E1QVhXbE5jdFNDZw?oc=5",
-          "summary": "US soldier convicted of wire fraud over Polymarket bets on Maduro's ouster Reuters"
-        }
-      ],
-      "sourcesCount": 1
-    },
-    {
-      "id": "95e8e3513bfd",
-      "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
-      "summary": "Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.",
-      "link": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss",
-      "sourceName": "BBC World",
-      "region": "international",
-      "topic": "politik",
-      "time": "Sat, 19 Dec 2026 01:13:58 GMT",
-      "coverage": [
-        {
-          "sourceName": "BBC World",
-          "link": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss",
-          "summary": "Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child."
-        }
-      ],
-      "sourcesCount": 1
-    },
-    {
-      "id": "18f9dc8c2b1f",
-      "title": "Tech Now",
-      "summary": "Tech Now. Laura Cress explores how Grand Theft Auto became a global gaming phenomenon.",
-      "link": "https://www.bbc.co.uk/iplayer/episode/m00362r5?at_medium=RSS&at_campaign=rss",
-      "sourceName": "BBC Technology",
-      "region": "international",
-      "topic": "technologie",
-      "time": "Sat, 19 Dec 2026 01:00:00 GMT",
-      "coverage": [
-        {
-          "sourceName": "BBC Technology",
-          "link": "https://www.bbc.co.uk/iplayer/episode/m00362r5?at_medium=RSS&at_campaign=rss",
-          "summary": "Tech Now. Laura Cress explores how Grand Theft Auto became a global gaming phenomenon."
-        },
-        {
-          "sourceName": "BBC Technology",
-          "link": "https://www.bbc.co.uk/iplayer/episode/m0035nh5?at_medium=RSS&at_campaign=rss",
-          "summary": "Adrienne Murray is in Finland to see how tech is helping reindeer herders."
-        },
-        {
-          "sourceName": "BBC Technology",
-          "link": "https://www.bbc.co.uk/iplayer/episode/m0035ckw?at_medium=RSS&at_campaign=rss",
-          "summary": "The high-altitude balloons being deployed to power more accurate weather forecasts."
-        },
-        {
-          "sourceName": "BBC Technology",
-          "link": "https://www.bbc.co.uk/iplayer/episode/m00353dd?at_medium=RSS&at_campaign=rss",
-          "summary": "Ammie Sekhon looks at robotics that could one day help spacecraft act independently."
-        }
-      ],
-      "sourcesCount": 4
-    },
-    {
-      "id": "1b51ba0b75a2",
-      "title": "New York'ta sokak çöktü, binalar boşaltıldı",
-      "summary": "ABD'nin New York kentine bağlı Brooklyn'deki 4. Cadde'de su borusu patlamasının ardından çöküntü oluştu.",
-      "link": "https://www.trthaber.com/haber/dunya/new-yorkta-sokak-coktu-binalar-bosaltildi-967129.html",
-      "sourceName": "TRT Haber Welt",
-      "region": "international",
-      "topic": "technologie",
-      "time": "Sat, 19 Dec 2026 00:46:00 +0300",
-      "coverage": [
-        {
-          "sourceName": "TRT Haber Welt",
-          "link": "https://www.trthaber.com/haber/dunya/new-yorkta-sokak-coktu-binalar-bosaltildi-967129.html",
-          "summary": "ABD'nin New York kentine bağlı Brooklyn'deki 4. Cadde'de su borusu patlamasının ardından çöküntü oluştu."
-        }
-      ],
-      "sourcesCount": 1
-    },
-    {
-      "id": "9d3aae27a893",
-      "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
-      "summary": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
-      "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-      "sourceName": "BBC World",
-      "region": "international",
-      "topic": "technologie",
-      "time": "Sat, 19 Dec 2026 00:33:50 GMT",
-      "coverage": [
-        {
-          "sourceName": "BBC World",
-          "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-          "summary": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack."
-        }
-      ],
-      "sourcesCount": 1
-    },
-    {
-      "id": "5235b0ec7e22",
-      "title": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
-      "summary": "A deal to provide cheaper drugs will help some patients, but experts say this does not go far enough.",
-      "link": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
-      "sourceName": "BBC World",
-      "region": "international",
-      "topic": "politik",
-      "time": "Sat, 19 Dec 2026 00:28:59 GMT",
-      "coverage": [
-        {
-          "sourceName": "BBC World",
-          "link": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
-          "summary": "A deal to provide cheaper drugs will help some patients, but experts say this does not go far enough."
-        }
-      ],
-      "sourcesCount": 1
-    },
-    {
-      "id": "6e300450a181",
-      "title": "Bakan Bolat: 'Made in EU' düzenlemesi Avrupa'daki istihdamı olumsuz etkileyebilir",
-      "summary": "Bakan Bolat, Avrupa Birliği'nin 'Made in EU' düzenlemesi eleştirdi. Kararın Avrupa'daki üreticileri ve istihdamı olumsuz etkileyeceğini belirtti.",
-      "link": "https://www.trthaber.com/haber/ekonomi/bakan-bolat-made-in-eu-duzenlemesi-avrupadaki-istihdami-olumsuz-etkileyebilir-967127.html",
-      "sourceName": "TRT Haber Wirtschaft",
-      "region": "turkey",
-      "topic": "technologie",
-      "time": "Sat, 19 Dec 2026 00:28:00 +0300",
-      "coverage": [
-        {
-          "sourceName": "TRT Haber Wirtschaft",
-          "link": "https://www.trthaber.com/haber/ekonomi/bakan-bolat-made-in-eu-duzenlemesi-avrupadaki-istihdami-olumsuz-etkileyebilir-967127.html",
-          "summary": "Bakan Bolat, Avrupa Birliği'nin 'Made in EU' düzenlemesi eleştirdi. Kararın Avrupa'daki üreticileri ve istihdamı olumsuz etkileyeceğini belirtti."
         }
       ],
       "sourcesCount": 1
